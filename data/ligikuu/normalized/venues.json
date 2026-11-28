@@ -227,7 +227,7 @@
       "slug": "kmc-complex"
     },
     {
-      "count": 40,
+      "count": 41,
       "description": "",
       "id": 97,
       "name": "Lake Tanganyika Stadium, Kigoma",
@@ -323,7 +323,7 @@
       "slug": "namungo-fc"
     },
     {
-      "count": 54,
+      "count": 55,
       "description": "",
       "id": 125,
       "name": "Nangwanda Sijaona, Mtwara",
@@ -395,7 +395,7 @@
       "slug": "samora-stadium-iringa"
     },
     {
-      "count": 133,
+      "count": 134,
       "description": "",
       "id": 143,
       "name": "Sheikh Amri Abeid, Arusha",
@@ -411,7 +411,7 @@
       "slug": "singida-bs"
     },
     {
-      "count": 109,
+      "count": 110,
       "description": "",
       "id": 31,
       "name": "Sokoine Stadium, Mbeya",
@@ -468,6 +468,6 @@
     }
   ],
   "resource": "venues",
-  "scraped_at": "2026-11-28T07:39:35+00:00",
+  "scraped_at": "2026-11-28T19:56:30+00:00",
   "source": "ligikuu"
 }
