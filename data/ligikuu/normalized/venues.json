@@ -107,7 +107,7 @@
       "slug": "ccm-gairo-stadium"
     },
     {
-      "count": 41,
+      "count": 42,
       "description": "",
       "id": 275,
       "name": "CCM Kambarage - Shinyanga",
@@ -163,7 +163,7 @@
       "slug": "highland-estates-mbeya"
     },
     {
-      "count": 22,
+      "count": 23,
       "description": "",
       "id": 420,
       "name": "Ilulu Stadium",
@@ -395,7 +395,7 @@
       "slug": "samora-stadium-iringa"
     },
     {
-      "count": 134,
+      "count": 135,
       "description": "",
       "id": 143,
       "name": "Sheikh Amri Abeid, Arusha",
@@ -468,6 +468,6 @@
     }
   ],
   "resource": "venues",
-  "scraped_at": "2026-11-28T19:56:30+00:00",
+  "scraped_at": "2026-11-29T20:26:22+00:00",
   "source": "ligikuu"
 }

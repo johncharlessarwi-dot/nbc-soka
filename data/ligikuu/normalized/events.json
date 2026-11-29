@@ -20,10 +20,10 @@
       417,
       431
     ],
-    "delta_count": 0,
+    "delta_count": 9,
     "full": false,
     "incremental": true,
-    "modified_after": "2026-11-28T06:39:33+00:00"
+    "modified_after": "2026-11-28T18:56:28+00:00"
   },
   "items": [
     {
@@ -67087,13 +67087,13 @@
       "winner_id": null
     },
     {
-      "away_score": null,
+      "away_score": 0,
       "away_team_id": 325,
       "date": "2026-11-28T16:00:00",
       "date_gmt": "2026-11-28T13:00:00",
       "day": "",
       "format": "league",
-      "home_score": null,
+      "home_score": 0,
       "home_team_id": 344,
       "id": 17393,
       "is_placeholder": false,
@@ -67102,8 +67102,14 @@
       ],
       "minutes": "90",
       "name": "Mashujaa FC vs TRA United",
-      "outcome": {},
-      "raw_main_results": [],
+      "outcome": {
+        "325": "draw",
+        "344": "draw"
+      },
+      "raw_main_results": [
+        "0",
+        "0"
+      ],
       "raw_teams": [
         344,
         325
@@ -67112,7 +67118,7 @@
         431
       ],
       "slug": "17393",
-      "status": "future",
+      "status": "publish",
       "venues": [
         97
       ],
@@ -74309,13 +74315,13 @@
       "winner_id": null
     },
     {
-      "away_score": null,
+      "away_score": 5,
       "away_team_id": 10894,
       "date": "2026-11-27T16:00:00",
       "date_gmt": "2026-11-27T13:00:00",
       "day": "",
       "format": "league",
-      "home_score": null,
+      "home_score": 0,
       "home_team_id": 315,
       "id": 19217,
       "is_placeholder": false,
@@ -74324,8 +74330,14 @@
       ],
       "minutes": "90",
       "name": "KenGold FC vs Gunners FC",
-      "outcome": {},
-      "raw_main_results": [],
+      "outcome": {
+        "10894": "win",
+        "315": "loss"
+      },
+      "raw_main_results": [
+        "0",
+        "5"
+      ],
       "raw_teams": [
         315,
         10894
@@ -74334,20 +74346,20 @@
         431
       ],
       "slug": "19217",
-      "status": "future",
+      "status": "publish",
       "venues": [
         31
       ],
-      "winner_id": null
+      "winner_id": 10894
     },
     {
-      "away_score": null,
+      "away_score": 0,
       "away_team_id": 326,
       "date": "2026-11-27T16:00:00",
       "date_gmt": "2026-11-27T13:00:00",
       "day": "",
       "format": "league",
-      "home_score": null,
+      "home_score": 3,
       "home_team_id": 330,
       "id": 19218,
       "is_placeholder": false,
@@ -74356,8 +74368,14 @@
       ],
       "minutes": "90",
       "name": "Rhino Rangers vs Transit Camp FC",
-      "outcome": {},
-      "raw_main_results": [],
+      "outcome": {
+        "326": "loss",
+        "330": "win"
+      },
+      "raw_main_results": [
+        "3",
+        "0"
+      ],
       "raw_teams": [
         330,
         326
@@ -74366,20 +74384,20 @@
         431
       ],
       "slug": "19218",
-      "status": "future",
+      "status": "publish",
       "venues": [
         423
       ],
-      "winner_id": null
+      "winner_id": 330
     },
     {
-      "away_score": null,
+      "away_score": 1,
       "away_team_id": 281,
       "date": "2026-11-28T16:00:00",
       "date_gmt": "2026-11-28T13:00:00",
       "day": "",
       "format": "league",
-      "home_score": null,
+      "home_score": 1,
       "home_team_id": 312,
       "id": 19219,
       "is_placeholder": false,
@@ -74388,8 +74406,14 @@
       ],
       "minutes": "90",
       "name": "Mbeya Kwanza vs KMC FC",
-      "outcome": {},
-      "raw_main_results": [],
+      "outcome": {
+        "281": "draw",
+        "312": "draw"
+      },
+      "raw_main_results": [
+        "1",
+        "1"
+      ],
       "raw_teams": [
         312,
         281
@@ -74398,20 +74422,20 @@
         431
       ],
       "slug": "19219",
-      "status": "future",
+      "status": "publish",
       "venues": [
         125
       ],
       "winner_id": null
     },
     {
-      "away_score": null,
+      "away_score": 0,
       "away_team_id": 6048,
       "date": "2026-11-28T16:00:00",
       "date_gmt": "2026-11-28T13:00:00",
       "day": "",
       "format": "league",
-      "home_score": null,
+      "home_score": 0,
       "home_team_id": 290,
       "id": 19220,
       "is_placeholder": false,
@@ -74420,8 +74444,14 @@
       ],
       "minutes": "90",
       "name": "Tanzania Prisons vs Kigamboni United",
-      "outcome": {},
-      "raw_main_results": [],
+      "outcome": {
+        "290": "draw",
+        "6048": "draw"
+      },
+      "raw_main_results": [
+        "0",
+        "0"
+      ],
       "raw_teams": [
         290,
         6048
@@ -74430,20 +74460,20 @@
         431
       ],
       "slug": "19220",
-      "status": "future",
+      "status": "publish",
       "venues": [
         31
       ],
       "winner_id": null
     },
     {
-      "away_score": null,
+      "away_score": 1,
       "away_team_id": 14180,
       "date": "2026-11-28T16:00:00",
       "date_gmt": "2026-11-28T13:00:00",
       "day": "",
       "format": "league",
-      "home_score": null,
+      "home_score": 2,
       "home_team_id": 14179,
       "id": 19221,
       "is_placeholder": false,
@@ -74452,8 +74482,14 @@
       ],
       "minutes": "90",
       "name": "IAA SC vs Bandari Tanzania",
-      "outcome": {},
-      "raw_main_results": [],
+      "outcome": {
+        "14179": "win",
+        "14180": "loss"
+      },
+      "raw_main_results": [
+        "2",
+        "1"
+      ],
       "raw_teams": [
         14179,
         14180
@@ -74462,20 +74498,20 @@
         431
       ],
       "slug": "19221",
-      "status": "future",
+      "status": "publish",
       "venues": [
         143
       ],
-      "winner_id": null
+      "winner_id": 14179
     },
     {
-      "away_score": null,
+      "away_score": 1,
       "away_team_id": 429,
       "date": "2026-11-29T16:00:00",
       "date_gmt": "2026-11-29T13:00:00",
       "day": "",
       "format": "league",
-      "home_score": null,
+      "home_score": 3,
       "home_team_id": 349,
       "id": 19222,
       "is_placeholder": false,
@@ -74484,8 +74520,14 @@
       ],
       "minutes": "90",
       "name": "Stand United vs Songea United",
-      "outcome": {},
-      "raw_main_results": [],
+      "outcome": {
+        "349": "win",
+        "429": "loss"
+      },
+      "raw_main_results": [
+        "3",
+        "1"
+      ],
       "raw_teams": [
         349,
         429
@@ -74494,20 +74536,20 @@
         431
       ],
       "slug": "19222",
-      "status": "future",
+      "status": "publish",
       "venues": [
         275
       ],
-      "winner_id": null
+      "winner_id": 349
     },
     {
-      "away_score": null,
+      "away_score": 2,
       "away_team_id": 340,
       "date": "2026-11-29T16:00:00",
       "date_gmt": "2026-11-29T13:00:00",
       "day": "",
       "format": "league",
-      "home_score": null,
+      "home_score": 1,
       "home_team_id": 4536,
       "id": 19223,
       "is_placeholder": false,
@@ -74516,8 +74558,14 @@
       ],
       "minutes": "90",
       "name": "TMA vs Mbuni",
-      "outcome": {},
-      "raw_main_results": [],
+      "outcome": {
+        "340": "win",
+        "4536": "loss"
+      },
+      "raw_main_results": [
+        "1",
+        "2"
+      ],
       "raw_teams": [
         4536,
         340
@@ -74526,20 +74574,20 @@
         431
       ],
       "slug": "19223",
-      "status": "future",
+      "status": "publish",
       "venues": [
         143
       ],
-      "winner_id": null
+      "winner_id": 340
     },
     {
-      "away_score": null,
+      "away_score": 1,
       "away_team_id": 283,
       "date": "2026-11-29T16:00:00",
       "date_gmt": "2026-11-29T13:00:00",
       "day": "",
       "format": "league",
-      "home_score": null,
+      "home_score": 0,
       "home_team_id": 266,
       "id": 19224,
       "is_placeholder": false,
@@ -74548,8 +74596,14 @@
       ],
       "minutes": "90",
       "name": "Bigman FC vs Mtibwa Sugar",
-      "outcome": {},
-      "raw_main_results": [],
+      "outcome": {
+        "266": "loss",
+        "283": "win"
+      },
+      "raw_main_results": [
+        "0",
+        "1"
+      ],
       "raw_teams": [
         266,
         283
@@ -74558,11 +74612,11 @@
         431
       ],
       "slug": "19224",
-      "status": "future",
+      "status": "publish",
       "venues": [
         420
       ],
-      "winner_id": null
+      "winner_id": 283
     },
     {
       "away_score": null,
@@ -82838,6 +82892,6 @@
     }
   ],
   "resource": "events",
-  "scraped_at": "2026-11-28T19:56:33+00:00",
+  "scraped_at": "2026-11-29T20:26:25+00:00",
   "source": "ligikuu"
 }
