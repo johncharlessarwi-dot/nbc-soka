@@ -140,7 +140,7 @@
       "slug": "nbc-championship-league-2026-2027"
     },
     {
-      "count": 3,
+      "count": 4,
       "description": "",
       "id": 415,
       "name": "NBC CHAMPIONSHIP LEAGUE PROMOTION PLAY OFFS 2024/2025",
@@ -188,7 +188,7 @@
       "slug": "nbc-premier-league-2025-2026"
     },
     {
-      "count": 490,
+      "count": 494,
       "description": "",
       "id": 432,
       "name": "NBC PREMIER LEAGUE 2026/2027",
@@ -261,6 +261,6 @@
     }
   ],
   "resource": "leagues",
-  "scraped_at": "2026-11-29T20:26:21+00:00",
+  "scraped_at": "2026-11-30T08:04:21+00:00",
   "source": "ligikuu"
 }
