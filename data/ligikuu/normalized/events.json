@@ -1,6 +1,6 @@
 {
   "api_root": "https://ligikuu.co.tz/wp-json/sportspress/v2",
-  "count": 2267,
+  "count": 2268,
   "filters": {
     "active_league_ids": [
       236,
@@ -20,10 +20,10 @@
       417,
       431
     ],
-    "delta_count": 13,
+    "delta_count": 8,
     "full": false,
     "incremental": true,
-    "modified_after": "2026-11-29T19:26:20+00:00"
+    "modified_after": "2026-11-30T07:04:20+00:00"
   },
   "items": [
     {
@@ -67261,8 +67261,8 @@
     {
       "away_score": null,
       "away_team_id": 268,
-      "date": "2026-12-06T16:00:00",
-      "date_gmt": "2026-12-06T13:00:00",
+      "date": "2026-12-05T16:00:00",
+      "date_gmt": "2026-12-05T13:00:00",
       "day": "",
       "format": "league",
       "home_score": null,
@@ -67357,8 +67357,8 @@
     {
       "away_score": null,
       "away_team_id": 278,
-      "date": "2026-12-11T16:15:00",
-      "date_gmt": "2026-12-11T13:15:00",
+      "date": "2026-12-14T16:00:00",
+      "date_gmt": "2026-12-14T13:00:00",
       "day": "",
       "format": "league",
       "home_score": null,
@@ -67453,8 +67453,8 @@
     {
       "away_score": null,
       "away_team_id": 292,
-      "date": "2026-12-12T18:30:00",
-      "date_gmt": "2026-12-12T15:30:00",
+      "date": "2026-12-11T19:00:00",
+      "date_gmt": "2026-12-11T16:00:00",
       "day": "",
       "format": "league",
       "home_score": null,
@@ -67485,8 +67485,8 @@
     {
       "away_score": null,
       "away_team_id": 267,
-      "date": "2026-12-12T21:00:00",
-      "date_gmt": "2026-12-12T18:00:00",
+      "date": "2026-12-12T19:00:00",
+      "date_gmt": "2026-12-12T16:00:00",
       "day": "",
       "format": "league",
       "home_score": null,
@@ -74690,7 +74690,7 @@
       "day": "",
       "format": "league",
       "home_score": null,
-      "home_team_id": 17837,
+      "home_team_id": 340,
       "id": 19227,
       "is_placeholder": false,
       "leagues": [
@@ -74701,7 +74701,7 @@
       "outcome": {},
       "raw_main_results": [],
       "raw_teams": [
-        17837,
+        340,
         14180
       ],
       "seasons": [
@@ -74709,7 +74709,9 @@
       ],
       "slug": "19227",
       "status": "future",
-      "venues": [],
+      "venues": [
+        143
+      ],
       "winner_id": null
     },
     {
@@ -74976,7 +74978,7 @@
       "day": "",
       "format": "league",
       "home_score": null,
-      "home_team_id": 17858,
+      "home_team_id": 326,
       "id": 19236,
       "is_placeholder": false,
       "leagues": [
@@ -74987,7 +74989,7 @@
       "outcome": {},
       "raw_main_results": [],
       "raw_teams": [
-        17858,
+        326,
         6048
       ],
       "seasons": [
@@ -74995,7 +74997,9 @@
       ],
       "slug": "19236",
       "status": "future",
-      "venues": [],
+      "venues": [
+        38
+      ],
       "winner_id": null
     },
     {
@@ -82889,9 +82893,41 @@
       "status": "future",
       "venues": [],
       "winner_id": null
+    },
+    {
+      "away_score": null,
+      "away_team_id": 344,
+      "date": "2026-12-09T19:00:18",
+      "date_gmt": "2026-12-09T16:00:18",
+      "day": "",
+      "format": "league",
+      "home_score": null,
+      "home_team_id": 294,
+      "id": 20617,
+      "is_placeholder": false,
+      "leagues": [
+        432
+      ],
+      "minutes": "90",
+      "name": "Azam vs Mashujaa",
+      "outcome": {},
+      "raw_main_results": [],
+      "raw_teams": [
+        294,
+        344
+      ],
+      "seasons": [
+        431
+      ],
+      "slug": "azam-vs-mashujaa",
+      "status": "future",
+      "venues": [
+        280
+      ],
+      "winner_id": null
     }
   ],
   "resource": "events",
-  "scraped_at": "2026-11-30T08:04:25+00:00",
+  "scraped_at": "2026-12-01T01:52:47+00:00",
   "source": "ligikuu"
 }
