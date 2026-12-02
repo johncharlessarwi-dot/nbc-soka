@@ -20,10 +20,10 @@
       417,
       431
     ],
-    "delta_count": 8,
+    "delta_count": 4,
     "full": false,
     "incremental": true,
-    "modified_after": "2026-11-30T07:04:20+00:00"
+    "modified_after": "2026-12-01T00:52:42+00:00"
   },
   "items": [
     {
@@ -79836,7 +79836,7 @@
     },
     {
       "away_score": null,
-      "away_team_id": 19406,
+      "away_team_id": 10893,
       "date": "2026-12-04T16:00:00",
       "date_gmt": "2026-12-04T13:00:00",
       "day": "",
@@ -79854,7 +79854,7 @@
       "raw_main_results": [],
       "raw_teams": [
         337,
-        19406
+        10893
       ],
       "seasons": [
         431
@@ -79964,13 +79964,13 @@
     },
     {
       "away_score": null,
-      "away_team_id": 19406,
+      "away_team_id": 10893,
       "date": "2026-12-12T16:00:00",
       "date_gmt": "2026-12-12T13:00:00",
       "day": "",
       "format": "league",
       "home_score": null,
-      "home_team_id": 19409,
+      "home_team_id": 6043,
       "id": 19430,
       "is_placeholder": false,
       "leagues": [
@@ -79981,20 +79981,22 @@
       "outcome": {},
       "raw_main_results": [],
       "raw_teams": [
-        19409,
-        19406
+        6043,
+        10893
       ],
       "seasons": [
         431
       ],
       "slug": "19430",
       "status": "future",
-      "venues": [],
+      "venues": [
+        38
+      ],
       "winner_id": null
     },
     {
       "away_score": null,
-      "away_team_id": 19407,
+      "away_team_id": 6039,
       "date": "2026-12-12T16:00:00",
       "date_gmt": "2026-12-12T13:00:00",
       "day": "",
@@ -80012,7 +80014,7 @@
       "raw_main_results": [],
       "raw_teams": [
         354,
-        19407
+        6039
       ],
       "seasons": [
         431
@@ -81786,7 +81788,7 @@
       "day": "",
       "format": "league",
       "home_score": null,
-      "home_team_id": 19489,
+      "home_team_id": 6046,
       "id": 19506,
       "is_placeholder": false,
       "leagues": [
@@ -81797,7 +81799,7 @@
       "outcome": {},
       "raw_main_results": [],
       "raw_teams": [
-        19489,
+        6046,
         311
       ],
       "seasons": [
@@ -81805,7 +81807,9 @@
       ],
       "slug": "19506",
       "status": "future",
-      "venues": [],
+      "venues": [
+        93
+      ],
       "winner_id": null
     },
     {
@@ -82928,6 +82932,6 @@
     }
   ],
   "resource": "events",
-  "scraped_at": "2026-12-01T01:52:47+00:00",
+  "scraped_at": "2026-12-02T02:08:49+00:00",
   "source": "ligikuu"
 }

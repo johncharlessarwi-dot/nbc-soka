@@ -23,7 +23,7 @@
     "delta_count": 0,
     "full": false,
     "incremental": true,
-    "modified_after": "2026-11-30T07:04:20+00:00"
+    "modified_after": "2026-12-01T00:52:42+00:00"
   },
   "items": [
     {
@@ -89081,6 +89081,6 @@
     }
   ],
   "resource": "calendars",
-  "scraped_at": "2026-12-01T01:52:47+00:00",
+  "scraped_at": "2026-12-02T02:08:50+00:00",
   "source": "ligikuu"
 }
