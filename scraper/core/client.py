@@ -115,7 +115,7 @@ class WPClient:
                         raise FetchError('Scraper response exceeds size limit', retryable=False)
 
                     body = bytearray()
-                    for chunk in response.iter_bytes():
+                    for chunk in response.iter_bytes(chunk_size=64 * 1024):
                         if len(body) + len(chunk) > MAX_JSON_RESPONSE_BYTES:
                             raise FetchError('Scraper response exceeds size limit', retryable=False)
                         body.extend(chunk)
