@@ -92,7 +92,7 @@ def test_json_response_stream_stops_at_size_limit_without_buffering_full_body():
     chunks_read = []
     class BodyStream(httpx.SyncByteStream):
         def __iter__(self):
-            for _ in range(400):
+            for _ in range(401):
                 chunks_read.append(1)
                 yield b'x' * (64 * 1024)
 
