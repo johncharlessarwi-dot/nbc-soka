@@ -106,26 +106,30 @@ class WPClient:
         def _do() -> tuple[Any, httpx.Headers]:
             self._throttle()
             try:
-                response = self._client.get(url, params=params)
+                with self._client.stream("GET", url, params=params) as response:
+                    self._last_request_at = time.monotonic()
+                    status = response.status_code
+                    content_type = (response.headers.get("content-type") or "").lower()
+                    content_length = response.headers.get('content-length')
+                    if content_length and content_length.isdigit() and int(content_length) > MAX_JSON_RESPONSE_BYTES:
+                        raise FetchError('Scraper response exceeds size limit', retryable=False)
+
+                    body = bytearray()
+                    for chunk in response.iter_bytes():
+                        if len(body) + len(chunk) > MAX_JSON_RESPONSE_BYTES:
+                            raise FetchError('Scraper response exceeds size limit', retryable=False)
+                        body.extend(chunk)
+                    raw = bytes(body)
+                    headers = response.headers.copy()
             except httpx.TimeoutException as exc:
                 raise FetchError(f"timeout from {url}: {exc}") from exc
-            self._last_request_at = time.monotonic()
 
-            status = response.status_code
             # Rate limit / temporary blocks
             if status in {429, 502, 503, 504} or status >= 500:
-                raise FetchError(f"{status} from {url}: {response.text[:300]}")
+                raise FetchError(f"{status} from {url}: {raw[:300]!r}")
             if status >= 400:
-                # 4xx other than 429: still surface body; retry a couple times in case of flaky WAF
-                raise FetchError(f"{status} from {url}: {response.text[:300]}", retryable=False)
-
-            content_type = (response.headers.get("content-type") or "").lower()
-            content_length = response.headers.get('content-length')
-            if content_length and content_length.isdigit() and int(content_length) > MAX_JSON_RESPONSE_BYTES:
-                raise FetchError('Scraper response exceeds size limit', retryable=False)
-            raw = response.content
-            if len(raw) > MAX_JSON_RESPONSE_BYTES:
-                raise FetchError('Scraper response exceeds size limit', retryable=False)
+                # 4xx other than 429: surface a bounded response excerpt without retrying.
+                raise FetchError(f"{status} from {url}: {raw[:300]!r}", retryable=False)
             if "json" not in content_type and raw[:1] not in (b"{", b"["):
                 raise FetchError(
                     f"non-JSON from {url} (content-type={content_type!r}): {raw[:200]!r}"
@@ -143,7 +147,7 @@ class WPClient:
                     f"API error object from {url}: {self._describe_payload(payload)}"
                 )
 
-            return payload, response.headers
+            return payload, headers
 
         return _do()
 
