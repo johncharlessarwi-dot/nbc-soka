@@ -83,3 +83,23 @@ def test_json_response_size_limit_rejects_actual_oversized_body():
         client._client = httpx.Client(transport=httpx.MockTransport(respond))
         with pytest.raises(FetchError, match='size limit'):
             client.get_json('/events')
+
+
+def test_json_response_stream_stops_at_size_limit_without_buffering_full_body():
+    import httpx
+    import pytest
+
+    chunks_read = []
+    def respond(request):
+        def body():
+            for _ in range(4):
+                chunks_read.append(1)
+                yield b'x' * (8 * 1024 * 1024)
+        return httpx.Response(200, headers={'Content-Type': 'application/json'}, stream=httpx.ByteStream(b'{}')) if False else httpx.Response(200, headers={'Content-Type': 'application/json'}, stream=httpx.IteratorByteStream(body()))
+
+    with WPClient(base_url='https://example.com', user_agent='nbc-soka-test', max_retries=1) as client:
+        client._client.close()
+        client._client = httpx.Client(transport=httpx.MockTransport(respond))
+        with pytest.raises(FetchError, match='size limit'):
+            client.get_json('/events')
+    assert len(chunks_read) <= 4
