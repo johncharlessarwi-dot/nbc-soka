@@ -512,3 +512,9 @@ button:focus-visible {
     transition: none !important;
   }
 }
+
+:where(a,button,input,select,textarea,[role="button"]):focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+button,select,input{min-height:44px}
+img{max-width:100%;height:auto}
+@media(max-width:540px){.app{width:min(100% - 1rem,720px);padding-top:1rem}.top{gap:.75rem}.top>*{min-width:0}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
