@@ -20,10 +20,10 @@
       417,
       431
     ],
-    "delta_count": 0,
+    "delta_count": 4,
     "full": false,
     "incremental": true,
-    "modified_after": "2026-12-03T06:02:04+00:00"
+    "modified_after": "2026-12-04T06:51:34+00:00"
   },
   "items": [
     {
@@ -67163,13 +67163,13 @@
       "winner_id": 322
     },
     {
-      "away_score": null,
+      "away_score": 0,
       "away_team_id": 288,
       "date": "2026-12-04T14:00:00",
       "date_gmt": "2026-12-04T11:00:00",
       "day": "",
       "format": "league",
-      "home_score": null,
+      "home_score": 1,
       "home_team_id": 325,
       "id": 17395,
       "is_placeholder": false,
@@ -67178,8 +67178,14 @@
       ],
       "minutes": "90",
       "name": "TRA United vs Polisi Tanzania",
-      "outcome": {},
-      "raw_main_results": [],
+      "outcome": {
+        "288": "loss",
+        "325": "win"
+      },
+      "raw_main_results": [
+        "1",
+        " 0"
+      ],
       "raw_teams": [
         325,
         288
@@ -67188,20 +67194,20 @@
         431
       ],
       "slug": "17395",
-      "status": "future",
+      "status": "publish",
       "venues": [
         143
       ],
-      "winner_id": null
+      "winner_id": 325
     },
     {
-      "away_score": null,
+      "away_score": 2,
       "away_team_id": 321,
       "date": "2026-12-04T16:15:00",
       "date_gmt": "2026-12-04T13:15:00",
       "day": "",
       "format": "league",
-      "home_score": null,
+      "home_score": 3,
       "home_team_id": 285,
       "id": 17396,
       "is_placeholder": false,
@@ -67210,8 +67216,14 @@
       ],
       "minutes": "90",
       "name": "Mbeya City vs Pamba Jiji",
-      "outcome": {},
-      "raw_main_results": [],
+      "outcome": {
+        "285": "win",
+        "321": "loss"
+      },
+      "raw_main_results": [
+        "3",
+        "2"
+      ],
       "raw_teams": [
         285,
         321
@@ -67220,11 +67232,11 @@
         431
       ],
       "slug": "17396",
-      "status": "future",
+      "status": "publish",
       "venues": [
         31
       ],
-      "winner_id": null
+      "winner_id": 285
     },
     {
       "away_score": null,
@@ -74619,13 +74631,13 @@
       "winner_id": 283
     },
     {
-      "away_score": null,
+      "away_score": 0,
       "away_team_id": 315,
       "date": "2026-12-04T16:00:00",
       "date_gmt": "2026-12-04T13:00:00",
       "day": "",
       "format": "league",
-      "home_score": null,
+      "home_score": 3,
       "home_team_id": 330,
       "id": 19225,
       "is_placeholder": false,
@@ -74634,8 +74646,14 @@
       ],
       "minutes": "90",
       "name": "Rhino Rangers vs KenGold FC",
-      "outcome": {},
-      "raw_main_results": [],
+      "outcome": {
+        "315": "loss",
+        "330": "win"
+      },
+      "raw_main_results": [
+        "3",
+        "0"
+      ],
       "raw_teams": [
         330,
         315
@@ -74644,20 +74662,20 @@
         431
       ],
       "slug": "19225",
-      "status": "future",
+      "status": "publish",
       "venues": [
         423
       ],
-      "winner_id": null
+      "winner_id": 330
     },
     {
-      "away_score": null,
+      "away_score": 1,
       "away_team_id": 283,
-      "date": "2026-12-04T16:00:00",
-      "date_gmt": "2026-12-04T13:00:00",
+      "date": "2026-12-04T15:00:00",
+      "date_gmt": "2026-12-04T12:00:00",
       "day": "",
       "format": "league",
-      "home_score": null,
+      "home_score": 2,
       "home_team_id": 6048,
       "id": 19226,
       "is_placeholder": false,
@@ -74666,8 +74684,14 @@
       ],
       "minutes": "90",
       "name": "Kigamboni United vs Mtibwa Sugar",
-      "outcome": {},
-      "raw_main_results": [],
+      "outcome": {
+        "283": "loss",
+        "6048": "win"
+      },
+      "raw_main_results": [
+        "2",
+        "1"
+      ],
       "raw_teams": [
         6048,
         283
@@ -74676,11 +74700,11 @@
         431
       ],
       "slug": "19226",
-      "status": "future",
+      "status": "publish",
       "venues": [
-        442
+        309
       ],
-      "winner_id": null
+      "winner_id": 6048
     },
     {
       "away_score": null,
@@ -82932,6 +82956,6 @@
     }
   ],
   "resource": "events",
-  "scraped_at": "2026-12-04T07:51:39+00:00",
+  "scraped_at": "2026-12-04T20:43:51+00:00",
   "source": "ligikuu"
 }

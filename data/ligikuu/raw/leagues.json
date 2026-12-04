@@ -866,7 +866,7 @@
           }
         ]
       },
-      "count": 27,
+      "count": 29,
       "description": "",
       "id": 447,
       "link": "https://ligikuu.co.tz/league/first-league-group-a-2026-2027-standing/",
@@ -1681,7 +1681,7 @@
           }
         ]
       },
-      "count": 26,
+      "count": 27,
       "description": "",
       "id": 448,
       "link": "https://ligikuu.co.tz/league/first-league-group-b-2026-2027/",
@@ -2659,7 +2659,7 @@
           }
         ]
       },
-      "count": 551,
+      "count": 553,
       "description": "",
       "id": 445,
       "link": "https://ligikuu.co.tz/league/nbc-championship-league-2026-2027/",
@@ -3800,7 +3800,7 @@
           }
         ]
       },
-      "count": 494,
+      "count": 496,
       "description": "",
       "id": 432,
       "link": "https://ligikuu.co.tz/league/nbc-premier-league-2026-2027/",
@@ -5221,6 +5221,6 @@
     }
   ],
   "resource": "leagues",
-  "scraped_at": "2026-12-04T07:51:35+00:00",
+  "scraped_at": "2026-12-04T20:43:47+00:00",
   "source": "ligikuu"
 }

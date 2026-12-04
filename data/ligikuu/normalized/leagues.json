@@ -44,7 +44,7 @@
       "slug": "first-league-group-a-2025-2026"
     },
     {
-      "count": 27,
+      "count": 29,
       "description": "",
       "id": 447,
       "name": "FIRST LEAGUE GROUP A 2026/2027",
@@ -84,7 +84,7 @@
       "slug": "first-league-group-b-2025-2026"
     },
     {
-      "count": 26,
+      "count": 27,
       "description": "",
       "id": 448,
       "name": "FIRST LEAGUE GROUP B 2026/2027",
@@ -132,7 +132,7 @@
       "slug": "nbc-championship-2025-2026"
     },
     {
-      "count": 551,
+      "count": 553,
       "description": "",
       "id": 445,
       "name": "NBC CHAMPIONSHIP LEAGUE 2026/2027",
@@ -188,7 +188,7 @@
       "slug": "nbc-premier-league-2025-2026"
     },
     {
-      "count": 494,
+      "count": 496,
       "description": "",
       "id": 432,
       "name": "NBC PREMIER LEAGUE 2026/2027",
@@ -261,6 +261,6 @@
     }
   ],
   "resource": "leagues",
-  "scraped_at": "2026-12-04T07:51:35+00:00",
+  "scraped_at": "2026-12-04T20:43:47+00:00",
   "source": "ligikuu"
 }

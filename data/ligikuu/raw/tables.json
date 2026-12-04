@@ -23,7 +23,7 @@
     "delta_count": 0,
     "full": false,
     "incremental": true,
-    "modified_after": "2026-12-03T06:02:04+00:00"
+    "modified_after": "2026-12-04T06:51:34+00:00"
   },
   "items": [
     {
@@ -5695,6 +5695,6 @@
     }
   ],
   "resource": "tables",
-  "scraped_at": "2026-12-04T07:51:37+00:00",
+  "scraped_at": "2026-12-04T20:43:49+00:00",
   "source": "ligikuu"
 }

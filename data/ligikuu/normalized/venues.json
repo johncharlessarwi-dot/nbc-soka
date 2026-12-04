@@ -179,7 +179,7 @@
       "slug": "jamhuri-stadium-dodoma"
     },
     {
-      "count": 71,
+      "count": 72,
       "description": "",
       "id": 30,
       "name": "Jamhuri Stadium, Morogoro",
@@ -219,7 +219,7 @@
       "slug": "karume-stadium-mara"
     },
     {
-      "count": 77,
+      "count": 78,
       "description": "",
       "id": 309,
       "name": "KMC Complex, DSM",
@@ -243,7 +243,7 @@
       "slug": "liti-stadiumsingida"
     },
     {
-      "count": 143,
+      "count": 144,
       "description": "",
       "id": 38,
       "name": "Mabatini Stadium, Pwani",
@@ -395,7 +395,7 @@
       "slug": "samora-stadium-iringa"
     },
     {
-      "count": 135,
+      "count": 136,
       "description": "",
       "id": 143,
       "name": "Sheikh Amri Abeid, Arusha",
@@ -411,7 +411,7 @@
       "slug": "singida-bs"
     },
     {
-      "count": 110,
+      "count": 111,
       "description": "",
       "id": 31,
       "name": "Sokoine Stadium, Mbeya",
@@ -419,7 +419,7 @@
       "slug": "sokoine-stadium-mbeya"
     },
     {
-      "count": 14,
+      "count": 15,
       "description": "",
       "id": 423,
       "name": "Tabora Boys Stadium, Tabora",
@@ -468,6 +468,6 @@
     }
   ],
   "resource": "venues",
-  "scraped_at": "2026-12-04T07:51:36+00:00",
+  "scraped_at": "2026-12-04T20:43:48+00:00",
   "source": "ligikuu"
 }
