@@ -20,10 +20,10 @@
       417,
       431
     ],
-    "delta_count": 0,
+    "delta_count": 10,
     "full": false,
     "incremental": true,
-    "modified_after": "2026-12-04T19:43:46+00:00"
+    "modified_after": "2026-12-05T06:35:33+00:00"
   },
   "items": [
     {
@@ -67239,13 +67239,13 @@
       "winner_id": 285
     },
     {
-      "away_score": null,
+      "away_score": 1,
       "away_team_id": 2582,
       "date": "2026-12-05T19:00:00",
       "date_gmt": "2026-12-05T16:00:00",
       "day": "",
       "format": "league",
-      "home_score": null,
+      "home_score": 0,
       "home_team_id": 278,
       "id": 17397,
       "is_placeholder": false,
@@ -67254,8 +67254,14 @@
       ],
       "minutes": "90",
       "name": "Coastal Union vs Fountain Gate",
-      "outcome": {},
-      "raw_main_results": [],
+      "outcome": {
+        "2582": "win",
+        "278": "loss"
+      },
+      "raw_main_results": [
+        "0",
+        "1"
+      ],
       "raw_teams": [
         278,
         2582
@@ -67264,20 +67270,20 @@
         431
       ],
       "slug": "17397",
-      "status": "future",
+      "status": "publish",
       "venues": [
         25
       ],
-      "winner_id": null
+      "winner_id": 2582
     },
     {
-      "away_score": null,
+      "away_score": 0,
       "away_team_id": 268,
       "date": "2026-12-05T16:00:00",
       "date_gmt": "2026-12-05T13:00:00",
       "day": "",
       "format": "league",
-      "home_score": null,
+      "home_score": 2,
       "home_team_id": 344,
       "id": 17398,
       "is_placeholder": false,
@@ -67286,8 +67292,14 @@
       ],
       "minutes": "90",
       "name": "Mashujaa fc vs JKT Tanzania",
-      "outcome": {},
-      "raw_main_results": [],
+      "outcome": {
+        "268": "loss",
+        "344": "win"
+      },
+      "raw_main_results": [
+        "2",
+        "0"
+      ],
       "raw_teams": [
         344,
         268
@@ -67296,11 +67308,11 @@
         431
       ],
       "slug": "17398",
-      "status": "future",
+      "status": "publish",
       "venues": [
         97
       ],
-      "winner_id": null
+      "winner_id": 344
     },
     {
       "away_score": null,
@@ -74707,13 +74719,13 @@
       "winner_id": 6048
     },
     {
-      "away_score": null,
+      "away_score": 1,
       "away_team_id": 14180,
       "date": "2026-12-05T16:00:00",
       "date_gmt": "2026-12-05T13:00:00",
       "day": "",
       "format": "league",
-      "home_score": null,
+      "home_score": 1,
       "home_team_id": 340,
       "id": 19227,
       "is_placeholder": false,
@@ -74722,8 +74734,14 @@
       ],
       "minutes": "90",
       "name": "Mbuni vs Bandari Tanzania",
-      "outcome": {},
-      "raw_main_results": [],
+      "outcome": {
+        "14180": "draw",
+        "340": "draw"
+      },
+      "raw_main_results": [
+        "1",
+        "1"
+      ],
       "raw_teams": [
         340,
         14180
@@ -74732,20 +74750,20 @@
         431
       ],
       "slug": "19227",
-      "status": "future",
+      "status": "publish",
       "venues": [
         143
       ],
       "winner_id": null
     },
     {
-      "away_score": null,
+      "away_score": 1,
       "away_team_id": 4536,
       "date": "2026-12-05T16:00:00",
       "date_gmt": "2026-12-05T13:00:00",
       "day": "",
       "format": "league",
-      "home_score": null,
+      "home_score": 2,
       "home_team_id": 312,
       "id": 19228,
       "is_placeholder": false,
@@ -74753,9 +74771,15 @@
         445
       ],
       "minutes": "90",
-      "name": "Mbeya Kwanza vs TMA",
-      "outcome": {},
-      "raw_main_results": [],
+      "name": "Tabora United vs TMA",
+      "outcome": {
+        "312": "win",
+        "4536": "loss"
+      },
+      "raw_main_results": [
+        "2",
+        "1"
+      ],
       "raw_teams": [
         312,
         4536
@@ -74764,20 +74788,20 @@
         431
       ],
       "slug": "19228",
-      "status": "future",
+      "status": "publish",
       "venues": [
         125
       ],
-      "winner_id": null
+      "winner_id": 312
     },
     {
-      "away_score": null,
+      "away_score": 0,
       "away_team_id": 266,
       "date": "2026-12-05T16:00:00",
       "date_gmt": "2026-12-05T13:00:00",
       "day": "",
       "format": "league",
-      "home_score": null,
+      "home_score": 1,
       "home_team_id": 290,
       "id": 19229,
       "is_placeholder": false,
@@ -74786,8 +74810,14 @@
       ],
       "minutes": "90",
       "name": "Tanzania Prisons vs Bigman FC",
-      "outcome": {},
-      "raw_main_results": [],
+      "outcome": {
+        "266": "loss",
+        "290": "win"
+      },
+      "raw_main_results": [
+        "1",
+        "0"
+      ],
       "raw_teams": [
         290,
         266
@@ -74796,11 +74826,11 @@
         431
       ],
       "slug": "19229",
-      "status": "future",
+      "status": "publish",
       "venues": [
         31
       ],
-      "winner_id": null
+      "winner_id": 290
     },
     {
       "away_score": null,
@@ -79827,13 +79857,13 @@
       "winner_id": null
     },
     {
-      "away_score": null,
+      "away_score": 1,
       "away_team_id": 6041,
       "date": "2026-12-04T16:00:00",
       "date_gmt": "2026-12-04T13:00:00",
       "day": "",
       "format": "league",
-      "home_score": null,
+      "home_score": 0,
       "home_team_id": 10892,
       "id": 19425,
       "is_placeholder": false,
@@ -79842,8 +79872,14 @@
       ],
       "minutes": "90",
       "name": "Moro Kids vs Magnet FC",
-      "outcome": {},
-      "raw_main_results": [],
+      "outcome": {
+        "10892": "loss",
+        "6041": "win"
+      },
+      "raw_main_results": [
+        "0",
+        "1"
+      ],
       "raw_teams": [
         10892,
         6041
@@ -79852,20 +79888,20 @@
         431
       ],
       "slug": "19425",
-      "status": "future",
+      "status": "publish",
       "venues": [
         30
       ],
-      "winner_id": null
+      "winner_id": 6041
     },
     {
-      "away_score": null,
+      "away_score": 1,
       "away_team_id": 10893,
       "date": "2026-12-04T16:00:00",
       "date_gmt": "2026-12-04T13:00:00",
       "day": "",
       "format": "league",
-      "home_score": null,
+      "home_score": 2,
       "home_team_id": 337,
       "id": 19426,
       "is_placeholder": false,
@@ -79874,8 +79910,14 @@
       ],
       "minutes": "90",
       "name": "Pan African vs Hausang",
-      "outcome": {},
-      "raw_main_results": [],
+      "outcome": {
+        "10893": "loss",
+        "337": "win"
+      },
+      "raw_main_results": [
+        "2",
+        "1"
+      ],
       "raw_teams": [
         337,
         10893
@@ -79884,20 +79926,20 @@
         431
       ],
       "slug": "19426",
-      "status": "future",
+      "status": "publish",
       "venues": [
         38
       ],
-      "winner_id": null
+      "winner_id": 337
     },
     {
-      "away_score": null,
+      "away_score": 0,
       "away_team_id": 354,
       "date": "2026-12-05T16:00:00",
       "date_gmt": "2026-12-05T13:00:00",
       "day": "",
       "format": "league",
-      "home_score": null,
+      "home_score": 1,
       "home_team_id": 6043,
       "id": 19427,
       "is_placeholder": false,
@@ -79906,8 +79948,14 @@
       ],
       "minutes": "90",
       "name": "Nyumbu vs Dar City",
-      "outcome": {},
-      "raw_main_results": [],
+      "outcome": {
+        "354": "loss",
+        "6043": "win"
+      },
+      "raw_main_results": [
+        "1",
+        "0"
+      ],
       "raw_teams": [
         6043,
         354
@@ -79916,11 +79964,11 @@
         431
       ],
       "slug": "19427",
-      "status": "future",
+      "status": "publish",
       "venues": [
         38
       ],
-      "winner_id": null
+      "winner_id": 6043
     },
     {
       "away_score": null,
@@ -81679,13 +81727,13 @@
       "winner_id": 6046
     },
     {
-      "away_score": null,
+      "away_score": 3,
       "away_team_id": 333,
       "date": "2026-12-04T16:00:00",
       "date_gmt": "2026-12-04T13:00:00",
       "day": "",
       "format": "league",
-      "home_score": null,
+      "home_score": 2,
       "home_team_id": 19485,
       "id": 19502,
       "is_placeholder": false,
@@ -81694,8 +81742,14 @@
       ],
       "minutes": "90",
       "name": "Mt. Hanang vs Alliance",
-      "outcome": {},
-      "raw_main_results": [],
+      "outcome": {
+        "19485": "loss",
+        "333": "win"
+      },
+      "raw_main_results": [
+        "2",
+        "3"
+      ],
       "raw_teams": [
         19485,
         333
@@ -81704,13 +81758,13 @@
         431
       ],
       "slug": "19502",
-      "status": "future",
+      "status": "publish",
       "venues": [],
-      "winner_id": null
+      "winner_id": 333
     },
     {
       "away_score": null,
-      "away_team_id": 19489,
+      "away_team_id": 6046,
       "date": "2026-12-05T16:00:00",
       "date_gmt": "2026-12-05T13:00:00",
       "day": "",
@@ -81728,13 +81782,13 @@
       "raw_main_results": [],
       "raw_teams": [
         19469,
-        19489
+        6046
       ],
       "seasons": [
         431
       ],
       "slug": "19503",
-      "status": "future",
+      "status": "publish",
       "venues": [
         97
       ],
@@ -82956,6 +83010,6 @@
     }
   ],
   "resource": "events",
-  "scraped_at": "2026-12-05T07:35:39+00:00",
+  "scraped_at": "2026-12-05T20:23:08+00:00",
   "source": "ligikuu"
 }

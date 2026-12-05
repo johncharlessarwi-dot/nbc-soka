@@ -3837,7 +3837,7 @@
           }
         ]
       },
-      "count": 41,
+      "count": 43,
       "description": "",
       "id": 97,
       "link": "https://ligikuu.co.tz/venue/lake-tanganyika-stadium-kigoma/",
@@ -4139,7 +4139,7 @@
           }
         ]
       },
-      "count": 144,
+      "count": 145,
       "description": "",
       "id": 38,
       "link": "https://ligikuu.co.tz/venue/mabatini-stadium-pwani/",
@@ -5196,7 +5196,7 @@
           }
         ]
       },
-      "count": 84,
+      "count": 86,
       "description": "",
       "id": 25,
       "link": "https://ligikuu.co.tz/venue/mkwakwani-stadium-tanga/",
@@ -5649,7 +5649,7 @@
           }
         ]
       },
-      "count": 55,
+      "count": 56,
       "description": "",
       "id": 125,
       "link": "https://ligikuu.co.tz/venue/nangwanda-sijaona-stadium/",
@@ -7008,7 +7008,7 @@
           }
         ]
       },
-      "count": 136,
+      "count": 137,
       "description": "",
       "id": 143,
       "link": "https://ligikuu.co.tz/venue/sheikh-amri-abeid/",
@@ -7310,7 +7310,7 @@
           }
         ]
       },
-      "count": 111,
+      "count": 112,
       "description": "",
       "id": 31,
       "link": "https://ligikuu.co.tz/venue/sokoine-stadium-mbeya/",
@@ -8333,6 +8333,6 @@
     }
   ],
   "resource": "venues",
-  "scraped_at": "2026-12-05T07:35:35+00:00",
+  "scraped_at": "2026-12-05T20:23:05+00:00",
   "source": "ligikuu"
 }
