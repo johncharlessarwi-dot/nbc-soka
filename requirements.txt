@@ -6,5 +6,6 @@ pydantic
 orjson
 tenacity
 fastapi
+opentelemetry-api<1.46
 uvicorn[standard]
 pytest
