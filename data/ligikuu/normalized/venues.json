@@ -171,7 +171,7 @@
       "slug": "ilulu-stadium"
     },
     {
-      "count": 87,
+      "count": 88,
       "description": "",
       "id": 29,
       "name": "Jamhuri Stadium, Dodoma",
@@ -179,7 +179,7 @@
       "slug": "jamhuri-stadium-dodoma"
     },
     {
-      "count": 72,
+      "count": 73,
       "description": "",
       "id": 30,
       "name": "Jamhuri Stadium, Morogoro",
@@ -203,7 +203,7 @@
       "slug": "kagera-sugar"
     },
     {
-      "count": 36,
+      "count": 37,
       "description": "",
       "id": 95,
       "name": "Kaitaba Stadium, Bukoba",
@@ -219,7 +219,7 @@
       "slug": "karume-stadium-mara"
     },
     {
-      "count": 78,
+      "count": 79,
       "description": "",
       "id": 309,
       "name": "KMC Complex, DSM",
@@ -299,7 +299,7 @@
       "slug": "mej-gen-isamuhyo-dsm"
     },
     {
-      "count": 86,
+      "count": 87,
       "description": "",
       "id": 25,
       "name": "Mkwakwani Stadium, Tanga",
@@ -395,7 +395,7 @@
       "slug": "samora-stadium-iringa"
     },
     {
-      "count": 137,
+      "count": 138,
       "description": "",
       "id": 143,
       "name": "Sheikh Amri Abeid, Arusha",
@@ -468,6 +468,6 @@
     }
   ],
   "resource": "venues",
-  "scraped_at": "2026-12-06T07:22:42+00:00",
+  "scraped_at": "2026-12-06T20:24:35+00:00",
   "source": "ligikuu"
 }
