@@ -5,6 +5,6 @@ typer
 pydantic
 orjson
 tenacity
-fastapi
+fastapi<0.165
 uvicorn[standard]
 pytest
