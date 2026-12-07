@@ -37,6 +37,26 @@ jobs:
       - name: pytest
         run: pytest tests/ -q
 
+  python-dependency-audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      - name: Install pip-audit
+        run: python -m pip install --upgrade pip-audit
+
+      - name: Audit Python runtime and API dependencies
+        run: pip-audit -r requirements.txt -r requirements-api.txt
+
   web-build:
     runs-on: ubuntu-latest
     timeout-minutes: 10
@@ -58,6 +78,9 @@ jobs:
 
       - name: Install
         run: npm ci
+
+      - name: Audit npm dependencies
+        run: npm audit --audit-level=low
 
       - name: Build
         run: npm run build
