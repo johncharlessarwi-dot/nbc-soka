@@ -37,7 +37,7 @@ jobs:
       - name: pytest
         run: pytest tests/ -q
 
-  python-dependency-audit:
+  python-security:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
@@ -51,11 +51,14 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Install pip-audit
-        run: python -m pip install --upgrade pip-audit
+      - name: Install security scanners
+        run: python -m pip install --upgrade pip-audit bandit
 
       - name: Audit Python runtime and API dependencies
         run: pip-audit -r requirements.txt -r requirements-api.txt
+
+      - name: Scan application code for common security issues
+        run: bandit -r api scraper -ll
 
   web-build:
     runs-on: ubuntu-latest
