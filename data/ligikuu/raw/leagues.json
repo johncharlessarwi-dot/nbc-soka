@@ -2659,7 +2659,7 @@
           }
         ]
       },
-      "count": 559,
+      "count": 560,
       "description": "",
       "id": 445,
       "link": "https://ligikuu.co.tz/league/nbc-championship-league-2026-2027/",
@@ -3800,7 +3800,7 @@
           }
         ]
       },
-      "count": 499,
+      "count": 503,
       "description": "",
       "id": 432,
       "link": "https://ligikuu.co.tz/league/nbc-premier-league-2026-2027/",
@@ -5221,6 +5221,6 @@
     }
   ],
   "resource": "leagues",
-  "scraped_at": "2026-12-06T20:24:34+00:00",
+  "scraped_at": "2026-12-07T07:57:01+00:00",
   "source": "ligikuu"
 }

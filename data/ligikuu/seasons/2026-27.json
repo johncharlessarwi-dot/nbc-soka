@@ -18311,13 +18311,13 @@
       "winner_id": 333
     },
     {
-      "away_score": null,
+      "away_score": 0,
       "away_team_id": 6046,
       "date": "2026-12-05T16:00:00",
       "date_gmt": "2026-12-05T13:00:00",
       "day": "",
       "format": "league",
-      "home_score": null,
+      "home_score": 3,
       "home_team_id": 19469,
       "id": 19503,
       "is_placeholder": false,
@@ -18326,8 +18326,14 @@
       ],
       "minutes": "90",
       "name": "Kigoma FC vs Endument",
-      "outcome": {},
-      "raw_main_results": [],
+      "outcome": {
+        "19469": "win",
+        "6046": "loss"
+      },
+      "raw_main_results": [
+        "3",
+        "0"
+      ],
       "raw_teams": [
         19469,
         6046
@@ -18340,16 +18346,16 @@
       "venues": [
         97
       ],
-      "winner_id": null
+      "winner_id": 19469
     },
     {
-      "away_score": null,
+      "away_score": 2,
       "away_team_id": 19476,
       "date": "2026-12-05T16:00:00",
       "date_gmt": "2026-12-05T13:00:00",
       "day": "",
       "format": "league",
-      "home_score": null,
+      "home_score": 3,
       "home_team_id": 14178,
       "id": 19504,
       "is_placeholder": false,
@@ -18358,8 +18364,14 @@
       ],
       "minutes": "90",
       "name": "NKIM vs Madini United",
-      "outcome": {},
-      "raw_main_results": [],
+      "outcome": {
+        "14178": "win",
+        "19476": "loss"
+      },
+      "raw_main_results": [
+        "3",
+        "2"
+      ],
       "raw_teams": [
         14178,
         19476
@@ -18368,11 +18380,11 @@
         431
       ],
       "slug": "19504",
-      "status": "future",
+      "status": "publish",
       "venues": [
         25
       ],
-      "winner_id": null
+      "winner_id": 14178
     },
     {
       "away_score": null,
@@ -19557,7 +19569,7 @@
       "winner_id": null
     }
   ],
-  "scraped_at": "2026-12-06T20:24:32+00:00",
+  "scraped_at": "2026-12-07T07:57:00+00:00",
   "season": {
     "id": 431,
     "name": "2026/27",
