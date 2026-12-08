@@ -38,10 +38,12 @@ class WPClient:
         max_retries: int = 5,
         min_delay_ms: int = 250,
     ) -> None:
-        if not isinstance(timeout_seconds, (int, float)) or not 0 < timeout_seconds <= 120:
-            raise ValueError('timeout_seconds must be positive')
+        if isinstance(timeout_seconds, bool) or not isinstance(timeout_seconds, (int, float)) or not 0 < timeout_seconds <= 120:
+            raise ValueError('timeout_seconds must be a number between 0 and 120')
         if type(min_delay_ms) is not int or not 0 <= min_delay_ms <= 60_000:
-            raise ValueError('min_delay_ms cannot be negative')
+            raise ValueError('min_delay_ms must be an integer between 0 and 60000')
+        if type(max_retries) is not int or not 1 <= max_retries <= 10:
+            raise ValueError('max_retries must be an integer between 1 and 10')
         parsed_base = urlsplit(base_url)
         if (parsed_base.scheme not in ('https', 'http') or not parsed_base.hostname or parsed_base.username or parsed_base.password or parsed_base.query or parsed_base.fragment):
             raise ValueError('Invalid scraper base URL')
@@ -58,8 +60,6 @@ class WPClient:
             timeout=httpx.Timeout(timeout_seconds, connect=min(15.0, timeout_seconds)),
             follow_redirects=False,
         )
-        if type(max_retries) is not int or not 1 <= max_retries <= 10:
-            raise ValueError('max_retries must be between 1 and 10')
         self._max_retries = max_retries
 
     def close(self) -> None:
