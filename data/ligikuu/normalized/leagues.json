@@ -132,7 +132,7 @@
       "slug": "nbc-championship-2025-2026"
     },
     {
-      "count": 560,
+      "count": 566,
       "description": "",
       "id": 445,
       "name": "NBC CHAMPIONSHIP LEAGUE 2026/2027",
@@ -188,7 +188,7 @@
       "slug": "nbc-premier-league-2025-2026"
     },
     {
-      "count": 503,
+      "count": 504,
       "description": "",
       "id": 432,
       "name": "NBC PREMIER LEAGUE 2026/2027",
@@ -261,6 +261,6 @@
     }
   ],
   "resource": "leagues",
-  "scraped_at": "2026-12-08T01:53:58+00:00",
+  "scraped_at": "2026-12-08T18:10:38+00:00",
   "source": "ligikuu"
 }
