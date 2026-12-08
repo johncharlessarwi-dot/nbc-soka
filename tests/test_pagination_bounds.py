@@ -448,3 +448,9 @@ def test_pagination_accepts_per_page_073():
     with WPClient(base_url='https://example.org', user_agent='test') as client:
         client.get_json = lambda path, params=None: ([], {})
         assert client.paginate('/events', per_page=73) == []
+
+
+def test_pagination_accepts_per_page_074():
+    with WPClient(base_url='https://example.org', user_agent='test') as client:
+        client.get_json = lambda path, params=None: ([], {})
+        assert client.paginate('/events', per_page=74) == []
