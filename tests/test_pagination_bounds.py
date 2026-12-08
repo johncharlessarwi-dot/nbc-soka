@@ -41,3 +41,10 @@ def test_get_json_rejects_cross_origin_urls_before_network():
 def test_client_rejects_unsafe_base_urls(base_url):
     with pytest.raises(ValueError, match='Invalid scraper base URL'):
         WPClient(base_url=base_url, user_agent='test')
+
+
+@pytest.mark.parametrize("page", [True, False, 1.5, "1.5", "", None, "１"])
+def test_pagination_rejects_coerced_or_non_ascii_start_pages(page):
+    with WPClient(base_url='https://example.org', user_agent='test') as client:
+        with pytest.raises(ValueError, match='Invalid starting page'):
+            client.paginate('/events', params={"page": page})
