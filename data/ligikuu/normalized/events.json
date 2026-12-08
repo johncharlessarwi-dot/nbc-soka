@@ -20,10 +20,10 @@
       417,
       431
     ],
-    "delta_count": 9,
+    "delta_count": 10,
     "full": false,
     "incremental": true,
-    "modified_after": "2026-12-06T19:24:32+00:00"
+    "modified_after": "2026-12-07T06:57:00+00:00"
   },
   "items": [
     {
@@ -81871,8 +81871,8 @@
     {
       "away_score": null,
       "away_team_id": 1665,
-      "date": "2026-12-06T16:00:00",
-      "date_gmt": "2026-12-06T13:00:00",
+      "date": "2026-12-07T16:00:00",
+      "date_gmt": "2026-12-07T13:00:00",
       "day": "",
       "format": "league",
       "home_score": null,
@@ -81894,7 +81894,7 @@
         431
       ],
       "slug": "19505",
-      "status": "future",
+      "status": "publish",
       "venues": [
         25
       ],
@@ -83052,6 +83052,6 @@
     }
   ],
   "resource": "events",
-  "scraped_at": "2026-12-07T07:57:05+00:00",
+  "scraped_at": "2026-12-08T01:54:02+00:00",
   "source": "ligikuu"
 }
