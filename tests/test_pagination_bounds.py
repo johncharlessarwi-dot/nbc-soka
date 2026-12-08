@@ -76,3 +76,9 @@ def test_pagination_accepts_per_page_011():
     with WPClient(base_url='https://example.org', user_agent='test') as client:
         client.get_json = lambda path, params=None: ([], {})
         assert client.paginate('/events', per_page=11) == []
+
+
+def test_pagination_accepts_per_page_012():
+    with WPClient(base_url='https://example.org', user_agent='test') as client:
+        client.get_json = lambda path, params=None: ([], {})
+        assert client.paginate('/events', per_page=12) == []
