@@ -165,7 +165,13 @@ class WPClient:
             raise ValueError('max_pages must be positive')
         query = dict(params or {})
         query["per_page"] = per_page
-        page = int(query.get("page") or 1)
+        raw_page = query.get("page", 1)
+        if type(raw_page) is int:
+            page = raw_page
+        elif isinstance(raw_page, str) and raw_page.isascii() and raw_page.isdecimal():
+            page = int(raw_page)
+        else:
+            raise ValueError('Invalid starting page')
         if not 1 <= page <= 100_000:
             raise ValueError('Invalid starting page')
         items: list[Any] = []
