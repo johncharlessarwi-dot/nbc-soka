@@ -37,3 +37,9 @@ def test_declared_content_length_rejects_oversized_values():
     with pytest.raises(FetchError, match="exceeds size limit") as error:
         _declared_response_length(str(MAX_JSON_RESPONSE_BYTES + 1))
     assert error.value.retryable is False
+
+
+def test_declared_content_length_rejects_extremely_long_decimal_header():
+    with pytest.raises(FetchError, match="exceeds size limit") as error:
+        _declared_response_length("9" * 100_000)
+    assert error.value.retryable is False
