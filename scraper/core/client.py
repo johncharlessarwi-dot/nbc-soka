@@ -26,6 +26,10 @@ def _declared_response_length(value: str | None) -> int | None:
         return None
     if not value.isascii() or not value.isdecimal():
         raise FetchError("Invalid scraper Content-Length", retryable=False)
+    # Avoid Python's large-integer conversion limit and needless work on
+    # attacker-controlled headers before converting the decimal string.
+    if len(value) > len(str(MAX_JSON_RESPONSE_BYTES)):
+        raise FetchError("Scraper response exceeds size limit", retryable=False)
     declared = int(value)
     if declared > MAX_JSON_RESPONSE_BYTES:
         raise FetchError("Scraper response exceeds size limit", retryable=False)
