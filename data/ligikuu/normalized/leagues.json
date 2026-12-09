@@ -188,7 +188,7 @@
       "slug": "nbc-premier-league-2025-2026"
     },
     {
-      "count": 504,
+      "count": 505,
       "description": "",
       "id": 432,
       "name": "NBC PREMIER LEAGUE 2026/2027",
@@ -261,6 +261,6 @@
     }
   ],
   "resource": "leagues",
-  "scraped_at": "2026-12-08T18:10:38+00:00",
+  "scraped_at": "2026-12-09T20:44:49+00:00",
   "source": "ligikuu"
 }

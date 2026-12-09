@@ -23,7 +23,7 @@
     "delta_count": 1,
     "full": false,
     "incremental": true,
-    "modified_after": "2026-12-08T00:53:57+00:00"
+    "modified_after": "2026-12-08T17:10:36+00:00"
   },
   "items": [
     {
@@ -83025,13 +83025,13 @@
       "winner_id": null
     },
     {
-      "away_score": null,
+      "away_score": 0,
       "away_team_id": 344,
       "date": "2026-12-09T19:00:18",
       "date_gmt": "2026-12-09T16:00:18",
       "day": "",
       "format": "league",
-      "home_score": null,
+      "home_score": 4,
       "home_team_id": 294,
       "id": 20617,
       "is_placeholder": false,
@@ -83040,8 +83040,14 @@
       ],
       "minutes": "90",
       "name": "Azam vs Mashujaa",
-      "outcome": {},
-      "raw_main_results": [],
+      "outcome": {
+        "294": "win",
+        "344": "loss"
+      },
+      "raw_main_results": [
+        "4",
+        "0"
+      ],
       "raw_teams": [
         294,
         344
@@ -83050,14 +83056,14 @@
         431
       ],
       "slug": "azam-vs-mashujaa",
-      "status": "future",
+      "status": "publish",
       "venues": [
         280
       ],
-      "winner_id": null
+      "winner_id": 294
     }
   ],
   "resource": "events",
-  "scraped_at": "2026-12-08T18:10:41+00:00",
+  "scraped_at": "2026-12-09T20:44:53+00:00",
   "source": "ligikuu"
 }

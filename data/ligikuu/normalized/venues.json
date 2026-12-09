@@ -59,7 +59,7 @@
       "slug": "amani-stadium-njombe"
     },
     {
-      "count": 50,
+      "count": 51,
       "description": "",
       "id": 280,
       "name": "Azam Complex, DSM",
@@ -468,6 +468,6 @@
     }
   ],
   "resource": "venues",
-  "scraped_at": "2026-12-08T18:10:39+00:00",
+  "scraped_at": "2026-12-09T20:44:50+00:00",
   "source": "ligikuu"
 }

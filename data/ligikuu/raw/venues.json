@@ -666,7 +666,7 @@
           }
         ]
       },
-      "count": 50,
+      "count": 51,
       "description": "",
       "id": 280,
       "link": "https://ligikuu.co.tz/venue/azam-complex-dsm/",
@@ -8333,6 +8333,6 @@
     }
   ],
   "resource": "venues",
-  "scraped_at": "2026-12-08T18:10:39+00:00",
+  "scraped_at": "2026-12-09T20:44:50+00:00",
   "source": "ligikuu"
 }
