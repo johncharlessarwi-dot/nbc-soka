@@ -111,8 +111,13 @@ class WPClient:
                     status = response.status_code
                     content_type = (response.headers.get("content-type") or "").lower()
                     content_length = response.headers.get('content-length')
-                    if content_length and content_length.isdigit() and int(content_length) > MAX_JSON_RESPONSE_BYTES:
-                        raise FetchError('Scraper response exceeds size limit', retryable=False)
+                    if content_length is not None:
+                        # A malformed or ambiguous size header is not trusted.
+                        if not content_length.isascii() or not content_length.isdecimal():
+                            raise FetchError('Invalid scraper Content-Length', retryable=False)
+                        declared_length = int(content_length)
+                        if declared_length > MAX_JSON_RESPONSE_BYTES:
+                            raise FetchError('Scraper response exceeds size limit', retryable=False)
 
                     body = bytearray()
                     for chunk in response.iter_bytes(chunk_size=64 * 1024):
