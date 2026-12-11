@@ -20,6 +20,22 @@ from scraper.utils.jsonio import loads
 MAX_JSON_RESPONSE_BYTES = 25 * 1024 * 1024
 
 
+def _declared_response_length(value: str | None) -> int | None:
+    """Parse a single unambiguous Content-Length value, failing closed."""
+    if value is None:
+        return None
+    if not value.isascii() or not value.isdecimal():
+        raise FetchError("Invalid scraper Content-Length", retryable=False)
+    # Avoid Python's large-integer conversion limit and needless work on
+    # attacker-controlled headers before converting the decimal string.
+    if len(value) > len(str(MAX_JSON_RESPONSE_BYTES)):
+        raise FetchError("Scraper response exceeds size limit", retryable=False)
+    declared = int(value)
+    if declared > MAX_JSON_RESPONSE_BYTES:
+        raise FetchError("Scraper response exceeds size limit", retryable=False)
+    return declared
+
+
 class FetchError(RuntimeError):
     """Raised for HTTP/API failures that may be retried."""
 
@@ -38,10 +54,12 @@ class WPClient:
         max_retries: int = 5,
         min_delay_ms: int = 250,
     ) -> None:
-        if not isinstance(timeout_seconds, (int, float)) or not 0 < timeout_seconds <= 120:
-            raise ValueError('timeout_seconds must be positive')
+        if isinstance(timeout_seconds, bool) or not isinstance(timeout_seconds, (int, float)) or not 0 < timeout_seconds <= 120:
+            raise ValueError('timeout_seconds must be a number between 0 and 120')
         if type(min_delay_ms) is not int or not 0 <= min_delay_ms <= 60_000:
-            raise ValueError('min_delay_ms cannot be negative')
+            raise ValueError('min_delay_ms must be an integer between 0 and 60000')
+        if type(max_retries) is not int or not 1 <= max_retries <= 10:
+            raise ValueError('max_retries must be an integer between 1 and 10')
         parsed_base = urlsplit(base_url)
         if (parsed_base.scheme not in ('https', 'http') or not parsed_base.hostname or parsed_base.username or parsed_base.password or parsed_base.query or parsed_base.fragment):
             raise ValueError('Invalid scraper base URL')
@@ -58,8 +76,6 @@ class WPClient:
             timeout=httpx.Timeout(timeout_seconds, connect=min(15.0, timeout_seconds)),
             follow_redirects=False,
         )
-        if type(max_retries) is not int or not 1 <= max_retries <= 10:
-            raise ValueError('max_retries must be between 1 and 10')
         self._max_retries = max_retries
 
     def close(self) -> None:
@@ -110,9 +126,7 @@ class WPClient:
                     self._last_request_at = time.monotonic()
                     status = response.status_code
                     content_type = (response.headers.get("content-type") or "").lower()
-                    content_length = response.headers.get('content-length')
-                    if content_length and content_length.isdigit() and int(content_length) > MAX_JSON_RESPONSE_BYTES:
-                        raise FetchError('Scraper response exceeds size limit', retryable=False)
+                    _declared_response_length(response.headers.get('content-length'))
 
                     body = bytearray()
                     for chunk in response.iter_bytes(chunk_size=64 * 1024):
