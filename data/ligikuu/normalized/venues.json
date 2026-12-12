@@ -35,7 +35,7 @@
       "slug": "aghakan"
     },
     {
-      "count": 19,
+      "count": 20,
       "description": "",
       "id": 427,
       "name": "Airtel Stadium, Singida",
@@ -115,7 +115,7 @@
       "slug": "ccm-kambarage-shinyanga"
     },
     {
-      "count": 54,
+      "count": 55,
       "description": "",
       "id": 106,
       "name": "CCM Kirumba, Mwanza",
@@ -171,7 +171,7 @@
       "slug": "ilulu-stadium"
     },
     {
-      "count": 88,
+      "count": 89,
       "description": "",
       "id": 29,
       "name": "Jamhuri Stadium, Dodoma",
@@ -179,7 +179,7 @@
       "slug": "jamhuri-stadium-dodoma"
     },
     {
-      "count": 73,
+      "count": 74,
       "description": "",
       "id": 30,
       "name": "Jamhuri Stadium, Morogoro",
@@ -267,7 +267,7 @@
       "slug": "majaliwa-stadium-lindi"
     },
     {
-      "count": 48,
+      "count": 49,
       "description": "",
       "id": 104,
       "name": "Majimaji Stadium, Songea",
@@ -459,7 +459,7 @@
       "slug": "uhuru-stadium"
     },
     {
-      "count": 66,
+      "count": 67,
       "description": "",
       "id": 93,
       "name": "Ushirika Stadium, Kilimanjaro",
@@ -468,6 +468,6 @@
     }
   ],
   "resource": "venues",
-  "scraped_at": "2026-12-11T09:10:25+00:00",
+  "scraped_at": "2026-12-12T05:47:44+00:00",
   "source": "ligikuu"
 }

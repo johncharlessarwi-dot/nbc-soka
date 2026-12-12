@@ -3871,13 +3871,13 @@
       "winner_id": 286
     },
     {
-      "away_score": null,
+      "away_score": 0,
       "away_team_id": 269,
       "date": "2026-12-11T14:00:00",
       "date_gmt": "2026-12-11T11:00:00",
       "day": "",
       "format": "league",
-      "home_score": null,
+      "home_score": 0,
       "home_team_id": 321,
       "id": 17400,
       "is_placeholder": false,
@@ -3886,8 +3886,14 @@
       ],
       "minutes": "90",
       "name": "Pamba Jiji vs Kagera sugar",
-      "outcome": {},
-      "raw_main_results": [],
+      "outcome": {
+        "269": "draw",
+        "321": "draw"
+      },
+      "raw_main_results": [
+        "0",
+        "0"
+      ],
       "raw_teams": [
         321,
         269
@@ -3896,7 +3902,7 @@
         431
       ],
       "slug": "17400",
-      "status": "future",
+      "status": "publish",
       "venues": [
         106
       ],
@@ -3999,13 +4005,13 @@
       "winner_id": null
     },
     {
-      "away_score": null,
+      "away_score": 0,
       "away_team_id": 292,
-      "date": "2026-12-11T19:00:00",
-      "date_gmt": "2026-12-11T16:00:00",
+      "date": "2026-12-11T16:15:00",
+      "date_gmt": "2026-12-11T13:15:00",
       "day": "",
       "format": "league",
-      "home_score": null,
+      "home_score": 7,
       "home_team_id": 2189,
       "id": 17404,
       "is_placeholder": false,
@@ -4014,8 +4020,14 @@
       ],
       "minutes": "90",
       "name": "Singida BS vs Young Africans",
-      "outcome": {},
-      "raw_main_results": [],
+      "outcome": {
+        "2189": "win",
+        "292": "loss"
+      },
+      "raw_main_results": [
+        "7",
+        "0"
+      ],
       "raw_teams": [
         2189,
         292
@@ -4024,11 +4036,11 @@
         431
       ],
       "slug": "17404",
-      "status": "future",
+      "status": "publish",
       "venues": [
         427
       ],
-      "winner_id": null
+      "winner_id": 2189
     },
     {
       "away_score": null,
@@ -11496,20 +11508,20 @@
         431
       ],
       "slug": "19233",
-      "status": "future",
+      "status": "publish",
       "venues": [
         29
       ],
       "winner_id": null
     },
     {
-      "away_score": null,
+      "away_score": 2,
       "away_team_id": 340,
       "date": "2026-12-11T16:00:00",
       "date_gmt": "2026-12-11T13:00:00",
       "day": "",
       "format": "league",
-      "home_score": null,
+      "home_score": 0,
       "home_team_id": 429,
       "id": 19234,
       "is_placeholder": false,
@@ -11518,8 +11530,14 @@
       ],
       "minutes": "90",
       "name": "Songea United vs Mbuni",
-      "outcome": {},
-      "raw_main_results": [],
+      "outcome": {
+        "340": "win",
+        "429": "loss"
+      },
+      "raw_main_results": [
+        "0",
+        "2"
+      ],
       "raw_teams": [
         429,
         340
@@ -11528,11 +11546,11 @@
         431
       ],
       "slug": "19234",
-      "status": "future",
+      "status": "publish",
       "venues": [
         104
       ],
-      "winner_id": null
+      "winner_id": 340
     },
     {
       "away_score": null,
@@ -19581,7 +19599,7 @@
       "winner_id": 294
     }
   ],
-  "scraped_at": "2026-12-11T09:10:23+00:00",
+  "scraped_at": "2026-12-12T05:47:42+00:00",
   "season": {
     "id": 431,
     "name": "2026/27",
