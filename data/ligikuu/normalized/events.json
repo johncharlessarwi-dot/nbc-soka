@@ -20,10 +20,10 @@
       417,
       431
     ],
-    "delta_count": 4,
+    "delta_count": 7,
     "full": false,
     "incremental": true,
-    "modified_after": "2026-12-11T08:10:23+00:00"
+    "modified_after": "2026-12-12T04:47:42+00:00"
   },
   "items": [
     {
@@ -67423,13 +67423,13 @@
       "winner_id": null
     },
     {
-      "away_score": null,
+      "away_score": 1,
       "away_team_id": 291,
       "date": "2026-12-12T16:15:00",
       "date_gmt": "2026-12-12T13:15:00",
       "day": "",
       "format": "league",
-      "home_score": null,
+      "home_score": 1,
       "home_team_id": 325,
       "id": 17402,
       "is_placeholder": false,
@@ -67438,8 +67438,14 @@
       ],
       "minutes": "90",
       "name": "TRA United vs Simba SC",
-      "outcome": {},
-      "raw_main_results": [],
+      "outcome": {
+        "291": "draw",
+        "325": "draw"
+      },
+      "raw_main_results": [
+        "1",
+        "1"
+      ],
       "raw_teams": [
         325,
         291
@@ -67448,20 +67454,20 @@
         431
       ],
       "slug": "17402",
-      "status": "future",
+      "status": "publish",
       "venues": [
         143
       ],
       "winner_id": null
     },
     {
-      "away_score": null,
+      "away_score": 0,
       "away_team_id": 288,
       "date": "2026-12-12T16:00:00",
       "date_gmt": "2026-12-12T13:00:00",
       "day": "",
       "format": "league",
-      "home_score": null,
+      "home_score": 0,
       "home_team_id": 2582,
       "id": 17403,
       "is_placeholder": false,
@@ -67470,8 +67476,14 @@
       ],
       "minutes": "90",
       "name": "Fountain Gate vs Polisi Tanzania",
-      "outcome": {},
-      "raw_main_results": [],
+      "outcome": {
+        "2582": "draw",
+        "288": "draw"
+      },
+      "raw_main_results": [
+        "0",
+        "0"
+      ],
       "raw_teams": [
         2582,
         288
@@ -67480,20 +67492,20 @@
         431
       ],
       "slug": "17403",
-      "status": "future",
+      "status": "publish",
       "venues": [
         313
       ],
       "winner_id": null
     },
     {
-      "away_score": 0,
+      "away_score": 7,
       "away_team_id": 292,
       "date": "2026-12-11T16:15:00",
       "date_gmt": "2026-12-11T13:15:00",
       "day": "",
       "format": "league",
-      "home_score": 7,
+      "home_score": 0,
       "home_team_id": 2189,
       "id": 17404,
       "is_placeholder": false,
@@ -67507,8 +67519,8 @@
         "292": "loss"
       },
       "raw_main_results": [
-        "7",
-        "0"
+        "0",
+        "7"
       ],
       "raw_teams": [
         2189,
@@ -67527,8 +67539,8 @@
     {
       "away_score": null,
       "away_team_id": 267,
-      "date": "2026-12-12T19:00:00",
-      "date_gmt": "2026-12-12T16:00:00",
+      "date": "2026-12-14T19:00:00",
+      "date_gmt": "2026-12-14T16:00:00",
       "day": "",
       "format": "league",
       "home_score": null,
@@ -75035,13 +75047,13 @@
       "winner_id": 340
     },
     {
-      "away_score": null,
+      "away_score": 1,
       "away_team_id": 290,
       "date": "2026-12-12T16:00:00",
       "date_gmt": "2026-12-12T13:00:00",
       "day": "",
       "format": "league",
-      "home_score": null,
+      "home_score": 1,
       "home_team_id": 14180,
       "id": 19235,
       "is_placeholder": false,
@@ -75050,8 +75062,14 @@
       ],
       "minutes": "90",
       "name": "Bandari Tanzania vs Tanzania Prisons",
-      "outcome": {},
-      "raw_main_results": [],
+      "outcome": {
+        "14180": "draw",
+        "290": "draw"
+      },
+      "raw_main_results": [
+        "1",
+        "1"
+      ],
       "raw_teams": [
         14180,
         290
@@ -75060,20 +75078,20 @@
         431
       ],
       "slug": "19235",
-      "status": "future",
+      "status": "publish",
       "venues": [
         125
       ],
       "winner_id": null
     },
     {
-      "away_score": null,
+      "away_score": 0,
       "away_team_id": 6048,
       "date": "2026-12-12T16:00:00",
       "date_gmt": "2026-12-12T13:00:00",
       "day": "",
       "format": "league",
-      "home_score": null,
+      "home_score": 1,
       "home_team_id": 326,
       "id": 19236,
       "is_placeholder": false,
@@ -75082,8 +75100,14 @@
       ],
       "minutes": "90",
       "name": "Transit Camp FC vs Kigamboni United",
-      "outcome": {},
-      "raw_main_results": [],
+      "outcome": {
+        "326": "win",
+        "6048": "loss"
+      },
+      "raw_main_results": [
+        "1",
+        "0"
+      ],
       "raw_teams": [
         326,
         6048
@@ -75092,20 +75116,20 @@
         431
       ],
       "slug": "19236",
-      "status": "future",
+      "status": "publish",
       "venues": [
         38
       ],
-      "winner_id": null
+      "winner_id": 326
     },
     {
-      "away_score": null,
+      "away_score": 0,
       "away_team_id": 312,
       "date": "2026-12-12T16:00:00",
       "date_gmt": "2026-12-12T13:00:00",
       "day": "",
       "format": "league",
-      "home_score": null,
+      "home_score": 2,
       "home_team_id": 330,
       "id": 19237,
       "is_placeholder": false,
@@ -75114,8 +75138,14 @@
       ],
       "minutes": "90",
       "name": "Rhino Rangers vs Mbeya Kwanza",
-      "outcome": {},
-      "raw_main_results": [],
+      "outcome": {
+        "312": "loss",
+        "330": "win"
+      },
+      "raw_main_results": [
+        "2",
+        "0"
+      ],
       "raw_teams": [
         330,
         312
@@ -75124,11 +75154,11 @@
         431
       ],
       "slug": "19237",
-      "status": "future",
+      "status": "publish",
       "venues": [
         423
       ],
-      "winner_id": null
+      "winner_id": 330
     },
     {
       "away_score": null,
@@ -83082,6 +83112,6 @@
     }
   ],
   "resource": "events",
-  "scraped_at": "2026-12-12T05:47:47+00:00",
+  "scraped_at": "2026-12-12T21:59:43+00:00",
   "source": "ligikuu"
 }

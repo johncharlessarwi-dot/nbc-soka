@@ -243,7 +243,7 @@
       "slug": "liti-stadiumsingida"
     },
     {
-      "count": 145,
+      "count": 147,
       "description": "",
       "id": 38,
       "name": "Mabatini Stadium, Pwani",
@@ -275,7 +275,7 @@
       "slug": "majimaji-stadium-songea"
     },
     {
-      "count": 40,
+      "count": 41,
       "description": "",
       "id": 132,
       "name": "Manungu - Turiani, Morogoro",
@@ -323,7 +323,7 @@
       "slug": "namungo-fc"
     },
     {
-      "count": 56,
+      "count": 57,
       "description": "",
       "id": 125,
       "name": "Nangwanda Sijaona, Mtwara",
@@ -363,7 +363,7 @@
       "slug": "nyamagana-stadium"
     },
     {
-      "count": 47,
+      "count": 48,
       "description": "",
       "id": 112,
       "name": "Nyankumbu Stadium, Geita",
@@ -395,7 +395,7 @@
       "slug": "samora-stadium-iringa"
     },
     {
-      "count": 138,
+      "count": 139,
       "description": "",
       "id": 143,
       "name": "Sheikh Amri Abeid, Arusha",
@@ -419,7 +419,7 @@
       "slug": "sokoine-stadium-mbeya"
     },
     {
-      "count": 15,
+      "count": 16,
       "description": "",
       "id": 423,
       "name": "Tabora Boys Stadium, Tabora",
@@ -427,7 +427,7 @@
       "slug": "tabora-boys-stadium-tabora"
     },
     {
-      "count": 30,
+      "count": 31,
       "description": "",
       "id": 313,
       "name": "Tanzanite Kwaraa, Manyara",
@@ -468,6 +468,6 @@
     }
   ],
   "resource": "venues",
-  "scraped_at": "2026-12-12T05:47:44+00:00",
+  "scraped_at": "2026-12-12T21:59:40+00:00",
   "source": "ligikuu"
 }

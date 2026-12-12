@@ -4139,7 +4139,7 @@
           }
         ]
       },
-      "count": 145,
+      "count": 147,
       "description": "",
       "id": 38,
       "link": "https://ligikuu.co.tz/venue/mabatini-stadium-pwani/",
@@ -4743,7 +4743,7 @@
           }
         ]
       },
-      "count": 40,
+      "count": 41,
       "description": "",
       "id": 132,
       "link": "https://ligikuu.co.tz/venue/manungu-turiani-morogoro/",
@@ -5649,7 +5649,7 @@
           }
         ]
       },
-      "count": 56,
+      "count": 57,
       "description": "",
       "id": 125,
       "link": "https://ligikuu.co.tz/venue/nangwanda-sijaona-stadium/",
@@ -6404,7 +6404,7 @@
           }
         ]
       },
-      "count": 47,
+      "count": 48,
       "description": "",
       "id": 112,
       "link": "https://ligikuu.co.tz/venue/nyankumbu-stadium/",
@@ -7008,7 +7008,7 @@
           }
         ]
       },
-      "count": 138,
+      "count": 139,
       "description": "",
       "id": 143,
       "link": "https://ligikuu.co.tz/venue/sheikh-amri-abeid/",
@@ -7461,7 +7461,7 @@
           }
         ]
       },
-      "count": 15,
+      "count": 16,
       "description": "",
       "id": 423,
       "link": "https://ligikuu.co.tz/venue/tabora-boys-stadium-tabora/",
@@ -7612,7 +7612,7 @@
           }
         ]
       },
-      "count": 30,
+      "count": 31,
       "description": "",
       "id": 313,
       "link": "https://ligikuu.co.tz/venue/tanzanite-kwaraa/",
@@ -8333,6 +8333,6 @@
     }
   ],
   "resource": "venues",
-  "scraped_at": "2026-12-12T05:47:44+00:00",
+  "scraped_at": "2026-12-12T21:59:40+00:00",
   "source": "ligikuu"
 }
