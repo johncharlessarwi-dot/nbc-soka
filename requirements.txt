@@ -3,7 +3,6 @@ httpx
 rich
 typer
 pydantic
-orjson
 tenacity
 fastapi
 opentelemetry-api<1.46
