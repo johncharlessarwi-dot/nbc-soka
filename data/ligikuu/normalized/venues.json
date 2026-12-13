@@ -219,7 +219,7 @@
       "slug": "karume-stadium-mara"
     },
     {
-      "count": 79,
+      "count": 80,
       "description": "",
       "id": 309,
       "name": "KMC Complex, DSM",
@@ -227,7 +227,7 @@
       "slug": "kmc-complex"
     },
     {
-      "count": 43,
+      "count": 44,
       "description": "",
       "id": 97,
       "name": "Lake Tanganyika Stadium, Kigoma",
@@ -243,7 +243,7 @@
       "slug": "liti-stadiumsingida"
     },
     {
-      "count": 147,
+      "count": 148,
       "description": "",
       "id": 38,
       "name": "Mabatini Stadium, Pwani",
@@ -395,7 +395,7 @@
       "slug": "samora-stadium-iringa"
     },
     {
-      "count": 139,
+      "count": 140,
       "description": "",
       "id": 143,
       "name": "Sheikh Amri Abeid, Arusha",
@@ -411,7 +411,7 @@
       "slug": "singida-bs"
     },
     {
-      "count": 112,
+      "count": 113,
       "description": "",
       "id": 31,
       "name": "Sokoine Stadium, Mbeya",
@@ -468,6 +468,6 @@
     }
   ],
   "resource": "venues",
-  "scraped_at": "2026-12-12T21:59:40+00:00",
+  "scraped_at": "2026-12-13T13:16:46+00:00",
   "source": "ligikuu"
 }
