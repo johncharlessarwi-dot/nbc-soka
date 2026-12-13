@@ -10,6 +10,8 @@
 
 # NBC Ligi Kuu Data
 
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
 **Free, automatic match scores and league tables for the Tanzania NBC Premier League (Ligi Kuu).**
 
 Built so journalists, fans, students, and app makers can use official-style league data without copying scores by hand.
