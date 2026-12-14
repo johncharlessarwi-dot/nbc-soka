@@ -3800,7 +3800,7 @@
           }
         ]
       },
-      "count": 511,
+      "count": 514,
       "description": "",
       "id": 432,
       "link": "https://ligikuu.co.tz/league/nbc-premier-league-2026-2027/",
@@ -5221,6 +5221,6 @@
     }
   ],
   "resource": "leagues",
-  "scraped_at": "2026-12-13T13:16:46+00:00",
+  "scraped_at": "2026-12-14T07:46:30+00:00",
   "source": "ligikuu"
 }

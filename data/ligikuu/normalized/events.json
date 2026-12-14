@@ -20,10 +20,10 @@
       417,
       431
     ],
-    "delta_count": 0,
+    "delta_count": 12,
     "full": false,
     "incremental": true,
-    "modified_after": "2026-12-12T20:59:38+00:00"
+    "modified_after": "2026-12-13T12:16:44+00:00"
   },
   "items": [
     {
@@ -67569,13 +67569,13 @@
       "winner_id": null
     },
     {
-      "away_score": null,
+      "away_score": 4,
       "away_team_id": 286,
       "date": "2026-12-13T16:00:00",
       "date_gmt": "2026-12-13T13:00:00",
       "day": "",
       "format": "league",
-      "home_score": null,
+      "home_score": 0,
       "home_team_id": 344,
       "id": 17406,
       "is_placeholder": false,
@@ -67584,8 +67584,14 @@
       ],
       "minutes": "90",
       "name": "Mashujaa FC vs Namungo FC",
-      "outcome": {},
-      "raw_main_results": [],
+      "outcome": {
+        "286": "win",
+        "344": "loss"
+      },
+      "raw_main_results": [
+        "0",
+        "4"
+      ],
       "raw_teams": [
         344,
         286
@@ -67594,20 +67600,20 @@
         431
       ],
       "slug": "17406",
-      "status": "future",
+      "status": "publish",
       "venues": [
         97
       ],
-      "winner_id": null
+      "winner_id": 286
     },
     {
-      "away_score": null,
+      "away_score": 1,
       "away_team_id": 268,
       "date": "2026-12-13T19:00:00",
       "date_gmt": "2026-12-13T16:00:00",
       "day": "",
       "format": "league",
-      "home_score": null,
+      "home_score": 2,
       "home_team_id": 322,
       "id": 17407,
       "is_placeholder": false,
@@ -67616,8 +67622,14 @@
       ],
       "minutes": "90",
       "name": "Geita Gold vs JKT Tanzania",
-      "outcome": {},
-      "raw_main_results": [],
+      "outcome": {
+        "268": "loss",
+        "322": "win"
+      },
+      "raw_main_results": [
+        "2",
+        "1"
+      ],
       "raw_teams": [
         322,
         268
@@ -67626,11 +67638,11 @@
         431
       ],
       "slug": "17407",
-      "status": "future",
+      "status": "publish",
       "venues": [
         434
       ],
-      "winner_id": null
+      "winner_id": 322
     },
     {
       "away_score": null,
@@ -75137,7 +75149,7 @@
         445
       ],
       "minutes": "90",
-      "name": "Rhino Rangers vs Mbeya Kwanza",
+      "name": "Rhino Rangers vs Tabora United",
       "outcome": {
         "312": "loss",
         "330": "win"
@@ -75161,13 +75173,13 @@
       "winner_id": 330
     },
     {
-      "away_score": null,
+      "away_score": 0,
       "away_team_id": 266,
       "date": "2026-12-13T16:00:00",
       "date_gmt": "2026-12-13T13:00:00",
       "day": "",
       "format": "league",
-      "home_score": null,
+      "home_score": 0,
       "home_team_id": 315,
       "id": 19238,
       "is_placeholder": false,
@@ -75176,8 +75188,14 @@
       ],
       "minutes": "90",
       "name": "KenGold FC vs Bigman FC",
-      "outcome": {},
-      "raw_main_results": [],
+      "outcome": {
+        "266": "draw",
+        "315": "draw"
+      },
+      "raw_main_results": [
+        "0",
+        "0"
+      ],
       "raw_teams": [
         315,
         266
@@ -75186,20 +75204,20 @@
         431
       ],
       "slug": "19238",
-      "status": "future",
+      "status": "publish",
       "venues": [
         31
       ],
       "winner_id": null
     },
     {
-      "away_score": null,
+      "away_score": 1,
       "away_team_id": 283,
       "date": "2026-12-13T16:00:00",
       "date_gmt": "2026-12-13T13:00:00",
       "day": "",
       "format": "league",
-      "home_score": null,
+      "home_score": 1,
       "home_team_id": 281,
       "id": 19239,
       "is_placeholder": false,
@@ -75208,8 +75226,14 @@
       ],
       "minutes": "90",
       "name": "KMC FC vs Mtibwa Sugar",
-      "outcome": {},
-      "raw_main_results": [],
+      "outcome": {
+        "281": "draw",
+        "283": "draw"
+      },
+      "raw_main_results": [
+        "1",
+        "1"
+      ],
       "raw_teams": [
         281,
         283
@@ -75218,20 +75242,20 @@
         431
       ],
       "slug": "19239",
-      "status": "future",
+      "status": "publish",
       "venues": [
         309
       ],
       "winner_id": null
     },
     {
-      "away_score": null,
-      "away_team_id": 17840,
+      "away_score": 0,
+      "away_team_id": 4536,
       "date": "2026-12-13T16:00:00",
       "date_gmt": "2026-12-13T13:00:00",
       "day": "",
       "format": "league",
-      "home_score": null,
+      "home_score": 2,
       "home_team_id": 14179,
       "id": 19240,
       "is_placeholder": false,
@@ -75240,21 +75264,27 @@
       ],
       "minutes": "90",
       "name": "IAA SC vs TMA",
-      "outcome": {},
-      "raw_main_results": [],
+      "outcome": {
+        "14179": "win",
+        "4536": "loss"
+      },
+      "raw_main_results": [
+        "2",
+        "0"
+      ],
       "raw_teams": [
         14179,
-        17840
+        4536
       ],
       "seasons": [
         431
       ],
       "slug": "19240",
-      "status": "future",
+      "status": "publish",
       "venues": [
         143
       ],
-      "winner_id": null
+      "winner_id": 14179
     },
     {
       "away_score": null,
@@ -83112,6 +83142,6 @@
     }
   ],
   "resource": "events",
-  "scraped_at": "2026-12-13T13:16:49+00:00",
+  "scraped_at": "2026-12-14T07:46:36+00:00",
   "source": "ligikuu"
 }

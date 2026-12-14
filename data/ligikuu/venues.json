@@ -1270,7 +1270,7 @@
           }
         ]
       },
-      "count": 7,
+      "count": 8,
       "description": "",
       "id": 434,
       "link": "https://ligikuu.co.tz/venue/bukombe-geita/",
@@ -8333,6 +8333,6 @@
     }
   ],
   "resource": "venues",
-  "scraped_at": "2026-12-13T13:16:46+00:00",
+  "scraped_at": "2026-12-14T07:46:31+00:00",
   "source": "ligikuu"
 }
