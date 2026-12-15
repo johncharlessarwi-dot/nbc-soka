@@ -59,7 +59,7 @@
       "slug": "amani-stadium-njombe"
     },
     {
-      "count": 51,
+      "count": 52,
       "description": "",
       "id": 280,
       "name": "Azam Complex, DSM",
@@ -299,7 +299,7 @@
       "slug": "mej-gen-isamuhyo-dsm"
     },
     {
-      "count": 87,
+      "count": 88,
       "description": "",
       "id": 25,
       "name": "Mkwakwani Stadium, Tanga",
@@ -411,7 +411,7 @@
       "slug": "singida-bs"
     },
     {
-      "count": 113,
+      "count": 114,
       "description": "",
       "id": 31,
       "name": "Sokoine Stadium, Mbeya",
@@ -468,6 +468,6 @@
     }
   ],
   "resource": "venues",
-  "scraped_at": "2026-12-14T07:46:31+00:00",
+  "scraped_at": "2026-12-15T10:00:10+00:00",
   "source": "ligikuu"
 }
