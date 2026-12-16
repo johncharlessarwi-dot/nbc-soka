@@ -27,7 +27,7 @@
     }
   ],
   "counts": {
-    "events": 568,
+    "events": 569,
     "tables": 5,
     "teams": 48
   },
@@ -4177,8 +4177,8 @@
     {
       "away_score": null,
       "away_team_id": 2189,
-      "date": "2026-12-29T16:00:00",
-      "date_gmt": "2026-12-29T13:00:00",
+      "date": "2027-01-02T16:00:00",
+      "date_gmt": "2027-01-02T13:00:00",
       "day": "",
       "format": "league",
       "home_score": null,
@@ -4241,8 +4241,8 @@
     {
       "away_score": null,
       "away_team_id": 325,
-      "date": "2026-12-29T21:00:00",
-      "date_gmt": "2026-12-29T18:00:00",
+      "date": "2027-01-02T19:00:00",
+      "date_gmt": "2027-01-02T16:00:00",
       "day": "",
       "format": "league",
       "home_score": null,
@@ -4337,8 +4337,8 @@
     {
       "away_score": null,
       "away_team_id": 291,
-      "date": "2026-12-31T16:00:00",
-      "date_gmt": "2026-12-31T13:00:00",
+      "date": "2026-12-31T16:15:00",
+      "date_gmt": "2026-12-31T13:15:00",
       "day": "",
       "format": "league",
       "home_score": null,
@@ -4369,8 +4369,8 @@
     {
       "away_score": null,
       "away_team_id": 344,
-      "date": "2026-12-31T18:30:00",
-      "date_gmt": "2026-12-31T15:30:00",
+      "date": "2026-12-31T19:00:00",
+      "date_gmt": "2026-12-31T16:00:00",
       "day": "",
       "format": "league",
       "home_score": null,
@@ -4401,8 +4401,8 @@
     {
       "away_score": null,
       "away_team_id": 285,
-      "date": "2026-12-31T21:00:00",
-      "date_gmt": "2026-12-31T18:00:00",
+      "date": "2026-12-31T14:00:00",
+      "date_gmt": "2026-12-31T11:00:00",
       "day": "",
       "format": "league",
       "home_score": null,
@@ -19721,9 +19721,41 @@
         280
       ],
       "winner_id": 294
+    },
+    {
+      "away_score": null,
+      "away_team_id": 325,
+      "date": "2026-12-25T16:00:24",
+      "date_gmt": "2026-12-25T13:00:24",
+      "day": "",
+      "format": "league",
+      "home_score": null,
+      "home_team_id": 2189,
+      "id": 20729,
+      "is_placeholder": false,
+      "leagues": [
+        432
+      ],
+      "minutes": "90",
+      "name": "Singida BS vs TRA United",
+      "outcome": {},
+      "raw_main_results": [],
+      "raw_teams": [
+        2189,
+        325
+      ],
+      "seasons": [
+        431
+      ],
+      "slug": "singida-bs-vs-tra-united",
+      "status": "future",
+      "venues": [
+        427
+      ],
+      "winner_id": null
     }
   ],
-  "scraped_at": "2026-12-16T05:53:22+00:00",
+  "scraped_at": "2026-12-16T17:05:30+00:00",
   "season": {
     "id": 431,
     "name": "2026/27",
