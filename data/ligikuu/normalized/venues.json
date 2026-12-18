@@ -171,7 +171,7 @@
       "slug": "ilulu-stadium"
     },
     {
-      "count": 89,
+      "count": 90,
       "description": "",
       "id": 29,
       "name": "Jamhuri Stadium, Dodoma",
@@ -275,7 +275,7 @@
       "slug": "majimaji-stadium-songea"
     },
     {
-      "count": 41,
+      "count": 42,
       "description": "",
       "id": 132,
       "name": "Manungu - Turiani, Morogoro",
@@ -299,7 +299,7 @@
       "slug": "mej-gen-isamuhyo-dsm"
     },
     {
-      "count": 88,
+      "count": 89,
       "description": "",
       "id": 25,
       "name": "Mkwakwani Stadium, Tanga",
@@ -323,7 +323,7 @@
       "slug": "namungo-fc"
     },
     {
-      "count": 57,
+      "count": 58,
       "description": "",
       "id": 125,
       "name": "Nangwanda Sijaona, Mtwara",
@@ -395,7 +395,7 @@
       "slug": "samora-stadium-iringa"
     },
     {
-      "count": 140,
+      "count": 141,
       "description": "",
       "id": 143,
       "name": "Sheikh Amri Abeid, Arusha",
@@ -468,6 +468,6 @@
     }
   ],
   "resource": "venues",
-  "scraped_at": "2026-12-18T12:33:34+00:00",
+  "scraped_at": "2026-12-18T21:53:40+00:00",
   "source": "ligikuu"
 }

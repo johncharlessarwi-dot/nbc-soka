@@ -11817,13 +11817,13 @@
       "winner_id": 14179
     },
     {
-      "away_score": null,
+      "away_score": 2,
       "away_team_id": 326,
       "date": "2026-12-18T16:00:00",
       "date_gmt": "2026-12-18T13:00:00",
       "day": "",
       "format": "league",
-      "home_score": null,
+      "home_score": 2,
       "home_team_id": 14180,
       "id": 19241,
       "is_placeholder": false,
@@ -11832,8 +11832,14 @@
       ],
       "minutes": "90",
       "name": "Bandari Tanzania vs Transit Camp",
-      "outcome": {},
-      "raw_main_results": [],
+      "outcome": {
+        "14180": "draw",
+        "326": "draw"
+      },
+      "raw_main_results": [
+        "2",
+        "2"
+      ],
       "raw_teams": [
         14180,
         326
@@ -11842,20 +11848,20 @@
         431
       ],
       "slug": "19241",
-      "status": "future",
+      "status": "publish",
       "venues": [
         125
       ],
       "winner_id": null
     },
     {
-      "away_score": null,
+      "away_score": 1,
       "away_team_id": 290,
       "date": "2026-12-18T16:00:00",
       "date_gmt": "2026-12-18T13:00:00",
       "day": "",
       "format": "league",
-      "home_score": null,
+      "home_score": 2,
       "home_team_id": 10894,
       "id": 19242,
       "is_placeholder": false,
@@ -11864,8 +11870,14 @@
       ],
       "minutes": "90",
       "name": "Gunners FC vs Tanzania Prisons",
-      "outcome": {},
-      "raw_main_results": [],
+      "outcome": {
+        "10894": "win",
+        "290": "loss"
+      },
+      "raw_main_results": [
+        "2",
+        "1"
+      ],
       "raw_teams": [
         10894,
         290
@@ -11874,20 +11886,20 @@
         431
       ],
       "slug": "19242",
-      "status": "future",
+      "status": "publish",
       "venues": [
         29
       ],
-      "winner_id": null
+      "winner_id": 10894
     },
     {
-      "away_score": null,
+      "away_score": 2,
       "away_team_id": 330,
       "date": "2026-12-18T16:00:00",
       "date_gmt": "2026-12-18T13:00:00",
       "day": "",
       "format": "league",
-      "home_score": null,
+      "home_score": 0,
       "home_team_id": 4536,
       "id": 19243,
       "is_placeholder": false,
@@ -11896,8 +11908,14 @@
       ],
       "minutes": "90",
       "name": "TMA vs Rhino Rangers",
-      "outcome": {},
-      "raw_main_results": [],
+      "outcome": {
+        "330": "win",
+        "4536": "loss"
+      },
+      "raw_main_results": [
+        "0",
+        "2"
+      ],
       "raw_teams": [
         4536,
         330
@@ -11906,11 +11924,11 @@
         431
       ],
       "slug": "19243",
-      "status": "future",
+      "status": "publish",
       "venues": [
         143
       ],
-      "winner_id": null
+      "winner_id": 330
     },
     {
       "away_score": null,
@@ -19765,7 +19783,7 @@
       "winner_id": null
     }
   ],
-  "scraped_at": "2026-12-18T12:33:32+00:00",
+  "scraped_at": "2026-12-18T21:53:38+00:00",
   "season": {
     "id": 431,
     "name": "2026/27",

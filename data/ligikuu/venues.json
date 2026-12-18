@@ -2780,7 +2780,7 @@
           }
         ]
       },
-      "count": 89,
+      "count": 90,
       "description": "",
       "id": 29,
       "link": "https://ligikuu.co.tz/venue/jamhuri-stadium-dodoma/",
@@ -4743,7 +4743,7 @@
           }
         ]
       },
-      "count": 41,
+      "count": 42,
       "description": "",
       "id": 132,
       "link": "https://ligikuu.co.tz/venue/manungu-turiani-morogoro/",
@@ -5196,7 +5196,7 @@
           }
         ]
       },
-      "count": 88,
+      "count": 89,
       "description": "",
       "id": 25,
       "link": "https://ligikuu.co.tz/venue/mkwakwani-stadium-tanga/",
@@ -5649,7 +5649,7 @@
           }
         ]
       },
-      "count": 57,
+      "count": 58,
       "description": "",
       "id": 125,
       "link": "https://ligikuu.co.tz/venue/nangwanda-sijaona-stadium/",
@@ -7008,7 +7008,7 @@
           }
         ]
       },
-      "count": 140,
+      "count": 141,
       "description": "",
       "id": 143,
       "link": "https://ligikuu.co.tz/venue/sheikh-amri-abeid/",
@@ -8333,6 +8333,6 @@
     }
   ],
   "resource": "venues",
-  "scraped_at": "2026-12-18T12:33:34+00:00",
+  "scraped_at": "2026-12-18T21:53:40+00:00",
   "source": "ligikuu"
 }
