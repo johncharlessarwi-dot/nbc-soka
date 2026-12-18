@@ -20,10 +20,10 @@
       417,
       431
     ],
-    "delta_count": 0,
+    "delta_count": 5,
     "full": false,
     "incremental": true,
-    "modified_after": "2026-12-17T11:53:40+00:00"
+    "modified_after": "2026-12-17T20:59:09+00:00"
   },
   "items": [
     {
@@ -75466,7 +75466,7 @@
       "day": "",
       "format": "league",
       "home_score": null,
-      "home_team_id": 17837,
+      "home_team_id": 340,
       "id": 19246,
       "is_placeholder": false,
       "leagues": [
@@ -75477,7 +75477,7 @@
       "outcome": {},
       "raw_main_results": [],
       "raw_teams": [
-        17837,
+        340,
         266
       ],
       "seasons": [
@@ -75485,7 +75485,9 @@
       ],
       "slug": "19246",
       "status": "future",
-      "venues": [],
+      "venues": [
+        143
+      ],
       "winner_id": null
     },
     {
@@ -75688,7 +75690,7 @@
       "day": "",
       "format": "league",
       "home_score": null,
-      "home_team_id": 17840,
+      "home_team_id": 4536,
       "id": 19253,
       "is_placeholder": false,
       "leagues": [
@@ -75699,7 +75701,7 @@
       "outcome": {},
       "raw_main_results": [],
       "raw_teams": [
-        17840,
+        4536,
         315
       ],
       "seasons": [
@@ -75707,7 +75709,9 @@
       ],
       "slug": "19253",
       "status": "future",
-      "venues": [],
+      "venues": [
+        143
+      ],
       "winner_id": null
     },
     {
@@ -75782,7 +75786,7 @@
       "day": "",
       "format": "league",
       "home_score": null,
-      "home_team_id": 17837,
+      "home_team_id": 340,
       "id": 19256,
       "is_placeholder": false,
       "leagues": [
@@ -75793,7 +75797,7 @@
       "outcome": {},
       "raw_main_results": [],
       "raw_teams": [
-        17837,
+        340,
         429
       ],
       "seasons": [
@@ -75801,7 +75805,9 @@
       ],
       "slug": "19256",
       "status": "future",
-      "venues": [],
+      "venues": [
+        143
+      ],
       "winner_id": null
     },
     {
@@ -80316,7 +80322,7 @@
       "day": "",
       "format": "league",
       "home_score": null,
-      "home_team_id": 19407,
+      "home_team_id": 6039,
       "id": 19434,
       "is_placeholder": false,
       "leagues": [
@@ -80327,7 +80333,7 @@
       "outcome": {},
       "raw_main_results": [],
       "raw_teams": [
-        19407,
+        6039,
         337
       ],
       "seasons": [
@@ -80335,18 +80341,20 @@
       ],
       "slug": "19434",
       "status": "future",
-      "venues": [],
+      "venues": [
+        426
+      ],
       "winner_id": null
     },
     {
       "away_score": null,
-      "away_team_id": 19411,
+      "away_team_id": 341,
       "date": "2026-12-19T16:00:00",
       "date_gmt": "2026-12-19T13:00:00",
       "day": "",
       "format": "league",
       "home_score": null,
-      "home_team_id": 19406,
+      "home_team_id": 10893,
       "id": 19435,
       "is_placeholder": false,
       "leagues": [
@@ -80357,15 +80365,17 @@
       "outcome": {},
       "raw_main_results": [],
       "raw_teams": [
-        19406,
-        19411
+        10893,
+        341
       ],
       "seasons": [
         431
       ],
       "slug": "19435",
       "status": "future",
-      "venues": [],
+      "venues": [
+        105
+      ],
       "winner_id": null
     },
     {
@@ -83238,6 +83248,6 @@
     }
   ],
   "resource": "events",
-  "scraped_at": "2026-12-17T21:59:15+00:00",
+  "scraped_at": "2026-12-18T12:33:39+00:00",
   "source": "ligikuu"
 }
