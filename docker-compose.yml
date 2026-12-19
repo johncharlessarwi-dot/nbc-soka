@@ -1,4 +1,4 @@
-# Live-friendly stack: serve scraped JSON on port 8000.
+# Live-friendly, read-only API stack.
 # Usage:
 #   python -m scraper run          # fill data/ first (host)
 #   docker compose up --build
@@ -12,6 +12,13 @@ services:
       DATA_DIR: /app/data
       PORT: "8000"
     volumes:
-      # Live-update data from the host without rebuilding the image
+      # The API serves data but never needs to modify it.
       - ./data:/app/data:ro
+    read_only: true
+    tmpfs:
+      - /tmp:rw,noexec,nosuid,size=16m
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
     restart: unless-stopped

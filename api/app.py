@@ -136,6 +136,7 @@ def create_app(data_dir: Path | str | None = None) -> FastAPI:
     @app.middleware('http')
     async def add_security_headers(request, call_next):
         response = await call_next(request)
+        response.headers['Content-Security-Policy'] = "default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; frame-ancestors 'none'; form-action 'none'"
         response.headers['X-Content-Type-Options'] = 'nosniff'
         response.headers['X-Permitted-Cross-Domain-Policies'] = 'none'
         response.headers['X-Frame-Options'] = 'DENY'
