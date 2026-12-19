@@ -51,7 +51,7 @@
       "slug": "ali-hassan-mwinyi-stadium-tabora"
     },
     {
-      "count": 19,
+      "count": 20,
       "description": "",
       "id": 105,
       "name": "Amani Stadium, Njombe",
@@ -139,7 +139,7 @@
       "slug": "coastal-union"
     },
     {
-      "count": 4,
+      "count": 5,
       "description": "",
       "id": 426,
       "name": "Filbert Bayi Stadium, Pwani",
@@ -171,7 +171,7 @@
       "slug": "ilulu-stadium"
     },
     {
-      "count": 90,
+      "count": 91,
       "description": "",
       "id": 29,
       "name": "Jamhuri Stadium, Dodoma",
@@ -267,7 +267,7 @@
       "slug": "majaliwa-stadium-lindi"
     },
     {
-      "count": 49,
+      "count": 50,
       "description": "",
       "id": 104,
       "name": "Majimaji Stadium, Songea",
@@ -363,7 +363,7 @@
       "slug": "nyamagana-stadium"
     },
     {
-      "count": 48,
+      "count": 49,
       "description": "",
       "id": 112,
       "name": "Nyankumbu Stadium, Geita",
@@ -395,7 +395,7 @@
       "slug": "samora-stadium-iringa"
     },
     {
-      "count": 141,
+      "count": 142,
       "description": "",
       "id": 143,
       "name": "Sheikh Amri Abeid, Arusha",
@@ -468,6 +468,6 @@
     }
   ],
   "resource": "venues",
-  "scraped_at": "2026-12-19T11:55:14+00:00",
+  "scraped_at": "2026-12-19T16:57:24+00:00",
   "source": "ligikuu"
 }

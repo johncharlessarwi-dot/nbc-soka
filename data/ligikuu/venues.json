@@ -515,7 +515,7 @@
           }
         ]
       },
-      "count": 19,
+      "count": 20,
       "description": "",
       "id": 105,
       "link": "https://ligikuu.co.tz/venue/amani-stadium-njombe/",
@@ -2176,7 +2176,7 @@
           }
         ]
       },
-      "count": 4,
+      "count": 5,
       "description": "",
       "id": 426,
       "link": "https://ligikuu.co.tz/venue/filbert-bayi/",
@@ -2780,7 +2780,7 @@
           }
         ]
       },
-      "count": 90,
+      "count": 91,
       "description": "",
       "id": 29,
       "link": "https://ligikuu.co.tz/venue/jamhuri-stadium-dodoma/",
@@ -4592,7 +4592,7 @@
           }
         ]
       },
-      "count": 49,
+      "count": 50,
       "description": "",
       "id": 104,
       "link": "https://ligikuu.co.tz/venue/majimaji-stadium-songea/",
@@ -6404,7 +6404,7 @@
           }
         ]
       },
-      "count": 48,
+      "count": 49,
       "description": "",
       "id": 112,
       "link": "https://ligikuu.co.tz/venue/nyankumbu-stadium/",
@@ -7008,7 +7008,7 @@
           }
         ]
       },
-      "count": 141,
+      "count": 142,
       "description": "",
       "id": 143,
       "link": "https://ligikuu.co.tz/venue/sheikh-amri-abeid/",
@@ -8333,6 +8333,6 @@
     }
   ],
   "resource": "venues",
-  "scraped_at": "2026-12-19T11:55:14+00:00",
+  "scraped_at": "2026-12-19T16:57:24+00:00",
   "source": "ligikuu"
 }

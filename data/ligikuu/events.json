@@ -20,10 +20,10 @@
       417,
       431
     ],
-    "delta_count": 4,
+    "delta_count": 1,
     "full": false,
     "incremental": true,
-    "modified_after": "2026-12-18T20:53:38+00:00"
+    "modified_after": "2026-12-19T10:55:11+00:00"
   },
   "items": [
     {
@@ -731769,6 +731769,6 @@
     }
   ],
   "resource": "events",
-  "scraped_at": "2026-12-19T11:55:16+00:00",
+  "scraped_at": "2026-12-19T16:57:26+00:00",
   "source": "ligikuu"
 }
