@@ -3637,7 +3637,7 @@
           }
         ]
       },
-      "count": 789,
+      "count": 790,
       "description": "",
       "id": 418,
       "link": "https://ligikuu.co.tz/league/nbc-premier-league-2025-2026/",
@@ -3800,7 +3800,7 @@
           }
         ]
       },
-      "count": 522,
+      "count": 553,
       "description": "",
       "id": 432,
       "link": "https://ligikuu.co.tz/league/nbc-premier-league-2026-2027/",
@@ -5221,6 +5221,6 @@
     }
   ],
   "resource": "leagues",
-  "scraped_at": "2026-12-19T16:57:23+00:00",
+  "scraped_at": "2026-12-19T21:12:18+00:00",
   "source": "ligikuu"
 }

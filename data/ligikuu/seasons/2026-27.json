@@ -11931,13 +11931,13 @@
       "winner_id": 330
     },
     {
-      "away_score": null,
+      "away_score": 1,
       "away_team_id": 315,
       "date": "2026-12-19T16:00:00",
       "date_gmt": "2026-12-19T13:00:00",
       "day": "",
       "format": "league",
-      "home_score": null,
+      "home_score": 0,
       "home_team_id": 429,
       "id": 19244,
       "is_placeholder": false,
@@ -11946,8 +11946,14 @@
       ],
       "minutes": "90",
       "name": "Songea United vs KenGold FC",
-      "outcome": {},
-      "raw_main_results": [],
+      "outcome": {
+        "315": "win",
+        "429": "loss"
+      },
+      "raw_main_results": [
+        "0",
+        "1"
+      ],
       "raw_teams": [
         429,
         315
@@ -11956,20 +11962,20 @@
         431
       ],
       "slug": "19244",
-      "status": "future",
+      "status": "publish",
       "venues": [
         104
       ],
-      "winner_id": null
+      "winner_id": 315
     },
     {
-      "away_score": null,
+      "away_score": 1,
       "away_team_id": 349,
       "date": "2026-12-19T16:00:00",
       "date_gmt": "2026-12-19T13:00:00",
       "day": "",
       "format": "league",
-      "home_score": null,
+      "home_score": 6,
       "home_team_id": 283,
       "id": 19245,
       "is_placeholder": false,
@@ -11978,8 +11984,14 @@
       ],
       "minutes": "90",
       "name": "Mtibwa Sugar vs Stand United",
-      "outcome": {},
-      "raw_main_results": [],
+      "outcome": {
+        "283": "win",
+        "349": "loss"
+      },
+      "raw_main_results": [
+        "6",
+        "1"
+      ],
       "raw_teams": [
         283,
         349
@@ -11988,20 +12000,20 @@
         431
       ],
       "slug": "19245",
-      "status": "future",
+      "status": "publish",
       "venues": [
         29
       ],
-      "winner_id": null
+      "winner_id": 283
     },
     {
-      "away_score": null,
+      "away_score": 1,
       "away_team_id": 266,
       "date": "2026-12-19T16:00:00",
       "date_gmt": "2026-12-19T13:00:00",
       "day": "",
       "format": "league",
-      "home_score": null,
+      "home_score": 2,
       "home_team_id": 340,
       "id": 19246,
       "is_placeholder": false,
@@ -12010,8 +12022,14 @@
       ],
       "minutes": "90",
       "name": "Mbuni vs Bigman FC",
-      "outcome": {},
-      "raw_main_results": [],
+      "outcome": {
+        "266": "loss",
+        "340": "win"
+      },
+      "raw_main_results": [
+        "2",
+        "1"
+      ],
       "raw_teams": [
         340,
         266
@@ -12020,11 +12038,11 @@
         431
       ],
       "slug": "19246",
-      "status": "future",
+      "status": "publish",
       "venues": [
         143
       ],
-      "winner_id": null
+      "winner_id": 340
     },
     {
       "away_score": null,
@@ -16851,13 +16869,13 @@
       "winner_id": null
     },
     {
-      "away_score": null,
+      "away_score": 3,
       "away_team_id": 337,
       "date": "2026-12-19T16:00:00",
       "date_gmt": "2026-12-19T13:00:00",
       "day": "",
       "format": "league",
-      "home_score": null,
+      "home_score": 2,
       "home_team_id": 6039,
       "id": 19434,
       "is_placeholder": false,
@@ -16866,8 +16884,14 @@
       ],
       "minutes": "90",
       "name": "Barberian vs Pan African",
-      "outcome": {},
-      "raw_main_results": [],
+      "outcome": {
+        "337": "win",
+        "6039": "loss"
+      },
+      "raw_main_results": [
+        "2",
+        "3"
+      ],
       "raw_teams": [
         6039,
         337
@@ -16876,20 +16900,20 @@
         431
       ],
       "slug": "19434",
-      "status": "future",
+      "status": "publish",
       "venues": [
         426
       ],
-      "winner_id": null
+      "winner_id": 337
     },
     {
-      "away_score": null,
+      "away_score": 0,
       "away_team_id": 341,
       "date": "2026-12-19T16:00:00",
       "date_gmt": "2026-12-19T13:00:00",
       "day": "",
       "format": "league",
-      "home_score": null,
+      "home_score": 1,
       "home_team_id": 10893,
       "id": 19435,
       "is_placeholder": false,
@@ -16898,8 +16922,14 @@
       ],
       "minutes": "90",
       "name": "Hausang vs Cosmopolitan",
-      "outcome": {},
-      "raw_main_results": [],
+      "outcome": {
+        "10893": "win",
+        "341": "loss"
+      },
+      "raw_main_results": [
+        "1",
+        "0"
+      ],
       "raw_teams": [
         10893,
         341
@@ -16908,11 +16938,11 @@
         431
       ],
       "slug": "19435",
-      "status": "future",
+      "status": "publish",
       "venues": [
         105
       ],
-      "winner_id": null
+      "winner_id": 10893
     },
     {
       "away_score": null,
@@ -18781,13 +18811,13 @@
       "winner_id": null
     },
     {
-      "away_score": null,
+      "away_score": 1,
       "away_team_id": 19485,
       "date": "2026-12-19T16:00:00",
       "date_gmt": "2026-12-19T13:00:00",
       "day": "",
       "format": "league",
-      "home_score": null,
+      "home_score": 5,
       "home_team_id": 19476,
       "id": 19512,
       "is_placeholder": false,
@@ -18796,8 +18826,14 @@
       ],
       "minutes": "90",
       "name": "Madini United vs Mt. Hanang",
-      "outcome": {},
-      "raw_main_results": [],
+      "outcome": {
+        "19476": "win",
+        "19485": "loss"
+      },
+      "raw_main_results": [
+        "5",
+        "1"
+      ],
       "raw_teams": [
         19476,
         19485
@@ -18806,11 +18842,11 @@
         431
       ],
       "slug": "19512",
-      "status": "future",
+      "status": "publish",
       "venues": [
         112
       ],
-      "winner_id": null
+      "winner_id": 19476
     },
     {
       "away_score": null,
@@ -19783,7 +19819,7 @@
       "winner_id": null
     }
   ],
-  "scraped_at": "2026-12-19T16:57:22+00:00",
+  "scraped_at": "2026-12-19T21:12:16+00:00",
   "season": {
     "id": 431,
     "name": "2026/27",
