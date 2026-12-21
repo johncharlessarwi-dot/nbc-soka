@@ -243,7 +243,7 @@
       "slug": "liti-stadiumsingida"
     },
     {
-      "count": 148,
+      "count": 149,
       "description": "",
       "id": 38,
       "name": "Mabatini Stadium, Pwani",
@@ -323,7 +323,7 @@
       "slug": "namungo-fc"
     },
     {
-      "count": 58,
+      "count": 59,
       "description": "",
       "id": 125,
       "name": "Nangwanda Sijaona, Mtwara",
@@ -355,7 +355,7 @@
       "slug": "nguzo-nane-simiyu"
     },
     {
-      "count": 82,
+      "count": 83,
       "description": "",
       "id": 101,
       "name": "Nyamagana Stadium, Mwanza",
@@ -451,7 +451,7 @@
       "slug": "tff-center-miyanjani-tanga"
     },
     {
-      "count": 9,
+      "count": 10,
       "description": "",
       "id": 442,
       "name": "Uhuru Stadium",
@@ -459,7 +459,7 @@
       "slug": "uhuru-stadium"
     },
     {
-      "count": 67,
+      "count": 68,
       "description": "",
       "id": 93,
       "name": "Ushirika Stadium, Kilimanjaro",
@@ -468,6 +468,6 @@
     }
   ],
   "resource": "venues",
-  "scraped_at": "2026-12-20T04:51:00+00:00",
+  "scraped_at": "2026-12-21T14:59:13+00:00",
   "source": "ligikuu"
 }

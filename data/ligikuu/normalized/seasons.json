@@ -52,7 +52,7 @@
       "slug": "2025-26"
     },
     {
-      "count": 1230,
+      "count": 1312,
       "description": "",
       "id": 431,
       "name": "2026/27",
@@ -61,6 +61,6 @@
     }
   ],
   "resource": "seasons",
-  "scraped_at": "2026-12-20T04:50:59+00:00",
+  "scraped_at": "2026-12-21T14:59:12+00:00",
   "source": "ligikuu"
 }

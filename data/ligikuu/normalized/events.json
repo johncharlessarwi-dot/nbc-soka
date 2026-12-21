@@ -20,10 +20,10 @@
       417,
       431
     ],
-    "delta_count": 0,
+    "delta_count": 12,
     "full": false,
     "incremental": true,
-    "modified_after": "2026-12-19T20:12:16+00:00"
+    "modified_after": "2026-12-20T03:50:57+00:00"
   },
   "items": [
     {
@@ -75527,13 +75527,13 @@
       "winner_id": 340
     },
     {
-      "away_score": null,
+      "away_score": 0,
       "away_team_id": 281,
       "date": "2026-12-20T16:00:00",
       "date_gmt": "2026-12-20T13:00:00",
       "day": "",
       "format": "league",
-      "home_score": null,
+      "home_score": 0,
       "home_team_id": 6048,
       "id": 19247,
       "is_placeholder": false,
@@ -75542,8 +75542,14 @@
       ],
       "minutes": "90",
       "name": "Kigamboni United vs KMC FC",
-      "outcome": {},
-      "raw_main_results": [],
+      "outcome": {
+        "281": "draw",
+        "6048": "draw"
+      },
+      "raw_main_results": [
+        "0",
+        "0"
+      ],
       "raw_teams": [
         6048,
         281
@@ -75552,20 +75558,20 @@
         431
       ],
       "slug": "19247",
-      "status": "future",
+      "status": "publish",
       "venues": [
         442
       ],
       "winner_id": null
     },
     {
-      "away_score": null,
+      "away_score": 2,
       "away_team_id": 14179,
       "date": "2026-12-20T16:00:00",
       "date_gmt": "2026-12-20T13:00:00",
       "day": "",
       "format": "league",
-      "home_score": null,
+      "home_score": 2,
       "home_team_id": 312,
       "id": 19248,
       "is_placeholder": false,
@@ -75573,9 +75579,15 @@
         445
       ],
       "minutes": "90",
-      "name": "Mbeya Kwanza vs IAA SC",
-      "outcome": {},
-      "raw_main_results": [],
+      "name": "Tabora utd vs IAA SC",
+      "outcome": {
+        "14179": "draw",
+        "312": "draw"
+      },
+      "raw_main_results": [
+        "2",
+        "2"
+      ],
       "raw_teams": [
         312,
         14179
@@ -75584,7 +75596,7 @@
         431
       ],
       "slug": "19248",
-      "status": "future",
+      "status": "publish",
       "venues": [
         125
       ],
@@ -80319,13 +80331,13 @@
       "winner_id": 337
     },
     {
-      "away_score": null,
+      "away_score": 1,
       "away_team_id": 6041,
       "date": "2026-12-18T16:00:00",
       "date_gmt": "2026-12-18T13:00:00",
       "day": "",
       "format": "league",
-      "home_score": null,
+      "home_score": 3,
       "home_team_id": 354,
       "id": 19433,
       "is_placeholder": false,
@@ -80334,8 +80346,14 @@
       ],
       "minutes": "90",
       "name": "Dar City vs Magnet FC",
-      "outcome": {},
-      "raw_main_results": [],
+      "outcome": {
+        "354": "win",
+        "6041": "loss"
+      },
+      "raw_main_results": [
+        "3",
+        "1"
+      ],
       "raw_teams": [
         354,
         6041
@@ -80344,11 +80362,11 @@
         431
       ],
       "slug": "19433",
-      "status": "future",
+      "status": "publish",
       "venues": [
         132
       ],
-      "winner_id": null
+      "winner_id": 354
     },
     {
       "away_score": 3,
@@ -80427,14 +80445,14 @@
       "winner_id": 10893
     },
     {
-      "away_score": null,
+      "away_score": 0,
       "away_team_id": 10892,
       "date": "2026-12-20T16:00:00",
       "date_gmt": "2026-12-20T13:00:00",
       "day": "",
       "format": "league",
-      "home_score": null,
-      "home_team_id": 19409,
+      "home_score": 1,
+      "home_team_id": 6043,
       "id": 19436,
       "is_placeholder": false,
       "leagues": [
@@ -80442,19 +80460,27 @@
       ],
       "minutes": "90",
       "name": "Nyumbu vs Moro Kids",
-      "outcome": {},
-      "raw_main_results": [],
+      "outcome": {
+        "10892": "loss",
+        "6043": "win"
+      },
+      "raw_main_results": [
+        "1",
+        "0"
+      ],
       "raw_teams": [
-        19409,
+        6043,
         10892
       ],
       "seasons": [
         431
       ],
       "slug": "19436",
-      "status": "future",
-      "venues": [],
-      "winner_id": null
+      "status": "publish",
+      "venues": [
+        38
+      ],
+      "winner_id": 6043
     },
     {
       "away_score": null,
@@ -80464,7 +80490,7 @@
       "day": "",
       "format": "league",
       "home_score": null,
-      "home_team_id": 19406,
+      "home_team_id": 10893,
       "id": 19437,
       "is_placeholder": false,
       "leagues": [
@@ -80475,7 +80501,7 @@
       "outcome": {},
       "raw_main_results": [],
       "raw_teams": [
-        19406,
+        10893,
         337
       ],
       "seasons": [
@@ -80483,7 +80509,9 @@
       ],
       "slug": "19437",
       "status": "future",
-      "venues": [],
+      "venues": [
+        105
+      ],
       "winner_id": null
     },
     {
@@ -80520,13 +80548,13 @@
     },
     {
       "away_score": null,
-      "away_team_id": 19409,
+      "away_team_id": 6043,
       "date": "2027-01-23T16:00:00",
       "date_gmt": "2027-01-23T13:00:00",
       "day": "",
       "format": "league",
       "home_score": null,
-      "home_team_id": 19411,
+      "home_team_id": 341,
       "id": 19439,
       "is_placeholder": false,
       "leagues": [
@@ -80537,15 +80565,17 @@
       "outcome": {},
       "raw_main_results": [],
       "raw_teams": [
-        19411,
-        19409
+        341,
+        6043
       ],
       "seasons": [
         431
       ],
       "slug": "19439",
       "status": "future",
-      "venues": [],
+      "venues": [
+        30
+      ],
       "winner_id": null
     },
     {
@@ -82231,13 +82261,13 @@
       "winner_id": null
     },
     {
-      "away_score": null,
-      "away_team_id": 19483,
+      "away_score": 4,
+      "away_team_id": 333,
       "date": "2026-12-18T16:00:00",
       "date_gmt": "2026-12-18T13:00:00",
       "day": "",
       "format": "league",
-      "home_score": null,
+      "home_score": 1,
       "home_team_id": 311,
       "id": 19510,
       "is_placeholder": false,
@@ -82246,31 +82276,37 @@
       ],
       "minutes": "90",
       "name": "African Sports vs Alliance",
-      "outcome": {},
-      "raw_main_results": [],
+      "outcome": {
+        "311": "loss",
+        "333": "win"
+      },
+      "raw_main_results": [
+        "1",
+        "4"
+      ],
       "raw_teams": [
         311,
-        19483
+        333
       ],
       "seasons": [
         431
       ],
       "slug": "19510",
-      "status": "future",
+      "status": "publish",
       "venues": [
         25
       ],
-      "winner_id": null
+      "winner_id": 333
     },
     {
-      "away_score": null,
-      "away_team_id": 19487,
+      "away_score": 1,
+      "away_team_id": 14178,
       "date": "2026-12-18T16:00:00",
       "date_gmt": "2026-12-18T13:00:00",
       "day": "",
       "format": "league",
-      "home_score": null,
-      "home_team_id": 19489,
+      "home_score": 1,
+      "home_team_id": 6046,
       "id": 19511,
       "is_placeholder": false,
       "leagues": [
@@ -82278,18 +82314,26 @@
       ],
       "minutes": "90",
       "name": "Endument vs NKIM",
-      "outcome": {},
-      "raw_main_results": [],
+      "outcome": {
+        "14178": "draw",
+        "6046": "draw"
+      },
+      "raw_main_results": [
+        "1",
+        "1"
+      ],
       "raw_teams": [
-        19489,
-        19487
+        6046,
+        14178
       ],
       "seasons": [
         431
       ],
       "slug": "19511",
-      "status": "future",
-      "venues": [],
+      "status": "publish",
+      "venues": [
+        93
+      ],
       "winner_id": null
     },
     {
@@ -82331,13 +82375,13 @@
       "winner_id": 19476
     },
     {
-      "away_score": null,
+      "away_score": 0,
       "away_team_id": 19469,
       "date": "2026-12-20T16:00:00",
       "date_gmt": "2026-12-20T13:00:00",
       "day": "",
       "format": "league",
-      "home_score": null,
+      "home_score": 0,
       "home_team_id": 1665,
       "id": 19513,
       "is_placeholder": false,
@@ -82346,8 +82390,14 @@
       ],
       "minutes": "90",
       "name": "Copco FC vs Kigoma FC",
-      "outcome": {},
-      "raw_main_results": [],
+      "outcome": {
+        "1665": "draw",
+        "19469": "draw"
+      },
+      "raw_main_results": [
+        "0",
+        "0"
+      ],
       "raw_teams": [
         1665,
         19469
@@ -82356,7 +82406,7 @@
         431
       ],
       "slug": "19513",
-      "status": "future",
+      "status": "publish",
       "venues": [
         101
       ],
@@ -83302,6 +83352,6 @@
     }
   ],
   "resource": "events",
-  "scraped_at": "2026-12-20T04:51:04+00:00",
+  "scraped_at": "2026-12-21T14:59:18+00:00",
   "source": "ligikuu"
 }
