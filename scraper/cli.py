@@ -115,7 +115,11 @@ def run(
 
 @app.command("serve")
 def serve(
-    host: str = typer.Option("0.0.0.0", "--host", help="Use 0.0.0.0 for live/deploy"),
+    host: str = typer.Option(
+        "127.0.0.1",
+        "--host",
+        help="Bind locally by default; explicitly use 0.0.0.0 only in a trusted deployment environment",
+    ),
     port: int = typer.Option(8000, "--port"),
     data_dir: Path = typer.Option(
         Path("data"),

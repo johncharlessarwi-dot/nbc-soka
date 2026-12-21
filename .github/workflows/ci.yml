@@ -37,7 +37,7 @@ jobs:
       - name: pytest
         run: pytest tests/ -q
 
-  python-dependency-audit:
+  python-security:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
@@ -51,11 +51,14 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Install pip-audit
-        run: python -m pip install --upgrade pip-audit
+      - name: Install security scanners
+        run: python -m pip install --upgrade pip-audit bandit
 
       - name: Audit Python runtime and API dependencies
         run: pip-audit -r requirements.txt -r requirements-api.txt
+
+      - name: Scan application code for common security issues
+        run: bandit -r api scraper -ll
 
   web-build:
     runs-on: ubuntu-latest
@@ -84,3 +87,23 @@ jobs:
 
       - name: Build
         run: npm run build
+
+  container-hardening:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - name: Validate Compose configuration
+        run: docker compose config --quiet
+
+      - name: Build API container
+        run: docker build --tag nbc-soka-security-check .
+
+      - name: Assert container does not run as root
+        run: |
+          image_user="$(docker image inspect --format '{{.Config.User}}' nbc-soka-security-check)"
+          test "$image_user" = "10001:10001"
