@@ -132,7 +132,7 @@
       "slug": "nbc-championship-2025-2026"
     },
     {
-      "count": 588,
+      "count": 597,
       "description": "",
       "id": 445,
       "name": "NBC CHAMPIONSHIP LEAGUE 2026/2027",
@@ -164,7 +164,7 @@
       "slug": "nbc-premier-league-2022-23"
     },
     {
-      "count": 781,
+      "count": 778,
       "description": "",
       "id": 236,
       "name": "NBC PREMIER LEAGUE 2023/2024",
@@ -172,7 +172,7 @@
       "slug": "nbc-premier-league-2023-2024"
     },
     {
-      "count": 792,
+      "count": 791,
       "description": "",
       "id": 287,
       "name": "NBC PREMIER LEAGUE 2024/2025",
@@ -180,7 +180,7 @@
       "slug": "nbc-premier-league-2024-25"
     },
     {
-      "count": 790,
+      "count": 785,
       "description": "",
       "id": 418,
       "name": "NBC PREMIER LEAGUE 2025/2026",
@@ -188,7 +188,7 @@
       "slug": "nbc-premier-league-2025-2026"
     },
     {
-      "count": 645,
+      "count": 710,
       "description": "",
       "id": 432,
       "name": "NBC PREMIER LEAGUE 2026/2027",
@@ -261,6 +261,6 @@
     }
   ],
   "resource": "leagues",
-  "scraped_at": "2026-12-22T00:27:05+00:00",
+  "scraped_at": "2026-12-22T13:53:05+00:00",
   "source": "ligikuu"
 }
