@@ -23,7 +23,7 @@
     "delta_count": 0,
     "full": false,
     "incremental": true,
-    "modified_after": "2026-12-22T21:58:54+00:00"
+    "modified_after": "2026-12-23T04:52:33+00:00"
   },
   "items": [
     {
@@ -308280,6 +308280,6 @@
     }
   ],
   "resource": "lists",
-  "scraped_at": "2026-12-23T05:52:40+00:00",
+  "scraped_at": "2026-12-23T13:37:54+00:00",
   "source": "ligikuu"
 }
