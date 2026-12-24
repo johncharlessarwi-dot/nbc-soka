@@ -1,10 +1,10 @@
 {
   "mode": "incremental",
-  "modified_after_used": "2026-12-24T04:56:35+00:00",
+  "modified_after_used": "2026-12-24T12:42:53+00:00",
   "ok": true,
   "resource_counts": {
     "calendars": 25,
-    "events": 2269,
+    "events": 2271,
     "leagues": 32,
     "lists": 37,
     "seasons": 7,
@@ -12,7 +12,7 @@
     "teams": 54,
     "venues": 55
   },
-  "scraped_at": "2026-12-24T13:42:53+00:00",
+  "scraped_at": "2026-12-24T22:47:43+00:00",
   "season_plan": {
     "active_league_ids": [
       236,

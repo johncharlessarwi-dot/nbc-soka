@@ -1029,7 +1029,7 @@
           }
         ]
       },
-      "count": 1403,
+      "count": 1405,
       "description": "",
       "id": 431,
       "link": "https://ligikuu.co.tz/season/2026-27/",
@@ -1146,6 +1146,6 @@
     }
   ],
   "resource": "seasons",
-  "scraped_at": "2026-12-24T13:42:54+00:00",
+  "scraped_at": "2026-12-24T22:47:44+00:00",
   "source": "ligikuu"
 }

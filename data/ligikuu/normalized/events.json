@@ -1,6 +1,6 @@
 {
   "api_root": "https://ligikuu.co.tz/wp-json/sportspress/v2",
-  "count": 2269,
+  "count": 2271,
   "filters": {
     "active_league_ids": [
       236,
@@ -20,10 +20,10 @@
       417,
       431
     ],
-    "delta_count": 0,
+    "delta_count": 2,
     "full": false,
     "incremental": true,
-    "modified_after": "2026-12-24T04:56:35+00:00"
+    "modified_after": "2026-12-24T12:42:53+00:00"
   },
   "items": [
     {
@@ -83351,9 +83351,79 @@
         427
       ],
       "winner_id": null
+    },
+    {
+      "away_score": 5,
+      "away_team_id": 292,
+      "date": "2026-12-24T20:30:43",
+      "date_gmt": "2026-12-24T17:30:43",
+      "day": "",
+      "format": "league",
+      "home_score": 0,
+      "home_team_id": 267,
+      "id": 20956,
+      "is_placeholder": false,
+      "leagues": [
+        432
+      ],
+      "minutes": "90",
+      "name": "Dodoma Jiji vs Young Africans",
+      "outcome": {
+        "267": "loss",
+        "292": "win"
+      },
+      "raw_main_results": [
+        "0",
+        "5"
+      ],
+      "raw_teams": [
+        267,
+        292
+      ],
+      "seasons": [
+        431
+      ],
+      "slug": "dodoma-jiji-vs-young-africans-2",
+      "status": "publish",
+      "venues": [
+        29
+      ],
+      "winner_id": 292
+    },
+    {
+      "away_score": null,
+      "away_team_id": 294,
+      "date": "2026-12-30T19:00:39",
+      "date_gmt": "2026-12-30T16:00:39",
+      "day": "",
+      "format": "league",
+      "home_score": null,
+      "home_team_id": 292,
+      "id": 20957,
+      "is_placeholder": false,
+      "leagues": [
+        432
+      ],
+      "minutes": "90",
+      "name": "Young Africans vs Azam",
+      "outcome": {},
+      "raw_main_results": [],
+      "raw_teams": [
+        292,
+        294
+      ],
+      "seasons": [
+        431
+      ],
+      "slug": "young-africans-vs-azam",
+      "status": "future",
+      "venues": [
+        309
+      ],
+      "winner_id": null
     }
   ],
   "resource": "events",
-  "scraped_at": "2026-12-24T13:43:00+00:00",
+  "scraped_at": "2026-12-24T22:47:50+00:00",
   "source": "ligikuu"
 }
