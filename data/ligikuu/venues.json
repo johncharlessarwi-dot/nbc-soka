@@ -213,7 +213,7 @@
           }
         ]
       },
-      "count": 20,
+      "count": 21,
       "description": "",
       "id": 427,
       "link": "https://ligikuu.co.tz/venue/airtel-stadium-singida/",
@@ -8333,6 +8333,6 @@
     }
   ],
   "resource": "venues",
-  "scraped_at": "2026-12-25T05:51:07+00:00",
+  "scraped_at": "2026-12-25T22:47:28+00:00",
   "source": "ligikuu"
 }

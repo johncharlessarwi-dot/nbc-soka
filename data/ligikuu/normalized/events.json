@@ -20,10 +20,10 @@
       417,
       431
     ],
-    "delta_count": 1,
+    "delta_count": 2,
     "full": false,
     "incremental": true,
-    "modified_after": "2026-12-24T21:47:43+00:00"
+    "modified_after": "2026-12-25T04:51:04+00:00"
   },
   "items": [
     {
@@ -83321,13 +83321,13 @@
       "winner_id": 294
     },
     {
-      "away_score": null,
+      "away_score": 3,
       "away_team_id": 325,
       "date": "2026-12-25T16:00:24",
       "date_gmt": "2026-12-25T13:00:24",
       "day": "",
       "format": "league",
-      "home_score": null,
+      "home_score": 0,
       "home_team_id": 2189,
       "id": 20729,
       "is_placeholder": false,
@@ -83336,8 +83336,14 @@
       ],
       "minutes": "90",
       "name": "Singida BS vs TRA United",
-      "outcome": {},
-      "raw_main_results": [],
+      "outcome": {
+        "2189": "loss",
+        "325": "win"
+      },
+      "raw_main_results": [
+        "0",
+        "3"
+      ],
       "raw_teams": [
         2189,
         325
@@ -83346,11 +83352,11 @@
         431
       ],
       "slug": "singida-bs-vs-tra-united",
-      "status": "future",
+      "status": "publish",
       "venues": [
         427
       ],
-      "winner_id": null
+      "winner_id": 325
     },
     {
       "away_score": 5,
@@ -83424,6 +83430,6 @@
     }
   ],
   "resource": "events",
-  "scraped_at": "2026-12-25T05:51:11+00:00",
+  "scraped_at": "2026-12-25T22:47:33+00:00",
   "source": "ligikuu"
 }
