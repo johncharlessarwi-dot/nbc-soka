@@ -20,10 +20,10 @@
       417,
       431
     ],
-    "delta_count": 2,
+    "delta_count": 1,
     "full": false,
     "incremental": true,
-    "modified_after": "2026-12-29T00:48:04+00:00"
+    "modified_after": "2026-12-29T13:55:03+00:00"
   },
   "items": [
     {
@@ -67689,13 +67689,13 @@
       "winner_id": null
     },
     {
-      "away_score": null,
+      "away_score": 0,
       "away_team_id": 321,
       "date": "2026-12-29T16:00:00",
       "date_gmt": "2026-12-29T13:00:00",
       "day": "",
       "format": "league",
-      "home_score": null,
+      "home_score": 0,
       "home_team_id": 269,
       "id": 17409,
       "is_placeholder": false,
@@ -67704,8 +67704,14 @@
       ],
       "minutes": "90",
       "name": "Kagera Sugar vs Pamba Jiji",
-      "outcome": {},
-      "raw_main_results": [],
+      "outcome": {
+        "269": "draw",
+        "321": "draw"
+      },
+      "raw_main_results": [
+        "0",
+        "0"
+      ],
       "raw_teams": [
         269,
         321
@@ -83430,6 +83436,6 @@
     }
   ],
   "resource": "events",
-  "scraped_at": "2026-12-29T14:55:11+00:00",
+  "scraped_at": "2026-12-29T23:29:45+00:00",
   "source": "ligikuu"
 }
