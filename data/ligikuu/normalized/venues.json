@@ -203,7 +203,7 @@
       "slug": "kagera-sugar"
     },
     {
-      "count": 37,
+      "count": 38,
       "description": "",
       "id": 95,
       "name": "Kaitaba Stadium, Bukoba",
@@ -468,6 +468,6 @@
     }
   ],
   "resource": "venues",
-  "scraped_at": "2026-12-29T01:48:17+00:00",
+  "scraped_at": "2026-12-29T14:55:06+00:00",
   "source": "ligikuu"
 }
