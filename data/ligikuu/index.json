@@ -8,7 +8,7 @@
     "tables": "/api/v1/sources/ligikuu/tables"
   },
   "mode": "incremental",
-  "modified_after": "2026-12-27T21:09:37+00:00",
+  "modified_after": "2026-12-28T15:25:41+00:00",
   "resources": {
     "calendars": 25,
     "events": 2271,
@@ -19,7 +19,7 @@
     "teams": 54,
     "venues": 55
   },
-  "scraped_at": "2026-12-28T16:25:41+00:00",
+  "scraped_at": "2026-12-29T01:48:04+00:00",
   "season_plan": {
     "active_league_ids": [
       236,
