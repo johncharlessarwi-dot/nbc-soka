@@ -219,7 +219,7 @@
       "slug": "karume-stadium-mara"
     },
     {
-      "count": 80,
+      "count": 81,
       "description": "",
       "id": 309,
       "name": "KMC Complex, DSM",
@@ -427,7 +427,7 @@
       "slug": "tabora-boys-stadium-tabora"
     },
     {
-      "count": 31,
+      "count": 32,
       "description": "",
       "id": 313,
       "name": "Tanzanite Kwaraa, Manyara",
@@ -468,6 +468,6 @@
     }
   ],
   "resource": "venues",
-  "scraped_at": "2026-12-30T06:08:19+00:00",
+  "scraped_at": "2026-12-30T23:32:25+00:00",
   "source": "ligikuu"
 }

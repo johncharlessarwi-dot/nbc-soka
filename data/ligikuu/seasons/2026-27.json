@@ -4277,13 +4277,13 @@
       "winner_id": null
     },
     {
-      "away_score": null,
+      "away_score": 1,
       "away_team_id": 322,
       "date": "2026-12-30T16:00:00",
       "date_gmt": "2026-12-30T13:00:00",
       "day": "",
       "format": "league",
-      "home_score": null,
+      "home_score": 1,
       "home_team_id": 2582,
       "id": 17411,
       "is_placeholder": false,
@@ -4292,8 +4292,14 @@
       ],
       "minutes": "90",
       "name": "Fountain Gate vs Geita Gold",
-      "outcome": {},
-      "raw_main_results": [],
+      "outcome": {
+        "2582": "draw",
+        "322": "draw"
+      },
+      "raw_main_results": [
+        "1",
+        "1"
+      ],
       "raw_teams": [
         2582,
         322
@@ -4302,7 +4308,7 @@
         431
       ],
       "slug": "17411",
-      "status": "future",
+      "status": "publish",
       "venues": [
         313
       ],
@@ -19921,13 +19927,13 @@
       "winner_id": 292
     },
     {
-      "away_score": null,
+      "away_score": 1,
       "away_team_id": 294,
       "date": "2026-12-30T19:00:39",
       "date_gmt": "2026-12-30T16:00:39",
       "day": "",
       "format": "league",
-      "home_score": null,
+      "home_score": 2,
       "home_team_id": 292,
       "id": 20957,
       "is_placeholder": false,
@@ -19936,8 +19942,14 @@
       ],
       "minutes": "90",
       "name": "Young Africans vs Azam",
-      "outcome": {},
-      "raw_main_results": [],
+      "outcome": {
+        "292": "win",
+        "294": "loss"
+      },
+      "raw_main_results": [
+        "2",
+        "1"
+      ],
       "raw_teams": [
         292,
         294
@@ -19946,14 +19958,14 @@
         431
       ],
       "slug": "young-africans-vs-azam",
-      "status": "future",
+      "status": "publish",
       "venues": [
         309
       ],
-      "winner_id": null
+      "winner_id": 292
     }
   ],
-  "scraped_at": "2026-12-30T06:08:17+00:00",
+  "scraped_at": "2026-12-30T23:32:22+00:00",
   "season": {
     "id": 431,
     "name": "2026/27",
