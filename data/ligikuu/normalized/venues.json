@@ -299,7 +299,7 @@
       "slug": "mej-gen-isamuhyo-dsm"
     },
     {
-      "count": 89,
+      "count": 90,
       "description": "",
       "id": 25,
       "name": "Mkwakwani Stadium, Tanga",
@@ -459,7 +459,7 @@
       "slug": "uhuru-stadium"
     },
     {
-      "count": 68,
+      "count": 69,
       "description": "",
       "id": 93,
       "name": "Ushirika Stadium, Kilimanjaro",
@@ -468,6 +468,6 @@
     }
   ],
   "resource": "venues",
-  "scraped_at": "2026-12-31T06:07:00+00:00",
+  "scraped_at": "2026-12-31T14:22:46+00:00",
   "source": "ligikuu"
 }

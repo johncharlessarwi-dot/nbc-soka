@@ -23,7 +23,7 @@
     "delta_count": 0,
     "full": false,
     "incremental": true,
-    "modified_after": "2026-12-30T22:32:22+00:00"
+    "modified_after": "2026-12-31T05:06:58+00:00"
   },
   "items": [
     {
@@ -83448,6 +83448,6 @@
     }
   ],
   "resource": "events",
-  "scraped_at": "2026-12-31T06:07:05+00:00",
+  "scraped_at": "2026-12-31T14:22:51+00:00",
   "source": "ligikuu"
 }
