@@ -4347,13 +4347,13 @@
       "winner_id": null
     },
     {
-      "away_score": null,
+      "away_score": 2,
       "away_team_id": 291,
       "date": "2026-12-31T16:15:00",
       "date_gmt": "2026-12-31T13:15:00",
       "day": "",
       "format": "league",
-      "home_score": null,
+      "home_score": 0,
       "home_team_id": 288,
       "id": 17413,
       "is_placeholder": false,
@@ -4362,8 +4362,14 @@
       ],
       "minutes": "90",
       "name": "Polisi Tanzania vs Simba SC",
-      "outcome": {},
-      "raw_main_results": [],
+      "outcome": {
+        "288": "loss",
+        "291": "win"
+      },
+      "raw_main_results": [
+        "0",
+        "2"
+      ],
       "raw_teams": [
         288,
         291
@@ -4372,11 +4378,11 @@
         431
       ],
       "slug": "17413",
-      "status": "future",
+      "status": "publish",
       "venues": [
         93
       ],
-      "winner_id": null
+      "winner_id": 291
     },
     {
       "away_score": null,
@@ -4413,8 +4419,8 @@
     {
       "away_score": null,
       "away_team_id": 285,
-      "date": "2026-12-31T16:00:00",
-      "date_gmt": "2026-12-31T13:00:00",
+      "date": "2027-01-01T16:00:00",
+      "date_gmt": "2027-01-01T13:00:00",
       "day": "",
       "format": "league",
       "home_score": null,
@@ -19965,7 +19971,7 @@
       "winner_id": 292
     }
   ],
-  "scraped_at": "2026-12-31T14:22:44+00:00",
+  "scraped_at": "2026-12-31T23:29:16+00:00",
   "season": {
     "id": 431,
     "name": "2026/27",
