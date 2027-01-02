@@ -189,6 +189,7 @@ export default function App() {
       </main>
 
       <footer className="foot">
+        <p>Happy New Year 2027 · © 2027 NBC Soka.</p>
         <p>{t.about}</p>
         <p>
           {t.source}{' '}
