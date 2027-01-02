@@ -1,6 +1,6 @@
 {
   "api_root": "https://ligikuu.co.tz/wp-json/sportspress/v2",
-  "count": 3143,
+  "count": 3147,
   "filters": {
     "full_dump": true
   },
@@ -842949,8 +842949,8 @@
       ],
       "minutes": "90",
       "mode": "team",
-      "modified": "2027-01-01T08:33:32",
-      "modified_gmt": "2027-01-01T05:33:32",
+      "modified": "2027-01-01T18:15:44",
+      "modified_gmt": "2027-01-01T15:15:44",
       "offense": [],
       "outcome": {
         "288": "loss",
@@ -842999,11 +842999,25 @@
             "owngoals": "",
             "penaltygoal": ""
           },
+          "15679": {
+            "assists": "",
+            "cleansheets": "1",
+            "goals": "",
+            "manofthematch": "0",
+            "number": "39",
+            "owngoals": "",
+            "penaltygoal": "",
+            "position": [
+              "3"
+            ],
+            "status": "lineup",
+            "sub": "0"
+          },
           "19836": {
             "assists": "",
             "cleansheets": "0",
             "goals": "1 (67')",
-            "manofthematch": "0",
+            "manofthematch": "1",
             "number": "",
             "owngoals": "",
             "penaltygoal": "",
@@ -843033,7 +843047,8 @@
         14677,
         0,
         19836,
-        5883
+        5883,
+        15679
       ],
       "results": {
         "0": {
@@ -843079,9 +843094,9 @@
         93
       ],
       "winner": 291,
-      "yoast_head": "<!-- This site is optimized with the Yoast SEO plugin v29.1 - https://yoast.com/product/yoast-seo-wordpress/ -->\n<title>Polisi Tanzania vs Simba SC - LIGI KUU</title>\n<meta name=\"robots\" content=\"index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1\" />\n<link rel=\"canonical\" href=\"https://ligikuu.co.tz/event/17413/\" />\n<meta property=\"og:locale\" content=\"en_US\" />\n<meta property=\"og:type\" content=\"article\" />\n<meta property=\"og:title\" content=\"Polisi Tanzania vs Simba SC - LIGI KUU\" />\n<meta property=\"og:description\" content=\"MAN OF THE MATCH Ibrahim Doumbia\" />\n<meta property=\"og:url\" content=\"https://ligikuu.co.tz/event/17413/\" />\n<meta property=\"og:site_name\" content=\"LIGI KUU\" />\n<meta property=\"article:modified_time\" content=\"2027-01-01T05:33:32+00:00\" />\n<meta property=\"og:image\" content=\"https://www.ligikuu.co.tz/wp-content/uploads/2020/12/Untitled-2.png\" />\n\t<meta property=\"og:image:width\" content=\"972\" />\n\t<meta property=\"og:image:height\" content=\"827\" />\n\t<meta property=\"og:image:type\" content=\"image/png\" />\n<meta name=\"twitter:card\" content=\"summary_large_image\" />\n<meta name=\"twitter:label1\" content=\"Est. reading time\" />\n\t<meta name=\"twitter:data1\" content=\"1 minute\" />\n<script type=\"application/ld+json\" class=\"yoast-schema-graph\">{\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"WebPage\",\"@id\":\"https:\\/\\/ligikuu.co.tz\\/event\\/17413\\/\",\"url\":\"https:\\/\\/ligikuu.co.tz\\/event\\/17413\\/\",\"name\":\"Polisi Tanzania vs Simba SC - LIGI KUU\",\"isPartOf\":{\"@id\":\"https:\\/\\/ligikuu.co.tz\\/#website\"},\"datePublished\":\"2026-12-31T13:15:00+00:00\",\"dateModified\":\"2027-01-01T05:33:32+00:00\",\"breadcrumb\":{\"@id\":\"https:\\/\\/ligikuu.co.tz\\/event\\/17413\\/#breadcrumb\"},\"inLanguage\":\"en-US\",\"potentialAction\":[{\"@type\":\"ReadAction\",\"target\":[\"https:\\/\\/ligikuu.co.tz\\/event\\/17413\\/\"]}]},{\"@type\":\"BreadcrumbList\",\"@id\":\"https:\\/\\/ligikuu.co.tz\\/event\\/17413\\/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https:\\/\\/ligikuu.co.tz\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Polisi Tanzania vs Simba SC\"}]},{\"@type\":\"WebSite\",\"@id\":\"https:\\/\\/ligikuu.co.tz\\/#website\",\"url\":\"https:\\/\\/ligikuu.co.tz\\/\",\"name\":\"TPLB\",\"description\":\"Tanzania Premier League Board\",\"publisher\":{\"@id\":\"https:\\/\\/ligikuu.co.tz\\/#organization\"},\"potentialAction\":[{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https:\\/\\/ligikuu.co.tz\\/?s={search_term_string}\"},\"query-input\":{\"@type\":\"PropertyValueSpecification\",\"valueRequired\":true,\"valueName\":\"search_term_string\"}}],\"inLanguage\":\"en-US\"},{\"@type\":\"Organization\",\"@id\":\"https:\\/\\/ligikuu.co.tz\\/#organization\",\"name\":\"TPLB\",\"url\":\"https:\\/\\/ligikuu.co.tz\\/\",\"logo\":{\"@type\":\"ImageObject\",\"inLanguage\":\"en-US\",\"@id\":\"https:\\/\\/ligikuu.co.tz\\/#\\/schema\\/logo\\/image\\/\",\"url\":\"https:\\/\\/ligikuu.co.tz\\/wp-content\\/uploads\\/2022\\/05\\/TPLB.png\",\"contentUrl\":\"https:\\/\\/ligikuu.co.tz\\/wp-content\\/uploads\\/2022\\/05\\/TPLB.png\",\"width\":345,\"height\":375,\"caption\":\"TPLB\"},\"image\":{\"@id\":\"https:\\/\\/ligikuu.co.tz\\/#\\/schema\\/logo\\/image\\/\"}}]}</script>\n<!-- / Yoast SEO plugin. -->",
+      "yoast_head": "<!-- This site is optimized with the Yoast SEO plugin v29.1 - https://yoast.com/product/yoast-seo-wordpress/ -->\n<title>Polisi Tanzania vs Simba SC - LIGI KUU</title>\n<meta name=\"robots\" content=\"index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1\" />\n<link rel=\"canonical\" href=\"https://ligikuu.co.tz/event/17413/\" />\n<meta property=\"og:locale\" content=\"en_US\" />\n<meta property=\"og:type\" content=\"article\" />\n<meta property=\"og:title\" content=\"Polisi Tanzania vs Simba SC - LIGI KUU\" />\n<meta property=\"og:description\" content=\"MAN OF THE MATCH Ibrahim Doumbia\" />\n<meta property=\"og:url\" content=\"https://ligikuu.co.tz/event/17413/\" />\n<meta property=\"og:site_name\" content=\"LIGI KUU\" />\n<meta property=\"article:modified_time\" content=\"2027-01-01T15:15:44+00:00\" />\n<meta property=\"og:image\" content=\"https://www.ligikuu.co.tz/wp-content/uploads/2020/12/Untitled-2.png\" />\n\t<meta property=\"og:image:width\" content=\"972\" />\n\t<meta property=\"og:image:height\" content=\"827\" />\n\t<meta property=\"og:image:type\" content=\"image/png\" />\n<meta name=\"twitter:card\" content=\"summary_large_image\" />\n<meta name=\"twitter:label1\" content=\"Est. reading time\" />\n\t<meta name=\"twitter:data1\" content=\"1 minute\" />\n<script type=\"application/ld+json\" class=\"yoast-schema-graph\">{\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"WebPage\",\"@id\":\"https:\\/\\/ligikuu.co.tz\\/event\\/17413\\/\",\"url\":\"https:\\/\\/ligikuu.co.tz\\/event\\/17413\\/\",\"name\":\"Polisi Tanzania vs Simba SC - LIGI KUU\",\"isPartOf\":{\"@id\":\"https:\\/\\/ligikuu.co.tz\\/#website\"},\"datePublished\":\"2026-12-31T13:15:00+00:00\",\"dateModified\":\"2027-01-01T15:15:44+00:00\",\"breadcrumb\":{\"@id\":\"https:\\/\\/ligikuu.co.tz\\/event\\/17413\\/#breadcrumb\"},\"inLanguage\":\"en-US\",\"potentialAction\":[{\"@type\":\"ReadAction\",\"target\":[\"https:\\/\\/ligikuu.co.tz\\/event\\/17413\\/\"]}]},{\"@type\":\"BreadcrumbList\",\"@id\":\"https:\\/\\/ligikuu.co.tz\\/event\\/17413\\/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https:\\/\\/ligikuu.co.tz\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Polisi Tanzania vs Simba SC\"}]},{\"@type\":\"WebSite\",\"@id\":\"https:\\/\\/ligikuu.co.tz\\/#website\",\"url\":\"https:\\/\\/ligikuu.co.tz\\/\",\"name\":\"TPLB\",\"description\":\"Tanzania Premier League Board\",\"publisher\":{\"@id\":\"https:\\/\\/ligikuu.co.tz\\/#organization\"},\"potentialAction\":[{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https:\\/\\/ligikuu.co.tz\\/?s={search_term_string}\"},\"query-input\":{\"@type\":\"PropertyValueSpecification\",\"valueRequired\":true,\"valueName\":\"search_term_string\"}}],\"inLanguage\":\"en-US\"},{\"@type\":\"Organization\",\"@id\":\"https:\\/\\/ligikuu.co.tz\\/#organization\",\"name\":\"TPLB\",\"url\":\"https:\\/\\/ligikuu.co.tz\\/\",\"logo\":{\"@type\":\"ImageObject\",\"inLanguage\":\"en-US\",\"@id\":\"https:\\/\\/ligikuu.co.tz\\/#\\/schema\\/logo\\/image\\/\",\"url\":\"https:\\/\\/ligikuu.co.tz\\/wp-content\\/uploads\\/2022\\/05\\/TPLB.png\",\"contentUrl\":\"https:\\/\\/ligikuu.co.tz\\/wp-content\\/uploads\\/2022\\/05\\/TPLB.png\",\"width\":345,\"height\":375,\"caption\":\"TPLB\"},\"image\":{\"@id\":\"https:\\/\\/ligikuu.co.tz\\/#\\/schema\\/logo\\/image\\/\"}}]}</script>\n<!-- / Yoast SEO plugin. -->",
       "yoast_head_json": {
-        "article_modified_time": "2027-01-01T05:33:32+00:00",
+        "article_modified_time": "2027-01-01T15:15:44+00:00",
         "canonical": "https://ligikuu.co.tz/event/17413/",
         "og_description": "MAN OF THE MATCH Ibrahim Doumbia",
         "og_image": [
@@ -843113,7 +843128,7 @@
               "breadcrumb": {
                 "@id": "https://ligikuu.co.tz/event/17413/#breadcrumb"
               },
-              "dateModified": "2027-01-01T05:33:32+00:00",
+              "dateModified": "2027-01-01T15:15:44+00:00",
               "datePublished": "2026-12-31T13:15:00+00:00",
               "inLanguage": "en-US",
               "isPartOf": {
@@ -843552,7 +843567,7 @@
         "post-17415",
         "sp_event",
         "type-sp_event",
-        "status-future",
+        "status-publish",
         "hentry",
         "sp_league-nbc-premier-league-2026-2027",
         "sp_season-2026-27",
@@ -843561,7 +843576,7 @@
       "comment_status": "open",
       "content": {
         "protected": false,
-        "rendered": ""
+        "rendered": "<p><strong>MAN OF THE MATCH</strong></p>\n<p><a href=\"https://ligikuu.co.tz/player/jofrey-manyac/\">Jofrey Manyac</a></p>\n"
       },
       "date": "2027-01-01T16:00:00",
       "date_gmt": "2027-01-01T13:00:00",
@@ -843569,7 +843584,7 @@
       "defense": [],
       "excerpt": {
         "protected": false,
-        "rendered": ""
+        "rendered": "<p>MAN OF THE MATCH Jofrey Manyac</p>\n"
       },
       "featured_media": 0,
       "format": "league",
@@ -843581,13 +843596,19 @@
         432
       ],
       "link": "https://ligikuu.co.tz/event/17415/",
-      "main_results": [],
+      "main_results": [
+        "2",
+        "0"
+      ],
       "minutes": "90",
       "mode": "team",
-      "modified": "2026-12-31T20:07:49",
-      "modified_gmt": "2026-12-31T17:07:49",
+      "modified": "2027-01-01T18:14:24",
+      "modified_gmt": "2027-01-01T15:14:24",
       "offense": [],
-      "outcome": [],
+      "outcome": {
+        "278": "win",
+        "285": "loss"
+      },
       "performance": {
         "0": {
           "assists": "Assists",
@@ -843598,16 +843619,86 @@
           "penaltygoal": "Penalty Goals",
           "position": "Position"
         },
-        "278": [
-          {
+        "278": {
+          "0": {
             "assists": "",
             "cleansheets": "",
             "goals": "",
             "manofthematch": "",
             "owngoals": "",
             "penaltygoal": ""
+          },
+          "12518": {
+            "assists": "",
+            "cleansheets": "0",
+            "goals": "1 (40')",
+            "manofthematch": "0",
+            "number": "5",
+            "owngoals": "",
+            "penaltygoal": "",
+            "position": [
+              "4"
+            ],
+            "status": "lineup",
+            "sub": "0"
+          },
+          "12707": {
+            "assists": "1",
+            "cleansheets": "0",
+            "goals": "",
+            "manofthematch": "0",
+            "number": "13",
+            "owngoals": "",
+            "penaltygoal": "",
+            "position": [
+              "5"
+            ],
+            "status": "lineup",
+            "sub": "0"
+          },
+          "20771": {
+            "assists": "",
+            "cleansheets": "0",
+            "goals": "1 (57')",
+            "manofthematch": "0",
+            "number": "8",
+            "owngoals": "",
+            "penaltygoal": "",
+            "position": [
+              "5"
+            ],
+            "status": "lineup",
+            "sub": "0"
+          },
+          "5068": {
+            "assists": "",
+            "cleansheets": "0",
+            "goals": "",
+            "manofthematch": "1",
+            "number": "16",
+            "owngoals": "",
+            "penaltygoal": "",
+            "position": [
+              "5"
+            ],
+            "status": "lineup",
+            "sub": "0"
+          },
+          "5626": {
+            "assists": "",
+            "cleansheets": "1",
+            "goals": "",
+            "manofthematch": "0",
+            "number": "18",
+            "owngoals": "",
+            "penaltygoal": "",
+            "position": [
+              "3"
+            ],
+            "status": "lineup",
+            "sub": "0"
           }
-        ],
+        },
         "285": [
           {
             "assists": "",
@@ -843622,20 +843713,32 @@
       "ping_status": "closed",
       "players": [
         0,
+        12518,
+        20771,
+        12707,
+        5068,
+        5626,
         0
       ],
       "results": {
         "0": {
+          "goals": "Goals",
           "outcome": "Outcome"
         },
         "278": {
           "firsthalf": "",
-          "goals": "",
+          "goals": "2",
+          "outcome": [
+            "win"
+          ],
           "secondhalf": ""
         },
         "285": {
           "firsthalf": "",
-          "goals": "",
+          "goals": "0",
+          "outcome": [
+            "loss"
+          ],
           "secondhalf": ""
         }
       },
@@ -843647,7 +843750,7 @@
         0,
         0
       ],
-      "status": "future",
+      "status": "publish",
       "teams": [
         278,
         285
@@ -843660,10 +843763,12 @@
       "venues": [
         25
       ],
-      "winner": null,
-      "yoast_head": "<!-- This site is optimized with the Yoast SEO plugin v29.1 - https://yoast.com/product/yoast-seo-wordpress/ -->\n<title>Coastal Union vs Mbeya City - LIGI KUU</title>\n<meta name=\"robots\" content=\"index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1\" />\n<link rel=\"canonical\" href=\"https://ligikuu.co.tz/event/17415/\" />\n<meta property=\"og:locale\" content=\"en_US\" />\n<meta property=\"og:type\" content=\"article\" />\n<meta property=\"og:title\" content=\"Coastal Union vs Mbeya City - LIGI KUU\" />\n<meta property=\"og:url\" content=\"https://ligikuu.co.tz/event/17415/\" />\n<meta property=\"og:site_name\" content=\"LIGI KUU\" />\n<meta property=\"og:image\" content=\"https://www.ligikuu.co.tz/wp-content/uploads/2020/12/Untitled-2.png\" />\n\t<meta property=\"og:image:width\" content=\"972\" />\n\t<meta property=\"og:image:height\" content=\"827\" />\n\t<meta property=\"og:image:type\" content=\"image/png\" />\n<meta name=\"twitter:card\" content=\"summary_large_image\" />\n<script type=\"application/ld+json\" class=\"yoast-schema-graph\">{\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"WebPage\",\"@id\":\"https:\\/\\/ligikuu.co.tz\\/event\\/17415\\/\",\"url\":\"https:\\/\\/ligikuu.co.tz\\/event\\/17415\\/\",\"name\":\"Coastal Union vs Mbeya City - LIGI KUU\",\"isPartOf\":{\"@id\":\"https:\\/\\/ligikuu.co.tz\\/#website\"},\"datePublished\":\"2027-01-01T13:00:00+00:00\",\"breadcrumb\":{\"@id\":\"https:\\/\\/ligikuu.co.tz\\/event\\/17415\\/#breadcrumb\"},\"inLanguage\":\"en-US\",\"potentialAction\":[{\"@type\":\"ReadAction\",\"target\":[\"https:\\/\\/ligikuu.co.tz\\/event\\/17415\\/\"]}]},{\"@type\":\"BreadcrumbList\",\"@id\":\"https:\\/\\/ligikuu.co.tz\\/event\\/17415\\/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https:\\/\\/ligikuu.co.tz\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Coastal Union vs Mbeya City\"}]},{\"@type\":\"WebSite\",\"@id\":\"https:\\/\\/ligikuu.co.tz\\/#website\",\"url\":\"https:\\/\\/ligikuu.co.tz\\/\",\"name\":\"TPLB\",\"description\":\"Tanzania Premier League Board\",\"publisher\":{\"@id\":\"https:\\/\\/ligikuu.co.tz\\/#organization\"},\"potentialAction\":[{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https:\\/\\/ligikuu.co.tz\\/?s={search_term_string}\"},\"query-input\":{\"@type\":\"PropertyValueSpecification\",\"valueRequired\":true,\"valueName\":\"search_term_string\"}}],\"inLanguage\":\"en-US\"},{\"@type\":\"Organization\",\"@id\":\"https:\\/\\/ligikuu.co.tz\\/#organization\",\"name\":\"TPLB\",\"url\":\"https:\\/\\/ligikuu.co.tz\\/\",\"logo\":{\"@type\":\"ImageObject\",\"inLanguage\":\"en-US\",\"@id\":\"https:\\/\\/ligikuu.co.tz\\/#\\/schema\\/logo\\/image\\/\",\"url\":\"https:\\/\\/ligikuu.co.tz\\/wp-content\\/uploads\\/2022\\/05\\/TPLB.png\",\"contentUrl\":\"https:\\/\\/ligikuu.co.tz\\/wp-content\\/uploads\\/2022\\/05\\/TPLB.png\",\"width\":345,\"height\":375,\"caption\":\"TPLB\"},\"image\":{\"@id\":\"https:\\/\\/ligikuu.co.tz\\/#\\/schema\\/logo\\/image\\/\"}}]}</script>\n<!-- / Yoast SEO plugin. -->",
+      "winner": 278,
+      "yoast_head": "<!-- This site is optimized with the Yoast SEO plugin v29.1 - https://yoast.com/product/yoast-seo-wordpress/ -->\n<title>Coastal Union vs Mbeya City - LIGI KUU</title>\n<meta name=\"robots\" content=\"index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1\" />\n<link rel=\"canonical\" href=\"https://ligikuu.co.tz/event/17415/\" />\n<meta property=\"og:locale\" content=\"en_US\" />\n<meta property=\"og:type\" content=\"article\" />\n<meta property=\"og:title\" content=\"Coastal Union vs Mbeya City - LIGI KUU\" />\n<meta property=\"og:description\" content=\"MAN OF THE MATCH Jofrey Manyac\" />\n<meta property=\"og:url\" content=\"https://ligikuu.co.tz/event/17415/\" />\n<meta property=\"og:site_name\" content=\"LIGI KUU\" />\n<meta property=\"article:modified_time\" content=\"2027-01-01T15:14:24+00:00\" />\n<meta property=\"og:image\" content=\"https://www.ligikuu.co.tz/wp-content/uploads/2020/12/Untitled-2.png\" />\n\t<meta property=\"og:image:width\" content=\"972\" />\n\t<meta property=\"og:image:height\" content=\"827\" />\n\t<meta property=\"og:image:type\" content=\"image/png\" />\n<meta name=\"twitter:card\" content=\"summary_large_image\" />\n<meta name=\"twitter:label1\" content=\"Est. reading time\" />\n\t<meta name=\"twitter:data1\" content=\"1 minute\" />\n<script type=\"application/ld+json\" class=\"yoast-schema-graph\">{\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"WebPage\",\"@id\":\"https:\\/\\/ligikuu.co.tz\\/event\\/17415\\/\",\"url\":\"https:\\/\\/ligikuu.co.tz\\/event\\/17415\\/\",\"name\":\"Coastal Union vs Mbeya City - LIGI KUU\",\"isPartOf\":{\"@id\":\"https:\\/\\/ligikuu.co.tz\\/#website\"},\"datePublished\":\"2027-01-01T13:00:00+00:00\",\"dateModified\":\"2027-01-01T15:14:24+00:00\",\"breadcrumb\":{\"@id\":\"https:\\/\\/ligikuu.co.tz\\/event\\/17415\\/#breadcrumb\"},\"inLanguage\":\"en-US\",\"potentialAction\":[{\"@type\":\"ReadAction\",\"target\":[\"https:\\/\\/ligikuu.co.tz\\/event\\/17415\\/\"]}]},{\"@type\":\"BreadcrumbList\",\"@id\":\"https:\\/\\/ligikuu.co.tz\\/event\\/17415\\/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https:\\/\\/ligikuu.co.tz\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Coastal Union vs Mbeya City\"}]},{\"@type\":\"WebSite\",\"@id\":\"https:\\/\\/ligikuu.co.tz\\/#website\",\"url\":\"https:\\/\\/ligikuu.co.tz\\/\",\"name\":\"TPLB\",\"description\":\"Tanzania Premier League Board\",\"publisher\":{\"@id\":\"https:\\/\\/ligikuu.co.tz\\/#organization\"},\"potentialAction\":[{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https:\\/\\/ligikuu.co.tz\\/?s={search_term_string}\"},\"query-input\":{\"@type\":\"PropertyValueSpecification\",\"valueRequired\":true,\"valueName\":\"search_term_string\"}}],\"inLanguage\":\"en-US\"},{\"@type\":\"Organization\",\"@id\":\"https:\\/\\/ligikuu.co.tz\\/#organization\",\"name\":\"TPLB\",\"url\":\"https:\\/\\/ligikuu.co.tz\\/\",\"logo\":{\"@type\":\"ImageObject\",\"inLanguage\":\"en-US\",\"@id\":\"https:\\/\\/ligikuu.co.tz\\/#\\/schema\\/logo\\/image\\/\",\"url\":\"https:\\/\\/ligikuu.co.tz\\/wp-content\\/uploads\\/2022\\/05\\/TPLB.png\",\"contentUrl\":\"https:\\/\\/ligikuu.co.tz\\/wp-content\\/uploads\\/2022\\/05\\/TPLB.png\",\"width\":345,\"height\":375,\"caption\":\"TPLB\"},\"image\":{\"@id\":\"https:\\/\\/ligikuu.co.tz\\/#\\/schema\\/logo\\/image\\/\"}}]}</script>\n<!-- / Yoast SEO plugin. -->",
       "yoast_head_json": {
+        "article_modified_time": "2027-01-01T15:14:24+00:00",
         "canonical": "https://ligikuu.co.tz/event/17415/",
+        "og_description": "MAN OF THE MATCH Jofrey Manyac",
         "og_image": [
           {
             "height": 827,
@@ -843693,6 +843798,7 @@
               "breadcrumb": {
                 "@id": "https://ligikuu.co.tz/event/17415/#breadcrumb"
               },
+              "dateModified": "2027-01-01T15:14:24+00:00",
               "datePublished": "2027-01-01T13:00:00+00:00",
               "inLanguage": "en-US",
               "isPartOf": {
@@ -843773,7 +843879,10 @@
           ]
         },
         "title": "Coastal Union vs Mbeya City - LIGI KUU",
-        "twitter_card": "summary_large_image"
+        "twitter_card": "summary_large_image",
+        "twitter_misc": {
+          "Est. reading time": "1 minute"
+        }
       }
     },
     {
@@ -973990,9 +974099,1127 @@
           "Est. reading time": "1 minute"
         }
       }
+    },
+    {
+      "_links": {
+        "about": [
+          {
+            "href": "https://ligikuu.co.tz/wp-json/wp/v2/types/sp_event"
+          }
+        ],
+        "author": [
+          {
+            "embeddable": true,
+            "href": "https://ligikuu.co.tz/wp-json/wp/v2/users/77"
+          }
+        ],
+        "collection": [
+          {
+            "href": "https://ligikuu.co.tz/wp-json/wp/v2/events"
+          }
+        ],
+        "curies": [
+          {
+            "href": "https://api.w.org/{rel}",
+            "name": "wp",
+            "templated": true
+          }
+        ],
+        "replies": [
+          {
+            "embeddable": true,
+            "href": "https://ligikuu.co.tz/wp-json/wp/v2/comments?post=20984"
+          }
+        ],
+        "self": [
+          {
+            "href": "https://ligikuu.co.tz/wp-json/wp/v2/events/20984"
+          }
+        ],
+        "wp:attachment": [
+          {
+            "href": "https://ligikuu.co.tz/wp-json/wp/v2/media?parent=20984"
+          }
+        ],
+        "wp:term": [
+          {
+            "embeddable": true,
+            "href": "https://ligikuu.co.tz/wp-json/wp/v2/leagues?post=20984",
+            "taxonomy": "sp_league"
+          },
+          {
+            "embeddable": true,
+            "href": "https://ligikuu.co.tz/wp-json/wp/v2/seasons?post=20984",
+            "taxonomy": "sp_season"
+          },
+          {
+            "embeddable": true,
+            "href": "https://ligikuu.co.tz/wp-json/wp/v2/venues?post=20984",
+            "taxonomy": "sp_venue"
+          }
+        ]
+      },
+      "author": 77,
+      "class_list": [
+        "post-20984",
+        "sp_event",
+        "type-sp_event",
+        "status-future",
+        "hentry",
+        "sp_venue-kmc-complex"
+      ],
+      "comment_status": "open",
+      "content": {
+        "protected": false,
+        "rendered": ""
+      },
+      "date": "2027-01-03T16:00:48",
+      "date_gmt": "2027-01-03T13:00:48",
+      "day": "",
+      "defense": [],
+      "excerpt": {
+        "protected": false,
+        "rendered": ""
+      },
+      "featured_media": 0,
+      "format": "league",
+      "guid": {
+        "rendered": "https://ligikuu.co.tz/?post_type=sp_event&#038;p=20984"
+      },
+      "id": 20984,
+      "leagues": [],
+      "link": "https://ligikuu.co.tz/event/young-africans-vs-fountain-gate-2/",
+      "main_results": [],
+      "minutes": "90",
+      "mode": "team",
+      "modified": "2027-01-01T13:24:14",
+      "modified_gmt": "2027-01-01T10:24:14",
+      "offense": [],
+      "outcome": [],
+      "performance": [
+        {
+          "assists": "Assists",
+          "cleansheets": "Cleansheet",
+          "goals": "Goals",
+          "manofthematch": "Man Of The Match",
+          "owngoals": "Own Goals",
+          "penaltygoal": "Penalty Goals",
+          "position": "Position"
+        }
+      ],
+      "ping_status": "closed",
+      "players": [
+        0,
+        0
+      ],
+      "results": {
+        "0": {
+          "outcome": "Outcome"
+        },
+        "2582": [],
+        "292": []
+      },
+      "seasons": [],
+      "slug": "young-africans-vs-fountain-gate-2",
+      "staff": [
+        0,
+        0
+      ],
+      "status": "future",
+      "teams": [
+        292,
+        2582
+      ],
+      "template": "",
+      "title": {
+        "rendered": "Young Africans vs Fountain Gate"
+      },
+      "type": "sp_event",
+      "venues": [
+        309
+      ],
+      "winner": null,
+      "yoast_head": "<!-- This site is optimized with the Yoast SEO plugin v29.1 - https://yoast.com/product/yoast-seo-wordpress/ -->\n<title>Young Africans vs Fountain Gate - LIGI KUU</title>\n<meta name=\"robots\" content=\"index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1\" />\n<link rel=\"canonical\" href=\"https://ligikuu.co.tz/event/young-africans-vs-fountain-gate-2/\" />\n<meta property=\"og:locale\" content=\"en_US\" />\n<meta property=\"og:type\" content=\"article\" />\n<meta property=\"og:title\" content=\"Young Africans vs Fountain Gate - LIGI KUU\" />\n<meta property=\"og:url\" content=\"https://ligikuu.co.tz/event/young-africans-vs-fountain-gate-2/\" />\n<meta property=\"og:site_name\" content=\"LIGI KUU\" />\n<meta property=\"og:image\" content=\"https://www.ligikuu.co.tz/wp-content/uploads/2020/12/Untitled-2.png\" />\n\t<meta property=\"og:image:width\" content=\"972\" />\n\t<meta property=\"og:image:height\" content=\"827\" />\n\t<meta property=\"og:image:type\" content=\"image/png\" />\n<meta name=\"twitter:card\" content=\"summary_large_image\" />\n<script type=\"application/ld+json\" class=\"yoast-schema-graph\">{\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"WebPage\",\"@id\":\"https:\\/\\/ligikuu.co.tz\\/event\\/young-africans-vs-fountain-gate-2\\/\",\"url\":\"https:\\/\\/ligikuu.co.tz\\/event\\/young-africans-vs-fountain-gate-2\\/\",\"name\":\"Young Africans vs Fountain Gate - LIGI KUU\",\"isPartOf\":{\"@id\":\"https:\\/\\/ligikuu.co.tz\\/#website\"},\"datePublished\":\"2027-01-03T13:00:48+00:00\",\"breadcrumb\":{\"@id\":\"https:\\/\\/ligikuu.co.tz\\/event\\/young-africans-vs-fountain-gate-2\\/#breadcrumb\"},\"inLanguage\":\"en-US\",\"potentialAction\":[{\"@type\":\"ReadAction\",\"target\":[\"https:\\/\\/ligikuu.co.tz\\/event\\/young-africans-vs-fountain-gate-2\\/\"]}]},{\"@type\":\"BreadcrumbList\",\"@id\":\"https:\\/\\/ligikuu.co.tz\\/event\\/young-africans-vs-fountain-gate-2\\/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https:\\/\\/ligikuu.co.tz\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Young Africans vs Fountain Gate\"}]},{\"@type\":\"WebSite\",\"@id\":\"https:\\/\\/ligikuu.co.tz\\/#website\",\"url\":\"https:\\/\\/ligikuu.co.tz\\/\",\"name\":\"TPLB\",\"description\":\"Tanzania Premier League Board\",\"publisher\":{\"@id\":\"https:\\/\\/ligikuu.co.tz\\/#organization\"},\"potentialAction\":[{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https:\\/\\/ligikuu.co.tz\\/?s={search_term_string}\"},\"query-input\":{\"@type\":\"PropertyValueSpecification\",\"valueRequired\":true,\"valueName\":\"search_term_string\"}}],\"inLanguage\":\"en-US\"},{\"@type\":\"Organization\",\"@id\":\"https:\\/\\/ligikuu.co.tz\\/#organization\",\"name\":\"TPLB\",\"url\":\"https:\\/\\/ligikuu.co.tz\\/\",\"logo\":{\"@type\":\"ImageObject\",\"inLanguage\":\"en-US\",\"@id\":\"https:\\/\\/ligikuu.co.tz\\/#\\/schema\\/logo\\/image\\/\",\"url\":\"https:\\/\\/ligikuu.co.tz\\/wp-content\\/uploads\\/2022\\/05\\/TPLB.png\",\"contentUrl\":\"https:\\/\\/ligikuu.co.tz\\/wp-content\\/uploads\\/2022\\/05\\/TPLB.png\",\"width\":345,\"height\":375,\"caption\":\"TPLB\"},\"image\":{\"@id\":\"https:\\/\\/ligikuu.co.tz\\/#\\/schema\\/logo\\/image\\/\"}}]}</script>\n<!-- / Yoast SEO plugin. -->",
+      "yoast_head_json": {
+        "canonical": "https://ligikuu.co.tz/event/young-africans-vs-fountain-gate-2/",
+        "og_image": [
+          {
+            "height": 827,
+            "type": "image/png",
+            "url": "https://www.ligikuu.co.tz/wp-content/uploads/2020/12/Untitled-2.png",
+            "width": 972
+          }
+        ],
+        "og_locale": "en_US",
+        "og_site_name": "LIGI KUU",
+        "og_title": "Young Africans vs Fountain Gate - LIGI KUU",
+        "og_type": "article",
+        "og_url": "https://ligikuu.co.tz/event/young-africans-vs-fountain-gate-2/",
+        "robots": {
+          "follow": "follow",
+          "index": "index",
+          "max-image-preview": "max-image-preview:large",
+          "max-snippet": "max-snippet:-1",
+          "max-video-preview": "max-video-preview:-1"
+        },
+        "schema": {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@id": "https://ligikuu.co.tz/event/young-africans-vs-fountain-gate-2/",
+              "@type": "WebPage",
+              "breadcrumb": {
+                "@id": "https://ligikuu.co.tz/event/young-africans-vs-fountain-gate-2/#breadcrumb"
+              },
+              "datePublished": "2027-01-03T13:00:48+00:00",
+              "inLanguage": "en-US",
+              "isPartOf": {
+                "@id": "https://ligikuu.co.tz/#website"
+              },
+              "name": "Young Africans vs Fountain Gate - LIGI KUU",
+              "potentialAction": [
+                {
+                  "@type": "ReadAction",
+                  "target": [
+                    "https://ligikuu.co.tz/event/young-africans-vs-fountain-gate-2/"
+                  ]
+                }
+              ],
+              "url": "https://ligikuu.co.tz/event/young-africans-vs-fountain-gate-2/"
+            },
+            {
+              "@id": "https://ligikuu.co.tz/event/young-africans-vs-fountain-gate-2/#breadcrumb",
+              "@type": "BreadcrumbList",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "item": "https://ligikuu.co.tz/",
+                  "name": "Home",
+                  "position": 1
+                },
+                {
+                  "@type": "ListItem",
+                  "name": "Young Africans vs Fountain Gate",
+                  "position": 2
+                }
+              ]
+            },
+            {
+              "@id": "https://ligikuu.co.tz/#website",
+              "@type": "WebSite",
+              "description": "Tanzania Premier League Board",
+              "inLanguage": "en-US",
+              "name": "TPLB",
+              "potentialAction": [
+                {
+                  "@type": "SearchAction",
+                  "query-input": {
+                    "@type": "PropertyValueSpecification",
+                    "valueName": "search_term_string",
+                    "valueRequired": true
+                  },
+                  "target": {
+                    "@type": "EntryPoint",
+                    "urlTemplate": "https://ligikuu.co.tz/?s={search_term_string}"
+                  }
+                }
+              ],
+              "publisher": {
+                "@id": "https://ligikuu.co.tz/#organization"
+              },
+              "url": "https://ligikuu.co.tz/"
+            },
+            {
+              "@id": "https://ligikuu.co.tz/#organization",
+              "@type": "Organization",
+              "image": {
+                "@id": "https://ligikuu.co.tz/#/schema/logo/image/"
+              },
+              "logo": {
+                "@id": "https://ligikuu.co.tz/#/schema/logo/image/",
+                "@type": "ImageObject",
+                "caption": "TPLB",
+                "contentUrl": "https://www.ligikuu.co.tz/wp-content/uploads/2022/05/TPLB.png",
+                "height": 375,
+                "inLanguage": "en-US",
+                "url": "https://www.ligikuu.co.tz/wp-content/uploads/2022/05/TPLB.png",
+                "width": 345
+              },
+              "name": "TPLB",
+              "url": "https://ligikuu.co.tz/"
+            }
+          ]
+        },
+        "title": "Young Africans vs Fountain Gate - LIGI KUU",
+        "twitter_card": "summary_large_image"
+      }
+    },
+    {
+      "_links": {
+        "about": [
+          {
+            "href": "https://ligikuu.co.tz/wp-json/wp/v2/types/sp_event"
+          }
+        ],
+        "author": [
+          {
+            "embeddable": true,
+            "href": "https://ligikuu.co.tz/wp-json/wp/v2/users/77"
+          }
+        ],
+        "collection": [
+          {
+            "href": "https://ligikuu.co.tz/wp-json/wp/v2/events"
+          }
+        ],
+        "curies": [
+          {
+            "href": "https://api.w.org/{rel}",
+            "name": "wp",
+            "templated": true
+          }
+        ],
+        "replies": [
+          {
+            "embeddable": true,
+            "href": "https://ligikuu.co.tz/wp-json/wp/v2/comments?post=20985"
+          }
+        ],
+        "self": [
+          {
+            "href": "https://ligikuu.co.tz/wp-json/wp/v2/events/20985"
+          }
+        ],
+        "wp:attachment": [
+          {
+            "href": "https://ligikuu.co.tz/wp-json/wp/v2/media?parent=20985"
+          }
+        ],
+        "wp:term": [
+          {
+            "embeddable": true,
+            "href": "https://ligikuu.co.tz/wp-json/wp/v2/leagues?post=20985",
+            "taxonomy": "sp_league"
+          },
+          {
+            "embeddable": true,
+            "href": "https://ligikuu.co.tz/wp-json/wp/v2/seasons?post=20985",
+            "taxonomy": "sp_season"
+          },
+          {
+            "embeddable": true,
+            "href": "https://ligikuu.co.tz/wp-json/wp/v2/venues?post=20985",
+            "taxonomy": "sp_venue"
+          }
+        ]
+      },
+      "author": 77,
+      "class_list": [
+        "post-20985",
+        "sp_event",
+        "type-sp_event",
+        "status-future",
+        "hentry",
+        "sp_league-nbc-premier-league-2026-2027",
+        "sp_season-2026-27",
+        "sp_venue-kmc-complex"
+      ],
+      "comment_status": "open",
+      "content": {
+        "protected": false,
+        "rendered": ""
+      },
+      "date": "2027-01-03T16:00:03",
+      "date_gmt": "2027-01-03T13:00:03",
+      "day": "",
+      "defense": [],
+      "excerpt": {
+        "protected": false,
+        "rendered": ""
+      },
+      "featured_media": 0,
+      "format": "league",
+      "guid": {
+        "rendered": "https://ligikuu.co.tz/?post_type=sp_event&#038;p=20985"
+      },
+      "id": 20985,
+      "leagues": [
+        432
+      ],
+      "link": "https://ligikuu.co.tz/event/young-africans-vs-fountain-gate-3/",
+      "main_results": [],
+      "minutes": "90",
+      "mode": "team",
+      "modified": "2027-01-01T13:55:47",
+      "modified_gmt": "2027-01-01T10:55:47",
+      "offense": [],
+      "outcome": [],
+      "performance": {
+        "0": {
+          "assists": "Assists",
+          "cleansheets": "Cleansheet",
+          "goals": "Goals",
+          "manofthematch": "Man Of The Match",
+          "owngoals": "Own Goals",
+          "penaltygoal": "Penalty Goals",
+          "position": "Position"
+        },
+        "2582": [
+          {
+            "assists": "",
+            "cleansheets": "",
+            "goals": "",
+            "manofthematch": "",
+            "owngoals": "",
+            "penaltygoal": ""
+          }
+        ],
+        "292": [
+          {
+            "assists": "",
+            "cleansheets": "",
+            "goals": "",
+            "manofthematch": "",
+            "owngoals": "",
+            "penaltygoal": ""
+          }
+        ]
+      },
+      "ping_status": "closed",
+      "players": [
+        0,
+        0
+      ],
+      "results": {
+        "0": {
+          "outcome": "Outcome"
+        },
+        "2582": {
+          "firsthalf": "",
+          "goals": "",
+          "secondhalf": ""
+        },
+        "292": {
+          "firsthalf": "",
+          "goals": "",
+          "secondhalf": ""
+        }
+      },
+      "seasons": [
+        431
+      ],
+      "slug": "young-africans-vs-fountain-gate-3",
+      "staff": [
+        0,
+        0
+      ],
+      "status": "future",
+      "teams": [
+        292,
+        2582
+      ],
+      "template": "",
+      "title": {
+        "rendered": "Young Africans vs Fountain Gate"
+      },
+      "type": "sp_event",
+      "venues": [
+        309
+      ],
+      "winner": null,
+      "yoast_head": "<!-- This site is optimized with the Yoast SEO plugin v29.1 - https://yoast.com/product/yoast-seo-wordpress/ -->\n<title>Young Africans vs Fountain Gate - LIGI KUU</title>\n<meta name=\"robots\" content=\"index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1\" />\n<link rel=\"canonical\" href=\"https://ligikuu.co.tz/event/young-africans-vs-fountain-gate-3/\" />\n<meta property=\"og:locale\" content=\"en_US\" />\n<meta property=\"og:type\" content=\"article\" />\n<meta property=\"og:title\" content=\"Young Africans vs Fountain Gate - LIGI KUU\" />\n<meta property=\"og:url\" content=\"https://ligikuu.co.tz/event/young-africans-vs-fountain-gate-3/\" />\n<meta property=\"og:site_name\" content=\"LIGI KUU\" />\n<meta property=\"og:image\" content=\"https://www.ligikuu.co.tz/wp-content/uploads/2020/12/Untitled-2.png\" />\n\t<meta property=\"og:image:width\" content=\"972\" />\n\t<meta property=\"og:image:height\" content=\"827\" />\n\t<meta property=\"og:image:type\" content=\"image/png\" />\n<meta name=\"twitter:card\" content=\"summary_large_image\" />\n<script type=\"application/ld+json\" class=\"yoast-schema-graph\">{\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"WebPage\",\"@id\":\"https:\\/\\/ligikuu.co.tz\\/event\\/young-africans-vs-fountain-gate-3\\/\",\"url\":\"https:\\/\\/ligikuu.co.tz\\/event\\/young-africans-vs-fountain-gate-3\\/\",\"name\":\"Young Africans vs Fountain Gate - LIGI KUU\",\"isPartOf\":{\"@id\":\"https:\\/\\/ligikuu.co.tz\\/#website\"},\"datePublished\":\"2027-01-03T13:00:03+00:00\",\"breadcrumb\":{\"@id\":\"https:\\/\\/ligikuu.co.tz\\/event\\/young-africans-vs-fountain-gate-3\\/#breadcrumb\"},\"inLanguage\":\"en-US\",\"potentialAction\":[{\"@type\":\"ReadAction\",\"target\":[\"https:\\/\\/ligikuu.co.tz\\/event\\/young-africans-vs-fountain-gate-3\\/\"]}]},{\"@type\":\"BreadcrumbList\",\"@id\":\"https:\\/\\/ligikuu.co.tz\\/event\\/young-africans-vs-fountain-gate-3\\/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https:\\/\\/ligikuu.co.tz\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Young Africans vs Fountain Gate\"}]},{\"@type\":\"WebSite\",\"@id\":\"https:\\/\\/ligikuu.co.tz\\/#website\",\"url\":\"https:\\/\\/ligikuu.co.tz\\/\",\"name\":\"TPLB\",\"description\":\"Tanzania Premier League Board\",\"publisher\":{\"@id\":\"https:\\/\\/ligikuu.co.tz\\/#organization\"},\"potentialAction\":[{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https:\\/\\/ligikuu.co.tz\\/?s={search_term_string}\"},\"query-input\":{\"@type\":\"PropertyValueSpecification\",\"valueRequired\":true,\"valueName\":\"search_term_string\"}}],\"inLanguage\":\"en-US\"},{\"@type\":\"Organization\",\"@id\":\"https:\\/\\/ligikuu.co.tz\\/#organization\",\"name\":\"TPLB\",\"url\":\"https:\\/\\/ligikuu.co.tz\\/\",\"logo\":{\"@type\":\"ImageObject\",\"inLanguage\":\"en-US\",\"@id\":\"https:\\/\\/ligikuu.co.tz\\/#\\/schema\\/logo\\/image\\/\",\"url\":\"https:\\/\\/ligikuu.co.tz\\/wp-content\\/uploads\\/2022\\/05\\/TPLB.png\",\"contentUrl\":\"https:\\/\\/ligikuu.co.tz\\/wp-content\\/uploads\\/2022\\/05\\/TPLB.png\",\"width\":345,\"height\":375,\"caption\":\"TPLB\"},\"image\":{\"@id\":\"https:\\/\\/ligikuu.co.tz\\/#\\/schema\\/logo\\/image\\/\"}}]}</script>\n<!-- / Yoast SEO plugin. -->",
+      "yoast_head_json": {
+        "canonical": "https://ligikuu.co.tz/event/young-africans-vs-fountain-gate-3/",
+        "og_image": [
+          {
+            "height": 827,
+            "type": "image/png",
+            "url": "https://www.ligikuu.co.tz/wp-content/uploads/2020/12/Untitled-2.png",
+            "width": 972
+          }
+        ],
+        "og_locale": "en_US",
+        "og_site_name": "LIGI KUU",
+        "og_title": "Young Africans vs Fountain Gate - LIGI KUU",
+        "og_type": "article",
+        "og_url": "https://ligikuu.co.tz/event/young-africans-vs-fountain-gate-3/",
+        "robots": {
+          "follow": "follow",
+          "index": "index",
+          "max-image-preview": "max-image-preview:large",
+          "max-snippet": "max-snippet:-1",
+          "max-video-preview": "max-video-preview:-1"
+        },
+        "schema": {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@id": "https://ligikuu.co.tz/event/young-africans-vs-fountain-gate-3/",
+              "@type": "WebPage",
+              "breadcrumb": {
+                "@id": "https://ligikuu.co.tz/event/young-africans-vs-fountain-gate-3/#breadcrumb"
+              },
+              "datePublished": "2027-01-03T13:00:03+00:00",
+              "inLanguage": "en-US",
+              "isPartOf": {
+                "@id": "https://ligikuu.co.tz/#website"
+              },
+              "name": "Young Africans vs Fountain Gate - LIGI KUU",
+              "potentialAction": [
+                {
+                  "@type": "ReadAction",
+                  "target": [
+                    "https://ligikuu.co.tz/event/young-africans-vs-fountain-gate-3/"
+                  ]
+                }
+              ],
+              "url": "https://ligikuu.co.tz/event/young-africans-vs-fountain-gate-3/"
+            },
+            {
+              "@id": "https://ligikuu.co.tz/event/young-africans-vs-fountain-gate-3/#breadcrumb",
+              "@type": "BreadcrumbList",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "item": "https://ligikuu.co.tz/",
+                  "name": "Home",
+                  "position": 1
+                },
+                {
+                  "@type": "ListItem",
+                  "name": "Young Africans vs Fountain Gate",
+                  "position": 2
+                }
+              ]
+            },
+            {
+              "@id": "https://ligikuu.co.tz/#website",
+              "@type": "WebSite",
+              "description": "Tanzania Premier League Board",
+              "inLanguage": "en-US",
+              "name": "TPLB",
+              "potentialAction": [
+                {
+                  "@type": "SearchAction",
+                  "query-input": {
+                    "@type": "PropertyValueSpecification",
+                    "valueName": "search_term_string",
+                    "valueRequired": true
+                  },
+                  "target": {
+                    "@type": "EntryPoint",
+                    "urlTemplate": "https://ligikuu.co.tz/?s={search_term_string}"
+                  }
+                }
+              ],
+              "publisher": {
+                "@id": "https://ligikuu.co.tz/#organization"
+              },
+              "url": "https://ligikuu.co.tz/"
+            },
+            {
+              "@id": "https://ligikuu.co.tz/#organization",
+              "@type": "Organization",
+              "image": {
+                "@id": "https://ligikuu.co.tz/#/schema/logo/image/"
+              },
+              "logo": {
+                "@id": "https://ligikuu.co.tz/#/schema/logo/image/",
+                "@type": "ImageObject",
+                "caption": "TPLB",
+                "contentUrl": "https://www.ligikuu.co.tz/wp-content/uploads/2022/05/TPLB.png",
+                "height": 375,
+                "inLanguage": "en-US",
+                "url": "https://www.ligikuu.co.tz/wp-content/uploads/2022/05/TPLB.png",
+                "width": 345
+              },
+              "name": "TPLB",
+              "url": "https://ligikuu.co.tz/"
+            }
+          ]
+        },
+        "title": "Young Africans vs Fountain Gate - LIGI KUU",
+        "twitter_card": "summary_large_image"
+      }
+    },
+    {
+      "_links": {
+        "about": [
+          {
+            "href": "https://ligikuu.co.tz/wp-json/wp/v2/types/sp_event"
+          }
+        ],
+        "author": [
+          {
+            "embeddable": true,
+            "href": "https://ligikuu.co.tz/wp-json/wp/v2/users/77"
+          }
+        ],
+        "collection": [
+          {
+            "href": "https://ligikuu.co.tz/wp-json/wp/v2/events"
+          }
+        ],
+        "curies": [
+          {
+            "href": "https://api.w.org/{rel}",
+            "name": "wp",
+            "templated": true
+          }
+        ],
+        "replies": [
+          {
+            "embeddable": true,
+            "href": "https://ligikuu.co.tz/wp-json/wp/v2/comments?post=20986"
+          }
+        ],
+        "self": [
+          {
+            "href": "https://ligikuu.co.tz/wp-json/wp/v2/events/20986"
+          }
+        ],
+        "wp:attachment": [
+          {
+            "href": "https://ligikuu.co.tz/wp-json/wp/v2/media?parent=20986"
+          }
+        ],
+        "wp:term": [
+          {
+            "embeddable": true,
+            "href": "https://ligikuu.co.tz/wp-json/wp/v2/leagues?post=20986",
+            "taxonomy": "sp_league"
+          },
+          {
+            "embeddable": true,
+            "href": "https://ligikuu.co.tz/wp-json/wp/v2/seasons?post=20986",
+            "taxonomy": "sp_season"
+          },
+          {
+            "embeddable": true,
+            "href": "https://ligikuu.co.tz/wp-json/wp/v2/venues?post=20986",
+            "taxonomy": "sp_venue"
+          }
+        ]
+      },
+      "author": 77,
+      "class_list": [
+        "post-20986",
+        "sp_event",
+        "type-sp_event",
+        "status-future",
+        "hentry",
+        "sp_league-nbc-premier-league-2026-2027",
+        "sp_season-2026-27",
+        "sp_venue-azam-complex-dsm"
+      ],
+      "comment_status": "open",
+      "content": {
+        "protected": false,
+        "rendered": ""
+      },
+      "date": "2027-01-03T19:00:48",
+      "date_gmt": "2027-01-03T16:00:48",
+      "day": "",
+      "defense": [],
+      "excerpt": {
+        "protected": false,
+        "rendered": ""
+      },
+      "featured_media": 0,
+      "format": "league",
+      "guid": {
+        "rendered": "https://ligikuu.co.tz/?post_type=sp_event&#038;p=20986"
+      },
+      "id": 20986,
+      "leagues": [
+        432
+      ],
+      "link": "https://ligikuu.co.tz/event/20986/",
+      "main_results": [],
+      "minutes": "90",
+      "mode": "team",
+      "modified": "2027-01-01T13:56:48",
+      "modified_gmt": "2027-01-01T10:56:48",
+      "offense": [],
+      "outcome": [],
+      "performance": {
+        "0": {
+          "assists": "Assists",
+          "cleansheets": "Cleansheet",
+          "goals": "Goals",
+          "manofthematch": "Man Of The Match",
+          "owngoals": "Own Goals",
+          "penaltygoal": "Penalty Goals",
+          "position": "Position"
+        },
+        "288": [
+          {
+            "assists": "",
+            "cleansheets": "",
+            "goals": "",
+            "manofthematch": "",
+            "owngoals": "",
+            "penaltygoal": ""
+          }
+        ],
+        "294": [
+          {
+            "assists": "",
+            "cleansheets": "",
+            "goals": "",
+            "manofthematch": "",
+            "owngoals": "",
+            "penaltygoal": ""
+          }
+        ]
+      },
+      "ping_status": "closed",
+      "players": [
+        0,
+        0
+      ],
+      "results": {
+        "0": {
+          "outcome": "Outcome"
+        },
+        "288": {
+          "firsthalf": "",
+          "goals": "",
+          "secondhalf": ""
+        },
+        "294": {
+          "firsthalf": "",
+          "goals": "",
+          "secondhalf": ""
+        }
+      },
+      "seasons": [
+        431
+      ],
+      "slug": "20986",
+      "staff": [
+        0,
+        0
+      ],
+      "status": "future",
+      "teams": [
+        294,
+        288
+      ],
+      "template": "",
+      "title": {
+        "rendered": "Azam vs Polisi Tanzania"
+      },
+      "type": "sp_event",
+      "venues": [
+        280
+      ],
+      "winner": null,
+      "yoast_head": "<!-- This site is optimized with the Yoast SEO plugin v29.1 - https://yoast.com/product/yoast-seo-wordpress/ -->\n<title>Azam vs Polisi Tanzania - LIGI KUU</title>\n<meta name=\"robots\" content=\"index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1\" />\n<link rel=\"canonical\" href=\"https://ligikuu.co.tz/event/20986/\" />\n<meta property=\"og:locale\" content=\"en_US\" />\n<meta property=\"og:type\" content=\"article\" />\n<meta property=\"og:title\" content=\"Azam vs Polisi Tanzania - LIGI KUU\" />\n<meta property=\"og:url\" content=\"https://ligikuu.co.tz/event/20986/\" />\n<meta property=\"og:site_name\" content=\"LIGI KUU\" />\n<meta property=\"og:image\" content=\"https://www.ligikuu.co.tz/wp-content/uploads/2020/12/Untitled-2.png\" />\n\t<meta property=\"og:image:width\" content=\"972\" />\n\t<meta property=\"og:image:height\" content=\"827\" />\n\t<meta property=\"og:image:type\" content=\"image/png\" />\n<meta name=\"twitter:card\" content=\"summary_large_image\" />\n<script type=\"application/ld+json\" class=\"yoast-schema-graph\">{\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"WebPage\",\"@id\":\"https:\\/\\/ligikuu.co.tz\\/event\\/20986\\/\",\"url\":\"https:\\/\\/ligikuu.co.tz\\/event\\/20986\\/\",\"name\":\"Azam vs Polisi Tanzania - LIGI KUU\",\"isPartOf\":{\"@id\":\"https:\\/\\/ligikuu.co.tz\\/#website\"},\"datePublished\":\"2027-01-03T16:00:48+00:00\",\"breadcrumb\":{\"@id\":\"https:\\/\\/ligikuu.co.tz\\/event\\/20986\\/#breadcrumb\"},\"inLanguage\":\"en-US\",\"potentialAction\":[{\"@type\":\"ReadAction\",\"target\":[\"https:\\/\\/ligikuu.co.tz\\/event\\/20986\\/\"]}]},{\"@type\":\"BreadcrumbList\",\"@id\":\"https:\\/\\/ligikuu.co.tz\\/event\\/20986\\/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https:\\/\\/ligikuu.co.tz\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Azam vs Polisi Tanzania\"}]},{\"@type\":\"WebSite\",\"@id\":\"https:\\/\\/ligikuu.co.tz\\/#website\",\"url\":\"https:\\/\\/ligikuu.co.tz\\/\",\"name\":\"TPLB\",\"description\":\"Tanzania Premier League Board\",\"publisher\":{\"@id\":\"https:\\/\\/ligikuu.co.tz\\/#organization\"},\"potentialAction\":[{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https:\\/\\/ligikuu.co.tz\\/?s={search_term_string}\"},\"query-input\":{\"@type\":\"PropertyValueSpecification\",\"valueRequired\":true,\"valueName\":\"search_term_string\"}}],\"inLanguage\":\"en-US\"},{\"@type\":\"Organization\",\"@id\":\"https:\\/\\/ligikuu.co.tz\\/#organization\",\"name\":\"TPLB\",\"url\":\"https:\\/\\/ligikuu.co.tz\\/\",\"logo\":{\"@type\":\"ImageObject\",\"inLanguage\":\"en-US\",\"@id\":\"https:\\/\\/ligikuu.co.tz\\/#\\/schema\\/logo\\/image\\/\",\"url\":\"https:\\/\\/ligikuu.co.tz\\/wp-content\\/uploads\\/2022\\/05\\/TPLB.png\",\"contentUrl\":\"https:\\/\\/ligikuu.co.tz\\/wp-content\\/uploads\\/2022\\/05\\/TPLB.png\",\"width\":345,\"height\":375,\"caption\":\"TPLB\"},\"image\":{\"@id\":\"https:\\/\\/ligikuu.co.tz\\/#\\/schema\\/logo\\/image\\/\"}}]}</script>\n<!-- / Yoast SEO plugin. -->",
+      "yoast_head_json": {
+        "canonical": "https://ligikuu.co.tz/event/20986/",
+        "og_image": [
+          {
+            "height": 827,
+            "type": "image/png",
+            "url": "https://www.ligikuu.co.tz/wp-content/uploads/2020/12/Untitled-2.png",
+            "width": 972
+          }
+        ],
+        "og_locale": "en_US",
+        "og_site_name": "LIGI KUU",
+        "og_title": "Azam vs Polisi Tanzania - LIGI KUU",
+        "og_type": "article",
+        "og_url": "https://ligikuu.co.tz/event/20986/",
+        "robots": {
+          "follow": "follow",
+          "index": "index",
+          "max-image-preview": "max-image-preview:large",
+          "max-snippet": "max-snippet:-1",
+          "max-video-preview": "max-video-preview:-1"
+        },
+        "schema": {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@id": "https://ligikuu.co.tz/event/20986/",
+              "@type": "WebPage",
+              "breadcrumb": {
+                "@id": "https://ligikuu.co.tz/event/20986/#breadcrumb"
+              },
+              "datePublished": "2027-01-03T16:00:48+00:00",
+              "inLanguage": "en-US",
+              "isPartOf": {
+                "@id": "https://ligikuu.co.tz/#website"
+              },
+              "name": "Azam vs Polisi Tanzania - LIGI KUU",
+              "potentialAction": [
+                {
+                  "@type": "ReadAction",
+                  "target": [
+                    "https://ligikuu.co.tz/event/20986/"
+                  ]
+                }
+              ],
+              "url": "https://ligikuu.co.tz/event/20986/"
+            },
+            {
+              "@id": "https://ligikuu.co.tz/event/20986/#breadcrumb",
+              "@type": "BreadcrumbList",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "item": "https://ligikuu.co.tz/",
+                  "name": "Home",
+                  "position": 1
+                },
+                {
+                  "@type": "ListItem",
+                  "name": "Azam vs Polisi Tanzania",
+                  "position": 2
+                }
+              ]
+            },
+            {
+              "@id": "https://ligikuu.co.tz/#website",
+              "@type": "WebSite",
+              "description": "Tanzania Premier League Board",
+              "inLanguage": "en-US",
+              "name": "TPLB",
+              "potentialAction": [
+                {
+                  "@type": "SearchAction",
+                  "query-input": {
+                    "@type": "PropertyValueSpecification",
+                    "valueName": "search_term_string",
+                    "valueRequired": true
+                  },
+                  "target": {
+                    "@type": "EntryPoint",
+                    "urlTemplate": "https://ligikuu.co.tz/?s={search_term_string}"
+                  }
+                }
+              ],
+              "publisher": {
+                "@id": "https://ligikuu.co.tz/#organization"
+              },
+              "url": "https://ligikuu.co.tz/"
+            },
+            {
+              "@id": "https://ligikuu.co.tz/#organization",
+              "@type": "Organization",
+              "image": {
+                "@id": "https://ligikuu.co.tz/#/schema/logo/image/"
+              },
+              "logo": {
+                "@id": "https://ligikuu.co.tz/#/schema/logo/image/",
+                "@type": "ImageObject",
+                "caption": "TPLB",
+                "contentUrl": "https://www.ligikuu.co.tz/wp-content/uploads/2022/05/TPLB.png",
+                "height": 375,
+                "inLanguage": "en-US",
+                "url": "https://www.ligikuu.co.tz/wp-content/uploads/2022/05/TPLB.png",
+                "width": 345
+              },
+              "name": "TPLB",
+              "url": "https://ligikuu.co.tz/"
+            }
+          ]
+        },
+        "title": "Azam vs Polisi Tanzania - LIGI KUU",
+        "twitter_card": "summary_large_image"
+      }
+    },
+    {
+      "_links": {
+        "about": [
+          {
+            "href": "https://ligikuu.co.tz/wp-json/wp/v2/types/sp_event"
+          }
+        ],
+        "author": [
+          {
+            "embeddable": true,
+            "href": "https://ligikuu.co.tz/wp-json/wp/v2/users/77"
+          }
+        ],
+        "collection": [
+          {
+            "href": "https://ligikuu.co.tz/wp-json/wp/v2/events"
+          }
+        ],
+        "curies": [
+          {
+            "href": "https://api.w.org/{rel}",
+            "name": "wp",
+            "templated": true
+          }
+        ],
+        "replies": [
+          {
+            "embeddable": true,
+            "href": "https://ligikuu.co.tz/wp-json/wp/v2/comments?post=20987"
+          }
+        ],
+        "self": [
+          {
+            "href": "https://ligikuu.co.tz/wp-json/wp/v2/events/20987"
+          }
+        ],
+        "wp:attachment": [
+          {
+            "href": "https://ligikuu.co.tz/wp-json/wp/v2/media?parent=20987"
+          }
+        ],
+        "wp:term": [
+          {
+            "embeddable": true,
+            "href": "https://ligikuu.co.tz/wp-json/wp/v2/leagues?post=20987",
+            "taxonomy": "sp_league"
+          },
+          {
+            "embeddable": true,
+            "href": "https://ligikuu.co.tz/wp-json/wp/v2/seasons?post=20987",
+            "taxonomy": "sp_season"
+          },
+          {
+            "embeddable": true,
+            "href": "https://ligikuu.co.tz/wp-json/wp/v2/venues?post=20987",
+            "taxonomy": "sp_venue"
+          }
+        ]
+      },
+      "author": 77,
+      "class_list": [
+        "post-20987",
+        "sp_event",
+        "type-sp_event",
+        "status-future",
+        "hentry",
+        "sp_league-nbc-premier-league-2026-2027",
+        "sp_season-2026-27",
+        "sp_venue-uhuru-stadium"
+      ],
+      "comment_status": "open",
+      "content": {
+        "protected": false,
+        "rendered": ""
+      },
+      "date": "2027-01-04T18:00:32",
+      "date_gmt": "2027-01-04T15:00:32",
+      "day": "",
+      "defense": [],
+      "excerpt": {
+        "protected": false,
+        "rendered": ""
+      },
+      "featured_media": 0,
+      "format": "league",
+      "guid": {
+        "rendered": "https://ligikuu.co.tz/?post_type=sp_event&#038;p=20987"
+      },
+      "id": 20987,
+      "leagues": [
+        432
+      ],
+      "link": "https://ligikuu.co.tz/event/simba-vs-mbeya-city/",
+      "main_results": [],
+      "minutes": "90",
+      "mode": "team",
+      "modified": "2027-01-01T13:58:46",
+      "modified_gmt": "2027-01-01T10:58:46",
+      "offense": [],
+      "outcome": [],
+      "performance": {
+        "0": {
+          "assists": "Assists",
+          "cleansheets": "Cleansheet",
+          "goals": "Goals",
+          "manofthematch": "Man Of The Match",
+          "owngoals": "Own Goals",
+          "penaltygoal": "Penalty Goals",
+          "position": "Position"
+        },
+        "285": [
+          {
+            "assists": "",
+            "cleansheets": "",
+            "goals": "",
+            "manofthematch": "",
+            "owngoals": "",
+            "penaltygoal": ""
+          }
+        ],
+        "291": [
+          {
+            "assists": "",
+            "cleansheets": "",
+            "goals": "",
+            "manofthematch": "",
+            "owngoals": "",
+            "penaltygoal": ""
+          }
+        ]
+      },
+      "ping_status": "closed",
+      "players": [
+        0,
+        0
+      ],
+      "results": {
+        "0": {
+          "outcome": "Outcome"
+        },
+        "285": {
+          "firsthalf": "",
+          "goals": "",
+          "secondhalf": ""
+        },
+        "291": {
+          "firsthalf": "",
+          "goals": "",
+          "secondhalf": ""
+        }
+      },
+      "seasons": [
+        431
+      ],
+      "slug": "simba-vs-mbeya-city",
+      "staff": [
+        0,
+        0
+      ],
+      "status": "future",
+      "teams": [
+        291,
+        285
+      ],
+      "template": "",
+      "title": {
+        "rendered": "Simba vs Mbeya City"
+      },
+      "type": "sp_event",
+      "venues": [
+        442
+      ],
+      "winner": null,
+      "yoast_head": "<!-- This site is optimized with the Yoast SEO plugin v29.1 - https://yoast.com/product/yoast-seo-wordpress/ -->\n<title>Simba vs Mbeya City - LIGI KUU</title>\n<meta name=\"robots\" content=\"index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1\" />\n<link rel=\"canonical\" href=\"https://ligikuu.co.tz/event/simba-vs-mbeya-city/\" />\n<meta property=\"og:locale\" content=\"en_US\" />\n<meta property=\"og:type\" content=\"article\" />\n<meta property=\"og:title\" content=\"Simba vs Mbeya City - LIGI KUU\" />\n<meta property=\"og:url\" content=\"https://ligikuu.co.tz/event/simba-vs-mbeya-city/\" />\n<meta property=\"og:site_name\" content=\"LIGI KUU\" />\n<meta property=\"og:image\" content=\"https://www.ligikuu.co.tz/wp-content/uploads/2020/12/Untitled-2.png\" />\n\t<meta property=\"og:image:width\" content=\"972\" />\n\t<meta property=\"og:image:height\" content=\"827\" />\n\t<meta property=\"og:image:type\" content=\"image/png\" />\n<meta name=\"twitter:card\" content=\"summary_large_image\" />\n<script type=\"application/ld+json\" class=\"yoast-schema-graph\">{\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"WebPage\",\"@id\":\"https:\\/\\/ligikuu.co.tz\\/event\\/simba-vs-mbeya-city\\/\",\"url\":\"https:\\/\\/ligikuu.co.tz\\/event\\/simba-vs-mbeya-city\\/\",\"name\":\"Simba vs Mbeya City - LIGI KUU\",\"isPartOf\":{\"@id\":\"https:\\/\\/ligikuu.co.tz\\/#website\"},\"datePublished\":\"2027-01-04T15:00:32+00:00\",\"breadcrumb\":{\"@id\":\"https:\\/\\/ligikuu.co.tz\\/event\\/simba-vs-mbeya-city\\/#breadcrumb\"},\"inLanguage\":\"en-US\",\"potentialAction\":[{\"@type\":\"ReadAction\",\"target\":[\"https:\\/\\/ligikuu.co.tz\\/event\\/simba-vs-mbeya-city\\/\"]}]},{\"@type\":\"BreadcrumbList\",\"@id\":\"https:\\/\\/ligikuu.co.tz\\/event\\/simba-vs-mbeya-city\\/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https:\\/\\/ligikuu.co.tz\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Simba vs Mbeya City\"}]},{\"@type\":\"WebSite\",\"@id\":\"https:\\/\\/ligikuu.co.tz\\/#website\",\"url\":\"https:\\/\\/ligikuu.co.tz\\/\",\"name\":\"TPLB\",\"description\":\"Tanzania Premier League Board\",\"publisher\":{\"@id\":\"https:\\/\\/ligikuu.co.tz\\/#organization\"},\"potentialAction\":[{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https:\\/\\/ligikuu.co.tz\\/?s={search_term_string}\"},\"query-input\":{\"@type\":\"PropertyValueSpecification\",\"valueRequired\":true,\"valueName\":\"search_term_string\"}}],\"inLanguage\":\"en-US\"},{\"@type\":\"Organization\",\"@id\":\"https:\\/\\/ligikuu.co.tz\\/#organization\",\"name\":\"TPLB\",\"url\":\"https:\\/\\/ligikuu.co.tz\\/\",\"logo\":{\"@type\":\"ImageObject\",\"inLanguage\":\"en-US\",\"@id\":\"https:\\/\\/ligikuu.co.tz\\/#\\/schema\\/logo\\/image\\/\",\"url\":\"https:\\/\\/ligikuu.co.tz\\/wp-content\\/uploads\\/2022\\/05\\/TPLB.png\",\"contentUrl\":\"https:\\/\\/ligikuu.co.tz\\/wp-content\\/uploads\\/2022\\/05\\/TPLB.png\",\"width\":345,\"height\":375,\"caption\":\"TPLB\"},\"image\":{\"@id\":\"https:\\/\\/ligikuu.co.tz\\/#\\/schema\\/logo\\/image\\/\"}}]}</script>\n<!-- / Yoast SEO plugin. -->",
+      "yoast_head_json": {
+        "canonical": "https://ligikuu.co.tz/event/simba-vs-mbeya-city/",
+        "og_image": [
+          {
+            "height": 827,
+            "type": "image/png",
+            "url": "https://www.ligikuu.co.tz/wp-content/uploads/2020/12/Untitled-2.png",
+            "width": 972
+          }
+        ],
+        "og_locale": "en_US",
+        "og_site_name": "LIGI KUU",
+        "og_title": "Simba vs Mbeya City - LIGI KUU",
+        "og_type": "article",
+        "og_url": "https://ligikuu.co.tz/event/simba-vs-mbeya-city/",
+        "robots": {
+          "follow": "follow",
+          "index": "index",
+          "max-image-preview": "max-image-preview:large",
+          "max-snippet": "max-snippet:-1",
+          "max-video-preview": "max-video-preview:-1"
+        },
+        "schema": {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@id": "https://ligikuu.co.tz/event/simba-vs-mbeya-city/",
+              "@type": "WebPage",
+              "breadcrumb": {
+                "@id": "https://ligikuu.co.tz/event/simba-vs-mbeya-city/#breadcrumb"
+              },
+              "datePublished": "2027-01-04T15:00:32+00:00",
+              "inLanguage": "en-US",
+              "isPartOf": {
+                "@id": "https://ligikuu.co.tz/#website"
+              },
+              "name": "Simba vs Mbeya City - LIGI KUU",
+              "potentialAction": [
+                {
+                  "@type": "ReadAction",
+                  "target": [
+                    "https://ligikuu.co.tz/event/simba-vs-mbeya-city/"
+                  ]
+                }
+              ],
+              "url": "https://ligikuu.co.tz/event/simba-vs-mbeya-city/"
+            },
+            {
+              "@id": "https://ligikuu.co.tz/event/simba-vs-mbeya-city/#breadcrumb",
+              "@type": "BreadcrumbList",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "item": "https://ligikuu.co.tz/",
+                  "name": "Home",
+                  "position": 1
+                },
+                {
+                  "@type": "ListItem",
+                  "name": "Simba vs Mbeya City",
+                  "position": 2
+                }
+              ]
+            },
+            {
+              "@id": "https://ligikuu.co.tz/#website",
+              "@type": "WebSite",
+              "description": "Tanzania Premier League Board",
+              "inLanguage": "en-US",
+              "name": "TPLB",
+              "potentialAction": [
+                {
+                  "@type": "SearchAction",
+                  "query-input": {
+                    "@type": "PropertyValueSpecification",
+                    "valueName": "search_term_string",
+                    "valueRequired": true
+                  },
+                  "target": {
+                    "@type": "EntryPoint",
+                    "urlTemplate": "https://ligikuu.co.tz/?s={search_term_string}"
+                  }
+                }
+              ],
+              "publisher": {
+                "@id": "https://ligikuu.co.tz/#organization"
+              },
+              "url": "https://ligikuu.co.tz/"
+            },
+            {
+              "@id": "https://ligikuu.co.tz/#organization",
+              "@type": "Organization",
+              "image": {
+                "@id": "https://ligikuu.co.tz/#/schema/logo/image/"
+              },
+              "logo": {
+                "@id": "https://ligikuu.co.tz/#/schema/logo/image/",
+                "@type": "ImageObject",
+                "caption": "TPLB",
+                "contentUrl": "https://www.ligikuu.co.tz/wp-content/uploads/2022/05/TPLB.png",
+                "height": 375,
+                "inLanguage": "en-US",
+                "url": "https://www.ligikuu.co.tz/wp-content/uploads/2022/05/TPLB.png",
+                "width": 345
+              },
+              "name": "TPLB",
+              "url": "https://ligikuu.co.tz/"
+            }
+          ]
+        },
+        "title": "Simba vs Mbeya City - LIGI KUU",
+        "twitter_card": "summary_large_image"
+      }
     }
   ],
   "resource": "events_all",
-  "scraped_at": "2027-01-01T06:41:52+00:00",
+  "scraped_at": "2027-01-02T05:57:41+00:00",
   "source": "ligikuu"
 }

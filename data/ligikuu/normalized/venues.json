@@ -299,7 +299,7 @@
       "slug": "mej-gen-isamuhyo-dsm"
     },
     {
-      "count": 89,
+      "count": 90,
       "description": "",
       "id": 25,
       "name": "Mkwakwani Stadium, Tanga",
@@ -468,6 +468,6 @@
     }
   ],
   "resource": "venues",
-  "scraped_at": "2027-01-01T06:41:48+00:00",
+  "scraped_at": "2027-01-02T05:57:37+00:00",
   "source": "ligikuu"
 }

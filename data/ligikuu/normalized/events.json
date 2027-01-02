@@ -1,6 +1,6 @@
 {
   "api_root": "https://ligikuu.co.tz/wp-json/sportspress/v2",
-  "count": 2271,
+  "count": 2274,
   "filters": {
     "active_league_ids": [
       236,
@@ -20,10 +20,10 @@
       417,
       431
     ],
-    "delta_count": 1,
+    "delta_count": 6,
     "full": false,
     "incremental": true,
-    "modified_after": "2026-12-31T22:29:16+00:00"
+    "modified_after": "2027-01-01T05:41:46+00:00"
   },
   "items": [
     {
@@ -67899,13 +67899,13 @@
       "winner_id": null
     },
     {
-      "away_score": null,
+      "away_score": 0,
       "away_team_id": 285,
       "date": "2027-01-01T16:00:00",
       "date_gmt": "2027-01-01T13:00:00",
       "day": "",
       "format": "league",
-      "home_score": null,
+      "home_score": 2,
       "home_team_id": 278,
       "id": 17415,
       "is_placeholder": false,
@@ -67914,8 +67914,14 @@
       ],
       "minutes": "90",
       "name": "Coastal Union vs Mbeya City",
-      "outcome": {},
-      "raw_main_results": [],
+      "outcome": {
+        "278": "win",
+        "285": "loss"
+      },
+      "raw_main_results": [
+        "2",
+        "0"
+      ],
       "raw_teams": [
         278,
         285
@@ -67924,11 +67930,11 @@
         431
       ],
       "slug": "17415",
-      "status": "future",
+      "status": "publish",
       "venues": [
         25
       ],
-      "winner_id": null
+      "winner_id": 278
     },
     {
       "away_score": null,
@@ -83451,9 +83457,105 @@
         309
       ],
       "winner_id": 292
+    },
+    {
+      "away_score": null,
+      "away_team_id": 2582,
+      "date": "2027-01-03T16:00:03",
+      "date_gmt": "2027-01-03T13:00:03",
+      "day": "",
+      "format": "league",
+      "home_score": null,
+      "home_team_id": 292,
+      "id": 20985,
+      "is_placeholder": false,
+      "leagues": [
+        432
+      ],
+      "minutes": "90",
+      "name": "Young Africans vs Fountain Gate",
+      "outcome": {},
+      "raw_main_results": [],
+      "raw_teams": [
+        292,
+        2582
+      ],
+      "seasons": [
+        431
+      ],
+      "slug": "young-africans-vs-fountain-gate-3",
+      "status": "future",
+      "venues": [
+        309
+      ],
+      "winner_id": null
+    },
+    {
+      "away_score": null,
+      "away_team_id": 288,
+      "date": "2027-01-03T19:00:48",
+      "date_gmt": "2027-01-03T16:00:48",
+      "day": "",
+      "format": "league",
+      "home_score": null,
+      "home_team_id": 294,
+      "id": 20986,
+      "is_placeholder": false,
+      "leagues": [
+        432
+      ],
+      "minutes": "90",
+      "name": "Azam vs Polisi Tanzania",
+      "outcome": {},
+      "raw_main_results": [],
+      "raw_teams": [
+        294,
+        288
+      ],
+      "seasons": [
+        431
+      ],
+      "slug": "20986",
+      "status": "future",
+      "venues": [
+        280
+      ],
+      "winner_id": null
+    },
+    {
+      "away_score": null,
+      "away_team_id": 285,
+      "date": "2027-01-04T18:00:32",
+      "date_gmt": "2027-01-04T15:00:32",
+      "day": "",
+      "format": "league",
+      "home_score": null,
+      "home_team_id": 291,
+      "id": 20987,
+      "is_placeholder": false,
+      "leagues": [
+        432
+      ],
+      "minutes": "90",
+      "name": "Simba vs Mbeya City",
+      "outcome": {},
+      "raw_main_results": [],
+      "raw_teams": [
+        291,
+        285
+      ],
+      "seasons": [
+        431
+      ],
+      "slug": "simba-vs-mbeya-city",
+      "status": "future",
+      "venues": [
+        442
+      ],
+      "winner_id": null
     }
   ],
   "resource": "events",
-  "scraped_at": "2027-01-01T06:41:54+00:00",
+  "scraped_at": "2027-01-02T05:57:42+00:00",
   "source": "ligikuu"
 }
